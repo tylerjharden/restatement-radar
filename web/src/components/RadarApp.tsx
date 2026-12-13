@@ -113,12 +113,21 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const isHero = params.get("hero") === "1";
+    const holdBoot = params.get("boot") === "1";
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const desktop = window.matchMedia("(min-width: 1024px)").matches;
     if (!isHero) setBooting(true);
     let cancel = false;
     document.fonts.ready.then(() => {
       if (cancel) return;
+      if (holdBoot) {
+        setFinalFrame(true);
+        setPlaying(false);
+        setWide(false);
+        setBooting(true);
+        setReady(true);
+        return;
+      }
       const stay = isHero || reduce || !desktop;
       setFinalFrame(stay);
       setPlaying(!stay);
@@ -198,6 +207,10 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
     setFrontId(nextFront);
   }
 
+  function focusCompareBrush() {
+    document.querySelector<HTMLInputElement>("#range-brush input")?.focus();
+  }
+
   function choosePara(para: string) {
     setSelected(para);
     setPulse((value) => value + 1);
@@ -210,6 +223,11 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
   const status = meta.step >= meta.steps ? "ready" : "streaming";
   const choice = choices.find((item) => item.id === caseId) ?? choices[0];
   const lead = sample ? String(FIXTURE_LEAD_DAYS) : null;
+  const baseSheet = sheets.find((sheet) => sheet.id === baseId) ?? sheets[0];
+  const frontSheet = sheets.find((sheet) => sheet.id === frontId) ?? sheets[sheets.length - 1];
+  const fixtures = choices.filter((item) => item.id === "HFXI");
+  const targets = choices.filter((item) => item.id !== "HFXI" && !item.control);
+  const controls = choices.filter((item) => item.control);
 
   const evidence = (
     <PalimpsestStack
@@ -223,6 +241,7 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
       final={finalFrame}
       selected={selected}
       pulse={pulse}
+      onCompare={focusCompareBrush}
       face={
         active ? (
           <ManifestFace
@@ -316,14 +335,27 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
           </PopoverTrigger>
           <PopoverContent className="case-pop" align="start">
             <Command>
-              <CommandInput placeholder="Case" />
+              <CommandInput placeholder="Filter cases" />
               <CommandList>
-                <CommandEmpty>No case</CommandEmpty>
-                <CommandGroup>
-                  {choices.map((item) => (
-                    <CommandItem key={item.id} value={item.id} data-case-id={item.id} onSelect={() => chooseCase(item.id)}>
+                <CommandEmpty>No matching case</CommandEmpty>
+                <CommandGroup heading="Fixture">
+                  {fixtures.map((item) => (
+                    <CommandItem key={item.id} value={`${item.ticker} ${item.name}`} data-case-id={item.id} onSelect={() => chooseCase(item.id)}>
                       {item.ticker} · {item.name}
-                      {item.control ? " · control" : ""}
+                    </CommandItem>
+                  ))}
+                </CommandGroup>
+                <CommandGroup heading="Targets">
+                  {targets.map((item) => (
+                    <CommandItem key={item.id} value={`${item.ticker} ${item.name}`} data-case-id={item.id} onSelect={() => chooseCase(item.id)}>
+                      {item.ticker} · {item.name}
+                    </CommandItem>
+                  ))}
+                </CommandGroup>
+                <CommandGroup heading="Controls">
+                  {controls.map((item) => (
+                    <CommandItem key={item.id} value={`${item.ticker} ${item.name} control`} data-case-id={item.id} onSelect={() => chooseCase(item.id)}>
+                      {item.ticker} · {item.name}
                     </CommandItem>
                   ))}
                 </CommandGroup>
@@ -377,9 +409,16 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
           <LiveReadout meta={meta} status={status} showProgress={playing} />
         </div>
         {booting ? (
-          <div className="boot">
-            <Skeleton className="boot-sheet" />
-            <Skeleton className="boot-side" />
+          <div className="boot" aria-busy="true">
+            <p className="sr-only">Loading filings</p>
+            <div className="boot-stack">
+              <Skeleton className="boot-sheet" />
+            </div>
+            <div className="boot-side">
+              <Skeleton className="boot-row" />
+              <Skeleton className="boot-row" />
+              <Skeleton className="boot-row" />
+            </div>
           </div>
         ) : wide ? (
           <ResizablePanelGroup orientation="horizontal" className="columns">
@@ -397,31 +436,49 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
             {side}
           </div>
         )}
+        {booting ? null : (
         <div className="keys">
           <Kbd>←</Kbd>
           <Kbd>→</Kbd>
-          <span>scrub filings</span>
-          <Slider
-            className="range"
-            min={0}
-            max={Math.max(sheets.length - 1, 1)}
-            step={1}
-            value={[
-              Math.min(sheetIndex(sheets, baseId), sheetIndex(sheets, frontId)),
-              Math.max(sheetIndex(sheets, baseId), sheetIndex(sheets, frontId)),
-            ]}
-            aria-label="Base and compare filings"
-            onValueChange={(value) => {
-              if (!Array.isArray(value) || value.length < 2 || value[0] === value[1]) return;
-              const nextBase = sheets[value[0]];
-              const nextFront = sheets[value[1]];
-              if (nextBase && nextFront) chooseRange(nextBase.id, nextFront.id);
-            }}
-          />
+          <span className="compare-pair" data-compare-pair>
+            <b>BASE</b>
+            {baseSheet?.tab}
+            <span aria-hidden="true">→</span>
+            <b>COMPARE</b>
+            {frontSheet?.tab}
+          </span>
+          <div className="range-brush">
+            <Slider
+              id="range-brush"
+              className="range"
+              min={0}
+              max={Math.max(sheets.length - 1, 1)}
+              step={1}
+              minStepsBetweenValues={1}
+              thumbGlyphs={["B", "C"]}
+              thumbAriaLabels={["Base filing", "Compare filing"]}
+              valueText={(index) => sheets[index]?.tab ?? ""}
+              value={[
+                Math.min(sheetIndex(sheets, baseId), sheetIndex(sheets, frontId)),
+                Math.max(sheetIndex(sheets, baseId), sheetIndex(sheets, frontId)),
+              ]}
+              onValueChange={(value) => {
+                if (!Array.isArray(value) || value.length < 2 || value[0] === value[1]) return;
+                const nextBase = sheets[value[0]];
+                const nextFront = sheets[value[1]];
+                if (nextBase && nextFront) chooseRange(nextBase.id, nextFront.id);
+              }}
+            />
+          </div>
+          <span className="diff-legend">
+            <span className="ins">inserted</span>
+            <span className="residue">deleted</span>
+          </span>
           <Kbd>⌘</Kbd>
           <Kbd>K</Kbd>
           <span>cases</span>
         </div>
+        )}
       </main>
       <footer className="foot">
         <span>

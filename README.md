@@ -52,7 +52,7 @@ Rates use a 95% Clopper-Pearson interval. The trial count is the denominator of 
 
 When filing text is present, the recorded hash is SHA-256 of the UTF-8 text and the token count is tiktoken `cl100k_base`. The locked manifest has no bodies. Those rows are hashed as canonical metadata and the token count is `stripped_chars // 4`, labeled `manifest_chars_div_4`. The prompt token count, which is what the budget uses, is always `cl100k_base` of the text actually sent.
 
-The page shows one palimpsest of the layout fixture until a live n=3 scorecard replaces `web/src/data/benchmark.json`. Fixture numbers carry the tag `[sample fixture]`. Company pages for RR-01 through RR-04 show the locked CIKs, cutoffs, accessions, and scoring pairs. They do not invent a footnote diff.
+The page shows one palimpsest of the layout fixture until a live n=3 scorecard replaces `web/src/data/benchmark.json`. Fixture numbers carry the tag `[sample fixture]`. Inserted wording is underlined 2px in dark amber (`--ins-underline`). Deleted wording is struck through. Company pages for RR-01 through RR-04 show the locked CIKs, cutoffs, accessions, and scoring pairs. They do not invent a footnote diff.
 
 The fair arm chunks on item, note, and footnote headings, scores them with BM25, then reranks. The published reranker is `BAAI/bge-reranker-base`. Local runs and tests use the overlap reranker so they do not download weights. The retrieval query is the task question. It does not include the oracle line items.
 
