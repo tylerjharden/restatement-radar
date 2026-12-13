@@ -49,6 +49,7 @@ export function PalimpsestStack({
   pulse,
   face,
   blade,
+  onCompare,
 }: {
   sheets: SheetModel[];
   frontId: string;
@@ -62,6 +63,7 @@ export function PalimpsestStack({
   pulse: number;
   face: ReactNode;
   blade: ReactNode;
+  onCompare: () => void;
 }) {
   const prefersReduced = useReducedMotion() === true;
   const still = final || prefersReduced;
@@ -90,7 +92,15 @@ export function PalimpsestStack({
                 transition={spring.layout}
               >
                 {isFront ? (
-                  <FrontFace sheet={front} sample={sample} selected={selected} pulse={pulse} revealed={revealed} struck={struck}>
+                  <FrontFace
+                    sheet={front}
+                    sample={sample}
+                    selected={selected}
+                    pulse={pulse}
+                    revealed={revealed}
+                    struck={struck}
+                    onCompare={onCompare}
+                  >
                     {face}
                   </FrontFace>
                 ) : (
@@ -140,6 +150,7 @@ function FrontFace({
   pulse,
   revealed,
   struck,
+  onCompare,
   children,
 }: {
   sheet: SheetModel;
@@ -148,6 +159,7 @@ function FrontFace({
   pulse: number;
   revealed: boolean;
   struck: boolean;
+  onCompare: () => void;
   children: ReactNode;
 }) {
   return (
@@ -163,7 +175,7 @@ function FrontFace({
           <Button type="button" variant="outline" className="cite">
             {sheet.cite}
           </Button>
-          <Button type="button" className="cmp">
+          <Button type="button" className="cmp" onClick={onCompare}>
             COMPARE
           </Button>
         </ButtonGroup>
@@ -195,11 +207,16 @@ function FixtureNote({
       <p className={selected === "p1" ? "on" : ""} data-para="p1" data-pulse={selected === "p1" ? pulse : 0}>
         {revealed ? <span className="gloss">ratably over the contractual term</span> : null}
         <span className="pn">¶1</span>
-        Revenue from multi-year service agreements are recognized <mark>upon delivery of the initial service milestone</mark>.
+        Revenue from multi-year service agreements are recognized{" "}
+        <mark className="ins">
+          <span className="sr-only">inserted </span>
+          upon delivery of the initial service milestone
+        </mark>.
       </p>
       <p className={selected === "p2" ? "on" : ""} data-para="p2" data-pulse={selected === "p2" ? pulse : 0}>
         <span className="pn">¶2</span>
         <span className={struck ? "residue" : ""}>
+          {struck ? <span className="sr-only">deleted </span> : null}
           Variable consideration, including volume rebates, is constrained until it is probable that a significant reversal will not occur.
         </span>{" "}
         Estimates are reassessed each reporting period.
@@ -207,7 +224,11 @@ function FixtureNote({
       <p className={selected === "p3" ? "on" : ""} data-para="p3" data-pulse={selected === "p3" ? pulse : 0}>
         {revealed ? <span className="gloss">only upon written customer acceptance</span> : null}
         <span className="pn">¶3</span>
-        Bill-and-hold arrangements are recognized <mark>when control is deemed transferred</mark>.
+        Bill-and-hold arrangements are recognized{" "}
+        <mark className="ins">
+          <span className="sr-only">inserted </span>
+          when control is deemed transferred
+        </mark>.
       </p>
     </div>
   );
@@ -287,6 +308,10 @@ export function ManifestFace({
         <EmptyTitle>{title}</EmptyTitle>
         <EmptyDescription>{detail}</EmptyDescription>
       </EmptyHeader>
+      <p className="diff-legend">
+        <span className="ins">inserted</span>
+        <span className="residue">deleted</span>
+      </p>
     </Empty>
   );
 }

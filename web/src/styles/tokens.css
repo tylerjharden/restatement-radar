@@ -44,6 +44,7 @@
   --pass: #4FD18B;      --pass-soft: rgba(79, 209, 139, 0.12);   --pass-line: rgba(79, 209, 139, 0.40);
   --fail: #FF5F5F;      --fail-soft: rgba(255, 95, 95, 0.12);    --fail-line: rgba(255, 95, 95, 0.45);
   --drift: #F5B54A;     --drift-soft: rgba(245, 181, 74, 0.14);  --drift-line: rgba(245, 181, 74, 0.45);
+  --ins-underline: #7A4F00; /* 2px underline on inserted words; dark amber, 5.8:1 on sheet #ECE8DE */
   --omission: #FF7A45;  --omission-soft: rgba(255, 122, 69, 0.10); --omission-line: rgba(255, 122, 69, 0.55);
   --partial: var(--drift);
   --info: #7DB8FF;
@@ -87,6 +88,7 @@
   --line: rgba(20, 22, 26, 0.08); --line-2: rgba(20, 22, 26, 0.14); --line-3: rgba(20, 22, 26, 0.26);
   --text-1: #15171B; --text-2: #3D434D; --text-3: #5F6772; --text-4: #9AA0A8;
   --fair: #5F6772; --fair-soft: rgba(95, 103, 114, 0.10);
+  --ins-underline: #7A4F00;
   --bz-accent: #0E9F6E; --rr-accent: #0B7FB8; --sg-accent: #6B4FE0;
 }
 

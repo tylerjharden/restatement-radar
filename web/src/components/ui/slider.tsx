@@ -7,8 +7,15 @@ function Slider({
   value,
   min = 0,
   max = 100,
+  thumbGlyphs,
+  thumbAriaLabels,
+  valueText,
   ...props
-}: SliderPrimitive.Root.Props) {
+}: SliderPrimitive.Root.Props & {
+  thumbGlyphs?: readonly string[];
+  thumbAriaLabels?: readonly string[];
+  valueText?: (value: number, index: number) => string;
+}) {
   const _values = Array.isArray(value)
     ? value
     : Array.isArray(defaultValue)
@@ -40,8 +47,21 @@ function Slider({
           <SliderPrimitive.Thumb
             data-slot="slider-thumb"
             key={index}
+            index={index}
+            aria-label={thumbAriaLabels?.[index]}
+            getAriaValueText={
+              valueText
+                ? (_formatted: string, thumbValue: number, thumbIndex: number) => valueText(thumbValue, thumbIndex)
+                : undefined
+            }
             className="relative block size-3 shrink-0 rounded-full border border-ring bg-white ring-ring/50 transition-[color,box-shadow] select-none after:absolute after:-inset-2 hover:ring-3 focus-visible:ring-3 focus-visible:outline-hidden active:ring-3 disabled:pointer-events-none disabled:opacity-50"
-          />
+          >
+            {thumbGlyphs?.[index] ? (
+              <span className="brush-glyph" aria-hidden="true">
+                {thumbGlyphs[index]}
+              </span>
+            ) : null}
+          </SliderPrimitive.Thumb>
         ))}
       </SliderPrimitive.Control>
     </SliderPrimitive.Root>
