@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+web/node_modules/
+web/.next/
+web/out/
+web/tsconfig.tsbuildinfo
+deploy/dist/
+benchmark/cached/**
+!benchmark/cached/.gitkeep
+!benchmark/cached/raw/.gitkeep
+!benchmark/cached/prompts/.gitkeep

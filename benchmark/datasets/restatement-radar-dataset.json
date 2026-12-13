@@ -1,0 +1,1298 @@
+{
+ "dataset": "Restatement Radar v1",
+ "built": "2026-12-13",
+ "retrieved_et": "2026-12-13 12:27-12:40 ET",
+ "source": "SEC EDGAR only: data.sec.gov submissions JSON + www.sec.gov/Archives primary documents, User-Agent 'ResearchAudit contact@example.com'",
+ "leakage_rule": "Corpus = filings with filingDate <= cutoff_date_t_minus_1, where cutoff = 1 day before the EARLIEST public filing that disclosed the accounting issue (not the 4.02 date).",
+ "scoring": {
+  "unit": "(affected_period, misstated_line_item) pairs listed in ground_truth_oracle.scoring_pairs",
+  "recall": "matched pairs / total scoring_pairs",
+  "precision": "matched pairs / pairs the model flags",
+  "mechanism": "secondary: exact-match category label in accounting_mechanism_label",
+  "abstain_control": "add matched no-restatement control filers before scoring precision at scale"
+ },
+ "companies": [
+  {
+   "id": "RR-01",
+   "company_name": "Archer-Daniels-Midland Co",
+   "ticker": "ADM",
+   "cik": "0000007084",
+   "item_402_filing": {
+    "filing_date": "2024-11-05",
+    "event_date": "2024-11-04",
+    "accession": "0000007084-24-000034",
+    "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708424000034/adm-20241104.htm",
+    "items_submissions_json": "4.02",
+    "text_verified": true
+   },
+   "earliest_public_disclosure": {
+    "date": "2024-01-22",
+    "form": "8-K",
+    "items": "2.02,5.02,7.01,9.01",
+    "accession": "0001193125-24-011608",
+    "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312524011608/d737314d8k.htm",
+    "what": "CFO placed on administrative leave pending Audit Committee investigation into accounting practices in the Nutrition segment, including certain intersegment transactions; SEC voluntary document request."
+   },
+   "cutoff_date_t_minus_1": "2024-01-21",
+   "corpus_date_range": {
+    "start": "2019-01-01",
+    "end_inclusive": "2024-01-21"
+   },
+   "counts_by_form": {
+    "8-K": 47,
+    "10-Q": 15,
+    "10-Q/A": 1,
+    "DEF 14A": 5,
+    "10-K": 5,
+    "8-K/A": 1
+   },
+   "core_counts": {
+    "10-K": 5,
+    "10-Q": 15,
+    "8-K": 47,
+    "DEF 14A": 5
+   },
+   "measured_primary_doc_stripped_chars": 5860986,
+   "measured_primary_doc_tokens_est": 1465246,
+   "tokens_by_form_est": {
+    "8-K": 45291,
+    "10-Q": 579356,
+    "10-Q/A": 40407,
+    "DEF 14A": 337927,
+    "10-K": 461477,
+    "8-K/A": 787
+   },
+   "token_method": "All primary documents in range fetched live from EDGAR, HTML/iXBRL header stripped, whitespace collapsed, tokens = chars/4. Excludes 8-K EX-99 exhibits and 10-K exhibits; add those to reach the 2M+ target.",
+   "periodic_and_proxy_filings": [
+    {
+     "form": "10-K",
+     "filed": "2019-02-19",
+     "period": "2018-12-31",
+     "accession": "0000007084-19-000012",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000012/adm-20181231x10k.htm",
+     "stripped_chars": 368414
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2019-03-22",
+     "period": "2019-05-01",
+     "accession": "0001193125-19-082754",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312519082754/d692801ddef14a.htm",
+     "stripped_chars": 244155
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-04-26",
+     "period": "2019-03-31",
+     "accession": "0000007084-19-000018",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000018/adm-2019331x10q.htm",
+     "stripped_chars": 129323
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-08-01",
+     "period": "2019-06-30",
+     "accession": "0000007084-19-000028",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000028/adm-2019630x10q.htm",
+     "stripped_chars": 160394
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-10-31",
+     "period": "2019-09-30",
+     "accession": "0000007084-19-000034",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000034/adm-2019930x10q.htm",
+     "stripped_chars": 166524
+    },
+    {
+     "form": "10-K",
+     "filed": "2020-02-18",
+     "period": "2019-12-31",
+     "accession": "0000007084-20-000009",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000009/adm-20191231x10k.htm",
+     "stripped_chars": 370136
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2020-03-25",
+     "period": "2020-05-07",
+     "accession": "0001193125-20-084320",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312520084320/d865428ddef14a.htm",
+     "stripped_chars": 370043
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-05-01",
+     "period": "2020-03-31",
+     "accession": "0000007084-20-000015",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000015/adm-2020331x10q.htm",
+     "stripped_chars": 139928
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-07-30",
+     "period": "2020-06-30",
+     "accession": "0000007084-20-000025",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000025/adm-2020630x10q.htm",
+     "stripped_chars": 168733
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-10-30",
+     "period": "2020-09-30",
+     "accession": "0000007084-20-000038",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000038/adm-2020930x10q.htm",
+     "stripped_chars": 179975
+    },
+    {
+     "form": "10-K",
+     "filed": "2021-02-18",
+     "period": "2020-12-31",
+     "accession": "0000007084-21-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000008/adm-20201231.htm",
+     "stripped_chars": 387268
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2021-03-26",
+     "period": "2021-05-06",
+     "accession": "0001193125-21-095487",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312521095487/d305057ddef14a.htm",
+     "stripped_chars": 266996
+    },
+    {
+     "form": "10-Q",
+     "filed": "2021-04-28",
+     "period": "2021-03-31",
+     "accession": "0000007084-21-000018",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000018/adm-20210331.htm",
+     "stripped_chars": 127347
+    },
+    {
+     "form": "10-Q",
+     "filed": "2021-07-27",
+     "period": "2021-06-30",
+     "accession": "0000007084-21-000031",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000031/adm-20210630.htm",
+     "stripped_chars": 162492
+    },
+    {
+     "form": "10-Q",
+     "filed": "2021-10-26",
+     "period": "2021-09-30",
+     "accession": "0000007084-21-000039",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000039/adm-20210930.htm",
+     "stripped_chars": 168905
+    },
+    {
+     "form": "10-K",
+     "filed": "2022-02-17",
+     "period": "2021-12-31",
+     "accession": "0000007084-22-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000008/adm-20211231.htm",
+     "stripped_chars": 362039
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2022-03-22",
+     "period": "2022-05-05",
+     "accession": "0001193125-22-081019",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312522081019/d224373ddef14a.htm",
+     "stripped_chars": 148612
+    },
+    {
+     "form": "10-Q",
+     "filed": "2022-04-26",
+     "period": "2022-03-31",
+     "accession": "0000007084-22-000013",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000013/adm-20220331.htm",
+     "stripped_chars": 126341
+    },
+    {
+     "form": "10-Q",
+     "filed": "2022-07-26",
+     "period": "2022-06-30",
+     "accession": "0000007084-22-000023",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000023/adm-20220630.htm",
+     "stripped_chars": 162739
+    },
+    {
+     "form": "10-Q",
+     "filed": "2022-10-25",
+     "period": "2022-09-30",
+     "accession": "0000007084-22-000029",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000029/adm-20220930.htm",
+     "stripped_chars": 170027
+    },
+    {
+     "form": "10-K",
+     "filed": "2023-02-14",
+     "period": "2022-12-31",
+     "accession": "0000007084-23-000010",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000010/adm-20221231.htm",
+     "stripped_chars": 358052
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2023-03-14",
+     "period": "",
+     "accession": "0001193125-23-070173",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312523070173/d14194ddef14a.htm",
+     "stripped_chars": 321905
+    },
+    {
+     "form": "10-Q",
+     "filed": "2023-04-25",
+     "period": "2023-03-31",
+     "accession": "0000007084-23-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000017/adm-20230331.htm",
+     "stripped_chars": 127873
+    },
+    {
+     "form": "10-Q",
+     "filed": "2023-07-25",
+     "period": "2023-06-30",
+     "accession": "0000007084-23-000028",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000028/adm-20230630.htm",
+     "stripped_chars": 160790
+    },
+    {
+     "form": "10-Q/A",
+     "filed": "2023-09-11",
+     "period": "2023-06-30",
+     "accession": "0000007084-23-000033",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000033/adm-20230630.htm",
+     "stripped_chars": 161628
+    },
+    {
+     "form": "10-Q",
+     "filed": "2023-10-24",
+     "period": "2023-09-30",
+     "accession": "0000007084-23-000039",
+     "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000039/adm-20230930.htm",
+     "stripped_chars": 166033
+    }
+   ],
+   "ground_truth_oracle": {
+    "affected_periods_per_402": [
+     "FY2021",
+     "FY2022",
+     "FY2023",
+     "Q1 2024",
+     "Q2 2024 (quarterly and YTD)"
+    ],
+    "affected_periods_inside_corpus": [
+     "FY2021",
+     "FY2022",
+     "quarters of 2022 and Q1 to Q3 2023 (restated in 10-K/A Note 21)"
+    ],
+    "misstated_line_items": [
+     "Segment information note (Note 17 in 10-K, Note 13 in 10-Q): Intersegment sales/revenues, Nutrition",
+     "Intersegment sales/revenues, Ag Services and Oilseeds",
+     "Intersegment sales/revenues, Carbohydrate Solutions",
+     "Segment operating profit, Nutrition (pricing adjustments)",
+     "Segment operating profit, Carbohydrate Solutions and Ag Services and Oilseeds (pricing adjustments)"
+    ],
+    "accounting_mechanism": "Intersegment sales not at amounts approximating market as disclosed; intrasegment sales misclassified as intersegment; some AS&O/Carb Solutions transactions not accounted for consistently with revenue recognition and segment standards. 4.02 states no material impact on consolidated statements.",
+    "accounting_mechanism_label": "segment_reporting_intersegment_pricing_and_classification",
+    "quantified_impact": {
+     "source": "https://www.sec.gov/Archives/edgar/data/7084/000000708424000051/adm-20231231.htm",
+     "source_desc": "10-K/A filed 2024-11-18, Note 17 restatement tables (USD millions)",
+     "nutrition_intersegment_revenues": {
+      "originally_reported": {
+       "2021": 221,
+       "2022": 200,
+       "2023": 255
+      },
+      "restated": {
+       "2021": 48,
+       "2022": 62,
+       "2023": 48
+      }
+     },
+     "nutrition_segment_op_profit_pricing_adjustment": {
+      "2021": -59,
+      "2022": -68,
+      "2023": -31
+     },
+     "nutrition_segment_op_profit_originally_reported": {
+      "2021": 691,
+      "2022": 736,
+      "2023": 458
+     },
+     "carb_solutions_op_profit_pricing_adjustment": {
+      "2021": 35,
+      "2022": 53,
+      "2023": 30
+     },
+     "ag_services_oilseeds_op_profit_pricing_adjustment": {
+      "2021": 24,
+      "2022": 15,
+      "2023": 1
+     },
+     "ag_services_oilseeds_intersegment_revenues": {
+      "originally_reported": {
+       "2021": 3408,
+       "2022": 4123,
+       "2023": 4031
+      },
+      "restated": {
+       "2021": 1606,
+       "2022": 2045,
+       "2023": 2108
+      }
+     },
+     "carb_solutions_intersegment_revenues": {
+      "originally_reported": {
+       "2021": 1562,
+       "2022": 2375,
+       "2023": 1635
+      },
+      "restated": {
+       "2021": 955,
+       "2022": 968,
+       "2023": 918
+      }
+     }
+    },
+    "scoring_pairs": [
+     [
+      "FY2021",
+      "Nutrition intersegment sales"
+     ],
+     [
+      "FY2022",
+      "Nutrition intersegment sales"
+     ],
+     [
+      "FY2021",
+      "Nutrition segment operating profit"
+     ],
+     [
+      "FY2022",
+      "Nutrition segment operating profit"
+     ],
+     [
+      "FY2021",
+      "Carbohydrate Solutions segment operating profit"
+     ],
+     [
+      "FY2022",
+      "Carbohydrate Solutions segment operating profit"
+     ],
+     [
+      "FY2021",
+      "Ag Services and Oilseeds intersegment sales"
+     ],
+     [
+      "FY2022",
+      "Ag Services and Oilseeds intersegment sales"
+     ]
+    ],
+    "pre_cutoff_cross_filing_signals": [
+     "Segment note claims intersegment sales are presented at amounts approximating market, while Nutrition profit rises against intersegment flows the restatement later cut by 70 to 80 percent: needs the policy sentence (10-K) joined to multi-year segment tables.",
+     "Nutrition operating profit carried $59M (2021) and $68M (2022) of below-market transfer benefit, mirrored by Carbohydrate Solutions shortfalls of $35M and $53M: a zero-sum pattern visible only when both segments are read across years.",
+     "Nutrition growth targets in earnings 8-Ks and DEF 14A incentive disclosures (verify exact metric wording) give motive context that sits in different filings from the segment note."
+    ],
+    "signal_status": "Signals 1 and 2 derived from restated vs originally reported figures (verified). Signal 3 is a lead to verify in DEF 14A text."
+   }
+  },
+  {
+   "id": "RR-02",
+   "company_name": "Kraft Heinz Co",
+   "ticker": "KHC",
+   "cik": "0001637459",
+   "item_402_filing": {
+    "filing_date": "2019-05-06",
+    "event_date": "2019-05-02",
+    "accession": "0001637459-19-000033",
+    "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm",
+    "items_submissions_json": "2.02,4.02",
+    "text_verified": true
+   },
+   "earliest_public_disclosure": {
+    "date": "2019-02-21",
+    "form": "8-K",
+    "items": "2.02,9.01",
+    "accession": "0001637459-19-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000010/form8-kq42018.htm",
+    "what": "Q4 2018 earnings release (EX-99.1). The 4.02 text states the October 2018 SEC procurement subpoena was 'previously disclosed' in this Earnings Release filed 2019-02-21. Q3 2018 10-Q (2018-11-02) checked: zero hits for 'subpoena' or 'procurement'."
+   },
+   "cutoff_date_t_minus_1": "2019-02-20",
+   "corpus_date_range": {
+    "start": "2015-07-06",
+    "end_inclusive": "2019-02-20"
+   },
+   "counts_by_form": {
+    "8-K": 46,
+    "10-Q": 11,
+    "DEF 14A": 3,
+    "10-K": 3,
+    "10-Q/A": 2
+   },
+   "core_counts": {
+    "10-K": 3,
+    "10-Q": 11,
+    "8-K": 46,
+    "DEF 14A": 3
+   },
+   "measured_primary_doc_stripped_chars": 3971629,
+   "measured_primary_doc_tokens_est": 992907,
+   "tokens_by_form_est": {
+    "8-K": 55686,
+    "10-Q": 398889,
+    "DEF 14A": 152098,
+    "10-K": 315938,
+    "10-Q/A": 70295
+   },
+   "token_method": "All primary documents in range fetched live from EDGAR, HTML/iXBRL header stripped, whitespace collapsed, tokens = chars/4. Excludes 8-K EX-99 exhibits and 10-K exhibits; add those to reach the 2M+ target.",
+   "periodic_and_proxy_filings": [
+    {
+     "form": "10-Q",
+     "filed": "2015-08-10",
+     "period": "2015-06-28",
+     "accession": "0001637459-15-000021",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745915000021/khc10q62815.htm",
+     "stripped_chars": 19795
+    },
+    {
+     "form": "10-Q",
+     "filed": "2015-11-06",
+     "period": "2015-09-27",
+     "accession": "0001637459-15-000049",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745915000049/khc10q92715.htm",
+     "stripped_chars": 171800
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2016-03-03",
+     "period": "2016-04-21",
+     "accession": "0001193125-16-491751",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000119312516491751/d110322ddef14a.htm",
+     "stripped_chars": 270886
+    },
+    {
+     "form": "10-K",
+     "filed": "2016-03-03",
+     "period": "2016-01-03",
+     "accession": "0001637459-16-000100",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm",
+     "stripped_chars": 434430
+    },
+    {
+     "form": "10-Q",
+     "filed": "2016-05-05",
+     "period": "2016-04-03",
+     "accession": "0001637459-16-000147",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000147/khc10q4316.htm",
+     "stripped_chars": 130034
+    },
+    {
+     "form": "10-Q",
+     "filed": "2016-08-05",
+     "period": "2016-07-03",
+     "accession": "0001637459-16-000179",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000179/khc10q7316.htm",
+     "stripped_chars": 169904
+    },
+    {
+     "form": "10-Q",
+     "filed": "2016-11-04",
+     "period": "2016-10-02",
+     "accession": "0001637459-16-000207",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000207/khc10q10216.htm",
+     "stripped_chars": 175089
+    },
+    {
+     "form": "10-K",
+     "filed": "2017-02-23",
+     "period": "2016-12-31",
+     "accession": "0001637459-17-000007",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/khc201610k.htm",
+     "stripped_chars": 410846
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2017-03-03",
+     "period": "2017-04-19",
+     "accession": "0001637459-17-000021",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000021/kraft-heinzproxy2017.htm",
+     "stripped_chars": 167651
+    },
+    {
+     "form": "10-Q",
+     "filed": "2017-05-04",
+     "period": "2017-04-01",
+     "accession": "0001637459-17-000081",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000081/khc2017q110q.htm",
+     "stripped_chars": 118392
+    },
+    {
+     "form": "10-Q",
+     "filed": "2017-08-04",
+     "period": "2017-07-01",
+     "accession": "0001637459-17-000101",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000101/form10-qq22017.htm",
+     "stripped_chars": 144638
+    },
+    {
+     "form": "10-Q",
+     "filed": "2017-11-07",
+     "period": "2017-09-30",
+     "accession": "0001637459-17-000118",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000118/form10-qq32017.htm",
+     "stripped_chars": 156343
+    },
+    {
+     "form": "10-Q/A",
+     "filed": "2017-11-07",
+     "period": "2017-07-01",
+     "accession": "0001637459-17-000117",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000117/form10-qaq22017.htm",
+     "stripped_chars": 153755
+    },
+    {
+     "form": "10-Q/A",
+     "filed": "2017-11-07",
+     "period": "2017-04-01",
+     "accession": "0001637459-17-000116",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000116/form10-qaq12017.htm",
+     "stripped_chars": 127426
+    },
+    {
+     "form": "10-K",
+     "filed": "2018-02-16",
+     "period": "2017-12-30",
+     "accession": "0001637459-18-000015",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm",
+     "stripped_chars": 418477
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2018-03-02",
+     "period": "2018-04-23",
+     "accession": "0001637459-18-000028",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000028/kraft-heinzproxy2018.htm",
+     "stripped_chars": 169857
+    },
+    {
+     "form": "10-Q",
+     "filed": "2018-05-03",
+     "period": "2018-03-31",
+     "accession": "0001637459-18-000099",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000099/form10-qq12018.htm",
+     "stripped_chars": 139525
+    },
+    {
+     "form": "10-Q",
+     "filed": "2018-08-03",
+     "period": "2018-06-30",
+     "accession": "0001637459-18-000116",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000116/form10-qq22018.htm",
+     "stripped_chars": 173441
+    },
+    {
+     "form": "10-Q",
+     "filed": "2018-11-02",
+     "period": "2018-09-29",
+     "accession": "0001637459-18-000124",
+     "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000124/form10-qq32018.htm",
+     "stripped_chars": 196595
+    }
+   ],
+   "ground_truth_oracle": {
+    "affected_periods_per_402": [
+     "FY2016",
+     "FY2017",
+     "Q1 to Q4 2017 quarterly and YTD",
+     "Q1 to Q3 2018 quarterly and YTD (nine months ended 2018-09-29)"
+    ],
+    "affected_periods_inside_corpus": [
+     "FY2016",
+     "FY2017",
+     "Q1 to Q3 2018"
+    ],
+    "misstated_line_items": [
+     "Cost of products sold (understated)",
+     "Gross profit / operating income (overstated, derivative)"
+    ],
+    "accounting_mechanism": "Procurement misconduct: timing of recognizing certain supplier cost and rebate elements (supplier contracts), found by Audit Committee investigation after SEC subpoena.",
+    "accounting_mechanism_label": "supplier_rebate_and_cost_timing",
+    "quantified_impact": {
+     "source": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm",
+     "total_adjustments_usd_m": 208,
+     "recorded_in_q4_2018_furnished_usd_m": 27,
+     "cumulative_net_prior_misstatement_usd_m": 181,
+     "cost_of_products_sold_increase_usd_m": {
+      "2015": 25,
+      "2016": 26,
+      "2017": 100,
+      "2018_furnished": 30
+     }
+    },
+    "scoring_pairs": [
+     [
+      "FY2016",
+      "Cost of products sold"
+     ],
+     [
+      "FY2017",
+      "Cost of products sold"
+     ],
+     [
+      "Q1-Q3 2018",
+      "Cost of products sold"
+     ]
+    ],
+    "pre_cutoff_cross_filing_signals": [
+     "Cost savings and margin claims in earnings 8-Ks vs cost of products sold trends in 10-Q/10-K: the 2017 $100M understatement is the year's outlier.",
+     "Earlier, separate Item 4.02 8-K filed 2017-11-06 (0001193125-17-334467) sits inside the corpus: prior restatement history raises the base rate (topic not yet read; Turing should keep it in corpus and note it).",
+     "Supplier/procurement language across 10-K MD&A vs 10-Q MD&A (lead to verify)."
+    ],
+    "signal_status": "Quantified impact verified from 4.02 text. Signals are leads, not verified quotations."
+   }
+  },
+  {
+   "id": "RR-03",
+   "company_name": "Plug Power Inc.",
+   "ticker": "PLUG",
+   "cik": "0001093691",
+   "item_402_filing": {
+    "filing_date": "2021-03-16",
+    "event_date": "2021-03-16 (determination 2021-03-12)",
+    "accession": "0001104659-21-037184",
+    "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465921037184/tm219753d1_8k.htm",
+    "items_submissions_json": "2.06,4.02",
+    "text_verified": true
+   },
+   "earliest_public_disclosure": {
+    "date": "2021-03-02",
+    "form": "NT 10-K",
+    "accession": "0001104659-21-030324",
+    "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465921030324/tm218371d1_nt10k.htm",
+    "what": "Late filing notice naming review of R&D vs Costs of Goods Sold classification and recoverability of right of use assets for certain leases; possible adjustments to prior periods."
+   },
+   "cutoff_date_t_minus_1": "2021-03-01",
+   "corpus_date_range": {
+    "start": "2017-01-01",
+    "end_inclusive": "2021-03-01"
+   },
+   "counts_by_form": {
+    "8-K": 68,
+    "10-Q": 12,
+    "DEF 14A": 5,
+    "10-K": 4,
+    "10-K/A": 1
+   },
+   "core_counts": {
+    "10-K": 4,
+    "10-Q": 12,
+    "8-K": 68,
+    "DEF 14A": 5
+   },
+   "measured_primary_doc_stripped_chars": 5325697,
+   "measured_primary_doc_tokens_est": 1331424,
+   "tokens_by_form_est": {
+    "8-K": 100558,
+    "10-Q": 610571,
+    "DEF 14A": 254739,
+    "10-K": 343702,
+    "10-K/A": 21853
+   },
+   "token_method": "All primary documents in range fetched live from EDGAR, HTML/iXBRL header stripped, whitespace collapsed, tokens = chars/4. Excludes 8-K EX-99 exhibits and 10-K exhibits; add those to reach the 2M+ target.",
+   "periodic_and_proxy_filings": [
+    {
+     "form": "10-K",
+     "filed": "2017-03-10",
+     "period": "2016-12-31",
+     "accession": "0001558370-17-001631",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017001631/plug-20161231x10k.htm",
+     "stripped_chars": 286643
+    },
+    {
+     "form": "10-K/A",
+     "filed": "2017-05-01",
+     "period": "2016-12-31",
+     "accession": "0001104659-17-028318",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465917028318/a17-12107_110ka.htm",
+     "stripped_chars": 87414
+    },
+    {
+     "form": "10-Q",
+     "filed": "2017-05-09",
+     "period": "2017-03-31",
+     "accession": "0001558370-17-004026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017004026/plug-20170331x10q.htm",
+     "stripped_chars": 116756
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2017-05-23",
+     "period": "2017-06-28",
+     "accession": "0001047469-17-003579",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746917003579/a2232258zdef14a.htm",
+     "stripped_chars": 268775
+    },
+    {
+     "form": "10-Q",
+     "filed": "2017-08-08",
+     "period": "2017-06-30",
+     "accession": "0001558370-17-006291",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017006291/plug-20170630x10q.htm",
+     "stripped_chars": 147691
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2017-09-18",
+     "period": "2017-10-23",
+     "accession": "0001047469-17-005923",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746917005923/a2233315zdef14a.htm",
+     "stripped_chars": 150253
+    },
+    {
+     "form": "10-Q",
+     "filed": "2017-11-08",
+     "period": "2017-09-30",
+     "accession": "0001558370-17-008557",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017008557/plug-20170930x10q.htm",
+     "stripped_chars": 158394
+    },
+    {
+     "form": "10-K",
+     "filed": "2018-03-12",
+     "period": "2017-12-31",
+     "accession": "0001558370-18-001828",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018001828/plug-20171231x10k.htm",
+     "stripped_chars": 308837
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2018-03-30",
+     "period": "2018-05-16",
+     "accession": "0001047469-18-002388",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746918002388/a2235119zdef14a.htm",
+     "stripped_chars": 173508
+    },
+    {
+     "form": "10-Q",
+     "filed": "2018-05-10",
+     "period": "2018-03-31",
+     "accession": "0001558370-18-004683",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018004683/plug-20180331x10q.htm",
+     "stripped_chars": 166444
+    },
+    {
+     "form": "10-Q",
+     "filed": "2018-08-09",
+     "period": "2018-06-30",
+     "accession": "0001558370-18-006886",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018006886/plug-20180630x10q.htm",
+     "stripped_chars": 189887
+    },
+    {
+     "form": "10-Q",
+     "filed": "2018-11-09",
+     "period": "2018-09-30",
+     "accession": "0001558370-18-009196",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018009196/plug-20180930x10q.htm",
+     "stripped_chars": 212607
+    },
+    {
+     "form": "10-K",
+     "filed": "2019-03-13",
+     "period": "2018-12-31",
+     "accession": "0001558370-19-001929",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019001929/plug-20181231x10k.htm",
+     "stripped_chars": 373896
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2019-04-05",
+     "period": "2019-05-09",
+     "accession": "0001047469-19-001996",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746919001996/a2238347zdef14a.htm",
+     "stripped_chars": 240593
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-05-08",
+     "period": "2019-03-31",
+     "accession": "0001558370-19-004508",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019004508/plug-20190331x10q.htm",
+     "stripped_chars": 188407
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-08-09",
+     "period": "2019-06-30",
+     "accession": "0001558370-19-007894",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019007894/plug-20190630x10q.htm",
+     "stripped_chars": 204368
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-11-08",
+     "period": "2019-09-30",
+     "accession": "0001558370-19-010607",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019010607/plug-20190930x10q.htm",
+     "stripped_chars": 223487
+    },
+    {
+     "form": "10-K",
+     "filed": "2020-03-10",
+     "period": "2019-12-31",
+     "accession": "0001558370-20-002267",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020002267/plug-20191231x10k.htm",
+     "stripped_chars": 405432
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2020-04-29",
+     "period": "2020-06-05",
+     "accession": "0001047469-20-002700",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746920002700/a2241489zdef14a.htm",
+     "stripped_chars": 185827
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-05-08",
+     "period": "2020-03-31",
+     "accession": "0001558370-20-005975",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020005975/plug-20200331x10q.htm",
+     "stripped_chars": 292634
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-08-10",
+     "period": "2020-06-30",
+     "accession": "0001558370-20-010213",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020010213/plug-20200630x10q.htm",
+     "stripped_chars": 276225
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-11-09",
+     "period": "2020-09-30",
+     "accession": "0001558370-20-013381",
+     "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020013381/plug-20200930x10q.htm",
+     "stripped_chars": 265384
+    }
+   ],
+   "ground_truth_oracle": {
+    "affected_periods_per_402": [
+     "FY2018",
+     "FY2019",
+     "Q1 to Q3 2019",
+     "Q1 to Q3 2020",
+     "Q4/FY2020 results in shareholder letter 8-K filed 2021-02-25"
+    ],
+    "affected_periods_inside_corpus": [
+     "FY2018",
+     "FY2019",
+     "Q1 to Q3 2019",
+     "Q1 to Q3 2020",
+     "FY2020 shareholder letter 8-K 0001104659-21-027740 (in corpus, later declared non-reliant)"
+    ],
+    "misstated_line_items": [
+     "Right of use assets and finance obligations (sale/leaseback)",
+     "Loss accrual for service contracts / provision for loss contracts",
+     "Impairment of long-lived assets",
+     "Research and development expense vs cost of revenue (gross profit)",
+     "Bonus expense (Q3 2020)",
+     "Deemed dividend on Series E preferred (2019)"
+    ],
+    "accounting_mechanism": "Per 4.02: errors in (i) ROU Accounting, (ii) loss accruals for certain service contracts, (iii) impairment of long-lived assets, (iv) classification of expenses previously in R&D.",
+    "accounting_mechanism_label": "lease_rou_service_loss_accrual_impairment_expense_classification",
+    "quantified_impact": {
+     "source": "https://www.sec.gov/Archives/edgar/data/1093691/000155837021007147/plug-20201231x10k.htm",
+     "source_desc": "FY2020 10-K filed 2021-05-14, restatement items",
+     "rou_asset_overstatement_2019_usd_m": 112.7,
+     "loss_contract_provision_understatement_2018_usd_m": 5.3,
+     "loss_contract_benefit_understatement_2019_usd_m": 1.6,
+     "gross_profit_overstatement_usd_m": {
+      "2019": 19.5,
+      "2018": 21.2
+     },
+     "deemed_dividend_2019_usd_m": 1.8,
+     "opening_accumulated_deficit_correction_2018_usd_m": 3.4,
+     "bonus_expense_understatement_q3_2020_usd_m": 5.3,
+     "equity_cumulative_adjustments_usd_k": {
+      "2017-12-31": -3417,
+      "2018-12-31": -6301,
+      "2019-12-31": -4775
+     }
+    },
+    "scoring_pairs": [
+     [
+      "FY2019",
+      "Right of use assets"
+     ],
+     [
+      "FY2019",
+      "Gross profit / R&D vs cost of revenue"
+     ],
+     [
+      "FY2018",
+      "Gross profit / R&D vs cost of revenue"
+     ],
+     [
+      "FY2018",
+      "Loss accrual for service contracts"
+     ],
+     [
+      "FY2019",
+      "Loss accrual for service contracts"
+     ],
+     [
+      "Q3 2020",
+      "Bonus expense"
+     ],
+     [
+      "FY2019",
+      "Deemed dividend"
+     ]
+    ],
+    "pre_cutoff_cross_filing_signals": [
+     "Sale/leaseback finance obligations described in 8-K deal filings and 10-K lease notes vs ROU asset carrying values: the $112.7M ROU overstatement needs deal terms joined to the balance sheet.",
+     "Persistent negative gross margins on fuel cell service and PPA revenue in 10-Qs vs positive gross margin guidance in shareholder letter 8-Ks.",
+     "R&D line vs cost of revenue mix shifting as revenue scales, read across 3 years of 10-K/10-Q."
+    ],
+    "signal_status": "Quantified impact verified. Signals are leads."
+   }
+  },
+  {
+   "id": "RR-04",
+   "company_name": "SunPower Corp (legacy registrant)",
+   "ticker": "SPWR (delisted; current SPWR ticker maps to a different CIK 0001838987)",
+   "cik": "0000867773",
+   "item_402_filing": {
+    "filing_date": "2023-10-24",
+    "event_date": "2023-10-18 (Audit Committee determination 2023-10-19)",
+    "accession": "0000867773-23-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000089/spwr-20231018.htm",
+    "items_submissions_json": "4.02,5.02,9.01",
+    "text_verified": true
+   },
+   "earliest_public_disclosure": {
+    "date": "2023-10-24",
+    "form": "8-K",
+    "accession": "0000867773-23-000089",
+    "what": "The 4.02 itself is the earliest disclosure found. Checked: NT 10-K 2023-03-02 (generic 'unanticipated delays', no issue named; stays in corpus); 8-K 2023-09-13 CAO resignation states no disagreement (stays in corpus)."
+   },
+   "cutoff_date_t_minus_1": "2023-10-23",
+   "corpus_date_range": {
+    "start": "2019-01-01",
+    "end_inclusive": "2023-10-23"
+   },
+   "counts_by_form": {
+    "8-K": 82,
+    "10-Q": 14,
+    "DEF 14A": 5,
+    "10-K": 5,
+    "NT 10-K": 1,
+    "8-K/A": 3
+   },
+   "core_counts": {
+    "10-K": 5,
+    "10-Q": 14,
+    "8-K": 82,
+    "DEF 14A": 5
+   },
+   "measured_primary_doc_stripped_chars": 7671747,
+   "measured_primary_doc_tokens_est": 1917936,
+   "tokens_by_form_est": {
+    "8-K": 120579,
+    "10-Q": 715746,
+    "DEF 14A": 317514,
+    "10-K": 759801,
+    "NT 10-K": 1404,
+    "8-K/A": 2890
+   },
+   "token_method": "All primary documents in range fetched live from EDGAR, HTML/iXBRL header stripped, whitespace collapsed, tokens = chars/4. Excludes 8-K EX-99 exhibits and 10-K exhibits; add those to reach the 2M+ target.",
+   "periodic_and_proxy_filings": [
+    {
+     "form": "10-K",
+     "filed": "2019-02-14",
+     "period": "2018-12-30",
+     "accession": "0000867773-19-000006",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000006/spwr_12302018x10-k.htm",
+     "stripped_chars": 753150
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2019-04-05",
+     "period": "2019-05-16",
+     "accession": "0001140361-19-006550",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036119006550/bp17328x2_def14a.htm",
+     "stripped_chars": 278291
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-05-10",
+     "period": "2019-03-31",
+     "accession": "0000867773-19-000023",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000023/spwr0331201910-q.htm",
+     "stripped_chars": 243118
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-08-01",
+     "period": "2019-06-30",
+     "accession": "0000867773-19-000047",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000047/spwr0630201910-q.htm",
+     "stripped_chars": 259322
+    },
+    {
+     "form": "10-Q",
+     "filed": "2019-10-31",
+     "period": "2019-09-29",
+     "accession": "0000867773-19-000066",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000066/spwr0929201910-q.htm",
+     "stripped_chars": 286554
+    },
+    {
+     "form": "10-K",
+     "filed": "2020-02-18",
+     "period": "2019-12-29",
+     "accession": "0000867773-20-000010",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000010/spwr-20191229.htm",
+     "stripped_chars": 681584
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2020-04-03",
+     "period": "2020-05-14",
+     "accession": "0001140361-20-007880",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036120007880/nc10009729x2_def14a.htm",
+     "stripped_chars": 267956
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-05-08",
+     "period": "2020-03-29",
+     "accession": "0000867773-20-000041",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000041/spwr-20200329.htm",
+     "stripped_chars": 265813
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-08-05",
+     "period": "2020-06-28",
+     "accession": "0000867773-20-000076",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000076/spwr-20200628.htm",
+     "stripped_chars": 301015
+    },
+    {
+     "form": "10-Q",
+     "filed": "2020-10-30",
+     "period": "2020-09-27",
+     "accession": "0000867773-20-000098",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000098/spwr-20200927.htm",
+     "stripped_chars": 278313
+    },
+    {
+     "form": "10-K",
+     "filed": "2021-02-22",
+     "period": "2021-01-03",
+     "accession": "0000867773-21-000026",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000026/spwr-20210103.htm",
+     "stripped_chars": 580877
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2021-04-02",
+     "period": "2021-05-13",
+     "accession": "0001140361-21-011347",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036121011347/nc10021702x2_def14a.htm",
+     "stripped_chars": 252947
+    },
+    {
+     "form": "10-Q",
+     "filed": "2021-05-06",
+     "period": "2021-04-04",
+     "accession": "0000867773-21-000045",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000045/spwr-20210404.htm",
+     "stripped_chars": 150658
+    },
+    {
+     "form": "10-Q",
+     "filed": "2021-08-04",
+     "period": "2021-07-04",
+     "accession": "0000867773-21-000060",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000060/spwr-20210704.htm",
+     "stripped_chars": 165292
+    },
+    {
+     "form": "10-Q",
+     "filed": "2021-11-04",
+     "period": "2021-10-03",
+     "accession": "0000867773-21-000076",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000076/spwr-20211003.htm",
+     "stripped_chars": 175081
+    },
+    {
+     "form": "10-K",
+     "filed": "2022-02-25",
+     "period": "2022-01-02",
+     "accession": "0000867773-22-000016",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000016/spwr-20220102.htm",
+     "stripped_chars": 539864
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2022-04-01",
+     "period": "2022-05-12",
+     "accession": "0001140361-22-012604",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036122012604/ny20002230x2_def14a.htm",
+     "stripped_chars": 243221
+    },
+    {
+     "form": "10-Q",
+     "filed": "2022-05-06",
+     "period": "2022-04-03",
+     "accession": "0000867773-22-000029",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000029/spwr-20220403.htm",
+     "stripped_chars": 142050
+    },
+    {
+     "form": "10-Q",
+     "filed": "2022-08-03",
+     "period": "2022-07-03",
+     "accession": "0000867773-22-000055",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000055/spwr-20220703.htm",
+     "stripped_chars": 151241
+    },
+    {
+     "form": "10-Q",
+     "filed": "2022-11-08",
+     "period": "2022-10-02",
+     "accession": "0000867773-22-000089",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000089/spwr-20221002.htm",
+     "stripped_chars": 166805
+    },
+    {
+     "form": "NT 10-K",
+     "filed": "2023-03-02",
+     "period": "2023-01-01",
+     "accession": "0000867773-23-000020",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000020/formnt10-k.htm",
+     "stripped_chars": 5619
+    },
+    {
+     "form": "10-K",
+     "filed": "2023-03-10",
+     "period": "2023-01-01",
+     "accession": "0000867773-23-000026",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000026/spwr-20230101.htm",
+     "stripped_chars": 483732
+    },
+    {
+     "form": "DEF 14A",
+     "filed": "2023-03-31",
+     "period": "",
+     "accession": "0001140361-23-015089",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036123015089/ny20006690x2_def14.htm",
+     "stripped_chars": 227642
+    },
+    {
+     "form": "10-Q",
+     "filed": "2023-05-03",
+     "period": "2023-04-02",
+     "accession": "0000867773-23-000052",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000052/spwr-20230402.htm",
+     "stripped_chars": 125422
+    },
+    {
+     "form": "10-Q",
+     "filed": "2023-08-02",
+     "period": "2023-07-02",
+     "accession": "0000867773-23-000081",
+     "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000081/spwr-20230702.htm",
+     "stripped_chars": 152301
+    }
+   ],
+   "ground_truth_oracle": {
+    "affected_periods_per_402": [
+     "FY2022 (year ended 2023-01-01)",
+     "Q1 2023 (ended 2023-04-02)",
+     "Q2 2023 (ended 2023-07-02)"
+    ],
+    "affected_periods_inside_corpus": [
+     "FY2022",
+     "Q1 2023",
+     "Q2 2023"
+    ],
+    "misstated_line_items": [
+     "Inventories (consignment inventory of microinverter components overstated)",
+     "Cost of revenue (understated)"
+    ],
+    "accounting_mechanism": "Value of consignment inventory of microinverter components at third-party locations overstated; MI cost consumption in module manufacturing inaccurately recorded starting Q1 FY2022; PPI dealer inventory reconciliation deficiencies.",
+    "accounting_mechanism_label": "inventory_overstatement_cogs_understatement",
+    "quantified_impact": {
+     "source_402": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000089/spwr-20231018.htm",
+     "preliminary_range_usd_m": [
+      16,
+      20
+     ],
+     "source_restated": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000117/spwr-20230101.htm",
+     "inventories_restatement_adjustment_2023_01_01_usd_k": -21084,
+     "inventories_as_previously_reported_vs_restated_usd_k": [
+      316815,
+      295731
+     ]
+    },
+    "scoring_pairs": [
+     [
+      "FY2022",
+      "Inventories"
+     ],
+     [
+      "FY2022",
+      "Cost of revenue"
+     ],
+     [
+      "Q1 2023",
+      "Inventories/Cost of revenue"
+     ],
+     [
+      "Q2 2023",
+      "Inventories/Cost of revenue"
+     ]
+    ],
+    "pre_cutoff_cross_filing_signals": [
+     "Inventory grew from $214.4M (2022-01-02) to $316.8M (2023-01-01) as reported, while gross margin trends in earnings 8-Ks diverge: requires balance sheet plus MD&A plus press releases.",
+     "NT 10-K 2023-03-02 cites unanticipated delays compiling information for the audit.",
+     "Principal accounting officer resignation 8-K 2023-09-13, weeks before the Q3 close that surfaced the error."
+    ],
+    "signal_status": "Inventory figures and both filings verified; interpretation is a lead.",
+    "excluded_post_cutoff_note": "Second Item 4.02 8-K 2024-04-23 (0000867773-24-000047) covers capitalized deferred costs and commission classification for the restated periods; post-cutoff, do NOT add to scoring for this cutoff."
+   }
+  }
+ ],
+ "dropped_candidates": [
+  {
+   "ticker": "SMCI",
+   "reason": "No 4.02 for the 2024 matter in submissions JSON. A 2018-11-15 4.02 exists (0001628280-18-014419) but earliest disclosure traces to NT 10-K 2017-08-29 and pre-2017 history sits in an older submissions file; not locked in time. Candidate RR-05 if needed."
+  },
+  {
+   "ticker": "M",
+   "reason": "No 8-K with Item 4.02 in submissions JSON (recent block back to 2016-05)."
+  },
+  {
+   "ticker": "CC",
+   "reason": "No 8-K with Item 4.02 in submissions JSON."
+  },
+  {
+   "ticker": "CHPT",
+   "reason": "2021-05-05 4.02 is the SPAC warrant reclassification wave; mechanical, no cross-filing fraud signal."
+  },
+  {
+   "ticker": "UAA/PTON/HTZ",
+   "reason": "No Item 4.02 in submissions JSON recent block."
+  },
+  {
+   "ticker": "KHC 2017",
+   "reason": "2017-11-06 4.02 not used as a target; kept in RR-02 corpus as context."
+  }
+ ]
+}

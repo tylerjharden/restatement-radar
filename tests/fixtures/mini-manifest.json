@@ -1,0 +1,61 @@
+{
+  "dataset": "fixture",
+  "companies": [
+    {
+      "id": "POS",
+      "company_name": "Example Co",
+      "ticker": "EX",
+      "cik": "0000000001",
+      "cutoff_date_t_minus_1": "2020-08-14",
+      "corpus_date_range": {"start": "2019-01-01", "end_inclusive": "2020-08-14"},
+      "item_402_filing": {
+        "filing_date": "2020-08-15",
+        "accession": "0000000001-20-000099",
+        "url": "https://www.sec.gov/Archives/0000000001-20-000099"
+      },
+      "earliest_public_disclosure": {
+        "date": "2020-08-15",
+        "accession": "0000000001-20-000099",
+        "form": "8-K"
+      },
+      "filings": [
+        {
+          "form": "10-K",
+          "filed": "2020-02-14",
+          "period": "2019-12-31",
+          "accession": "0000000001-20-000001",
+          "url": "https://www.sec.gov/Archives/0000000001-20-000001",
+          "stripped_chars": 80,
+          "text": "Note 1. Revenue\nRevenue is recognized when control transfers.\n"
+        }
+      ],
+      "ground_truth_oracle": {
+        "accounting_mechanism_label": "revenue_timing",
+        "scoring_pairs": [["FY2019", "Revenue"]]
+      }
+    },
+    {
+      "id": "CTRL",
+      "company_name": "Control Co",
+      "ticker": "CTRL",
+      "cik": "0000000002",
+      "is_control": true,
+      "cutoff_date_t_minus_1": "2020-08-14",
+      "corpus_date_range": {"start": "2019-01-01", "end_inclusive": "2020-08-14"},
+      "filings": [
+        {
+          "form": "10-K",
+          "filed": "2020-02-20",
+          "period": "2019-12-31",
+          "accession": "0000000002-20-000001",
+          "url": "https://www.sec.gov/Archives/0000000002-20-000001",
+          "stripped_chars": 40,
+          "text": "Note 1. Revenue\nRevenue is recognized when control transfers.\n"
+        }
+      ],
+      "ground_truth_oracle": {
+        "scoring_pairs": []
+      }
+    }
+  ]
+}
