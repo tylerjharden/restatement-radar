@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tylerjharden.dev/restatement-radar/benchmark.schema.json",
+  "title": "Restatement Radar scorecard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "provenance", "case_ids", "scorecard"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source"],
+      "properties": {
+        "source": { "enum": ["fixture", "live"] },
+        "runId": { "type": "string" },
+        "date": { "type": "string" }
+      }
+    },
+    "case_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "scorecard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["n", "cases", "title", "slots", "systems"],
+      "properties": {
+        "n": { "const": 3 },
+        "cases": { "type": "integer", "minimum": 1 },
+        "title": { "type": "string" },
+        "slots": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key", "label"],
+            "properties": {
+              "key": { "type": "string" },
+              "label": { "type": "string" },
+              "lowerIsBetter": { "type": "boolean" }
+            }
+          }
+        },
+        "systems": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["system", "name", "descriptor", "metrics", "verification"],
+            "properties": {
+              "system": { "enum": ["savant", "fair_rag_rr"] },
+              "name": { "type": "string" },
+              "descriptor": { "type": "string" },
+              "metrics": { "type": "object" },
+              "verification": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["label", "passed", "of"],
+                "properties": {
+                  "label": { "type": "string" },
+                  "passed": { "type": "integer", "minimum": 0 },
+                  "of": { "const": 3 }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

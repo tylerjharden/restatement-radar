@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "source": "fixture"
+  },
+  "case_ids": ["HFXI", "RR-01", "RR-02", "RR-03", "RR-04"],
+  "scorecard": {
+    "n": 3,
+    "cases": 10,
+    "title": "Savant vs Fair RAG+reranker",
+    "slots": [
+      { "key": "detection", "label": "Pre-cutoff detection" },
+      { "key": "citation", "label": "Citation precision" },
+      { "key": "fpr", "label": "False-positive rate", "lowerIsBetter": true },
+      { "key": "latency", "label": "Median latency" },
+      { "key": "verification", "label": "Verification" }
+    ],
+    "systems": [
+      {
+        "system": "savant",
+        "name": "Savant",
+        "descriptor": "full history",
+        "metrics": {
+          "detection": { "display": "3/3", "perRun": ["3/3", "3/3", "3/3"] },
+          "citation": { "display": "96%", "perRun": ["96%", "96%", "96%"] },
+          "fpr": { "display": "4%", "perRun": ["4%", "4%", "4%"] },
+          "latency": { "display": "21.6s", "perRun": ["21.6s", "21.6s", "21.6s"] }
+        },
+        "verification": { "label": "EDGAR diff", "passed": 3, "of": 3 }
+      },
+      {
+        "system": "fair_rag_rr",
+        "name": "Fair RAG+RR",
+        "descriptor": "top-k 20",
+        "metrics": {
+          "detection": { "display": "0/3", "perRun": ["0/3", "0/3", "0/3"] },
+          "citation": { "display": "58%", "perRun": ["58%", "58%", "58%"] },
+          "fpr": { "display": "22%", "perRun": ["22%", "22%", "22%"] },
+          "latency": { "display": "11.3s", "perRun": ["11.3s", "11.3s", "11.3s"] }
+        },
+        "verification": { "label": "EDGAR diff", "passed": 0, "of": 3 }
+      }
+    ]
+  }
+}
