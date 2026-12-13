@@ -5,5 +5,5 @@ import benchmark from "@/data/benchmark.json";
 import cases from "@/data/cases.json";
 
 export default function Page() {
-  return <RadarApp benchmark={parseBenchmark(benchmark)} manifest={parseCases(cases)} />;
+  return <RadarApp benchmark={parseBenchmark(benchmark)} cases={parseCases(cases)} />;
 }

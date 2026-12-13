@@ -1,347 +1,443 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { DiffView } from "@/components/DiffView";
-import { Scorecard } from "@/components/Scorecard";
-import { Timeline, type TimelineNode } from "@/components/Timeline";
+import { Badge } from "@/components/ui/badge";
+import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
+import { Item, ItemContent, ItemGroup, ItemTitle } from "@/components/ui/item";
+import { Kbd } from "@/components/ui/kbd";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
+import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from "@/components/ui/resizable";
+import { Separator } from "@/components/ui/separator";
+import { Slider } from "@/components/ui/slider";
+import { Skeleton } from "@/components/ui/skeleton";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { LiveReadout } from "@/components/live-readout";
 import {
-  FIXTURE_BARRIER_X,
-  FIXTURE_BASE_ID,
-  FIXTURE_COMPARE_ID,
-  FIXTURE_ID,
-  FIXTURE_ITEM_402_DATE,
-  FIXTURE_LEAD_DAYS,
-  FIXTURE_LEDGER,
-  FIXTURE_NODES,
-} from "@/lib/fixture";
-import type { Benchmark, ManifestCase } from "@/lib/types";
+  CutoffBlade,
+  FIXTURE_SHEETS,
+  ManifestFace,
+  PalimpsestStack,
+  type SheetModel,
+} from "@/components/palimpsest-stack";
+import { ScoreLedger } from "@/components/score-ledger";
+import { ToolPartRow } from "@/components/tool-part-row";
+import type { Benchmark } from "@/lib/types";
+import type { ManifestCase } from "@/lib/types";
+import {
+  FIXTURE_RUN,
+  driftRevealed,
+  visibleParts,
+  type RadarMessage,
+  type RunMeta,
+} from "@/lib/drift";
+import { FIXTURE_LEAD_DAYS } from "@/lib/fixture";
 
-type Theme = "dark" | "paper";
-type Mode = "split" | "unified";
+const ERASURE = [
+  { para: "p2", op: "DELETED", title: "Rebate constraint clause", cite: "¶2 · p.18 → p.74" },
+  { para: "p1", op: "MUTATED", title: "Ratable timing to milestone", cite: "¶1 · p.18 → p.74" },
+  { para: "p3", op: "MUTATED", title: "Acceptance test softened", cite: "¶3 · p.18 → p.74" },
+] as const;
 
-function themeName(theme: Theme): string {
-  switch (theme) {
-    case "dark":
-      return "Dark";
-    case "paper":
-      return "Paper";
-    default: {
-      const neverTheme: never = theme;
-      return neverTheme;
-    }
-  }
-}
+type ThemeName = "dark" | "paper";
 
-function manifestTimeline(row: ManifestCase): { nodes: TimelineNode[]; barrierX: number; width: number } {
-  const step = 92;
-  const nodes = row.filings.map((filing, index) => ({
+type CaseChoice = {
+  id: string;
+  ticker: string;
+  name: string;
+  caseIndex: string;
+};
+
+function manifestSheets(item: ManifestCase): SheetModel[] {
+  const filings = [...item.filings].sort((a, b) => a.filed.localeCompare(b.filed)).slice(-5);
+  return filings.map((filing) => ({
     id: filing.accession,
-    label: filing.form,
-    dateLabel: filing.filed,
-    drift: "none" as const,
-    postCutoff: false,
-    x: 48 + index * step,
+    tab: filing.period ? `${filing.form} ${filing.period}` : filing.form,
+    form: filing.form,
+    filed: filing.filed,
+    note: filing.form,
+    cite: filing.accession,
   }));
-  const barrierX = 48 + row.filings.length * step + 24;
-  return { nodes, barrierX, width: Math.max(1400, barrierX + 180) };
 }
 
-export function RadarApp({ benchmark, manifest }: { benchmark: Benchmark; manifest: ManifestCase[] }) {
-  const [caseId, setCaseId] = useState(FIXTURE_ID);
-  const [theme, setTheme] = useState<Theme>("dark");
-  const [mode, setMode] = useState<Mode>("split");
-  const [baseId, setBaseId] = useState(FIXTURE_BASE_ID);
-  const [compareId, setCompareId] = useState(FIXTURE_COMPARE_ID);
-  const [ledgerId, setLedgerId] = useState(FIXTURE_LEDGER[0].id);
-  const [pulseId, setPulseId] = useState<string | null>(null);
-  const [ready, setReady] = useState(false);
-  const active = manifest.find((row) => row.id === caseId) ?? null;
-  const fixture = caseId === FIXTURE_ID;
+function metaFor(count: number, total: number, playing: boolean): RunMeta {
+  const base = FIXTURE_RUN.metadata ?? {
+    runId: "fixture",
+    run: 1 as const,
+    system: "savant" as const,
+    step: 31,
+    steps: 31,
+    tokens: 212000,
+    elapsedMs: 21600,
+    source: "fixture" as const,
+  };
+  if (!playing) return base;
+  const step = Math.max(1, Math.round((base.steps * count) / total));
+  return { ...base, step: Math.min(step, base.steps), elapsedMs: Math.round((base.elapsedMs * count) / total) };
+}
 
-  const timeline = useMemo(() => {
-    if (fixture || !active) {
-      return { nodes: FIXTURE_NODES, barrierX: FIXTURE_BARRIER_X, width: 1400 };
-    }
-    return manifestTimeline(active);
-  }, [active, fixture]);
+export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: ManifestCase[] }) {
+  const choices: CaseChoice[] = [
+    { id: "HFXI", ticker: "HFXI", name: "Halvorsen Fixture Industries", caseIndex: "07/10" },
+    ...cases.map((item) => ({ id: item.id, ticker: item.ticker, name: item.company_name, caseIndex: item.id })),
+  ];
+  const [caseId, setCaseId] = useState("HFXI");
+  const [theme, setTheme] = useState<ThemeName>("dark");
+  const [open, setOpen] = useState(false);
+  const [frontId, setFrontId] = useState("fy22");
+  const [baseId, setBaseId] = useState("q2");
+  const [selected, setSelected] = useState<string>("p2");
+  const [pulse, setPulse] = useState(0);
+  const [ready, setReady] = useState(false);
+  const [finalFrame, setFinalFrame] = useState(true);
+  const [playing, setPlaying] = useState(false);
+  const [booting, setBooting] = useState(false);
+  const [wide, setWide] = useState(false);
+  const [partCount, setPartCount] = useState(FIXTURE_RUN.parts.length);
+
+  const active = cases.find((item) => item.id === caseId) ?? null;
+  const sample = caseId === "HFXI";
+  const sheets = useMemo(() => (sample || !active ? FIXTURE_SHEETS : manifestSheets(active)), [sample, active]);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    document.documentElement.dataset.app = "rr";
+  }, [theme]);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const isHero = params.get("hero") === "1";
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const desktop = window.matchMedia("(min-width: 1024px)").matches;
+    if (!isHero) setBooting(true);
     let cancel = false;
     document.fonts.ready.then(() => {
-      if (!cancel) {
-        setReady(true);
-      }
+      if (cancel) return;
+      const stay = isHero || reduce || !desktop;
+      setFinalFrame(stay);
+      setPlaying(!stay);
+      setWide(!isHero && desktop);
+      setBooting(false);
+      setReady(true);
     });
     return () => {
       cancel = true;
     };
-  }, [theme]);
+  }, []);
+
+  useEffect(() => {
+    if (!playing) {
+      setPartCount(FIXTURE_RUN.parts.length);
+      return;
+    }
+    setPartCount(0);
+    const timer = window.setInterval(() => {
+      setPartCount((current) => (current >= FIXTURE_RUN.parts.length ? current : current + 1));
+    }, 720);
+    return () => window.clearInterval(timer);
+  }, [playing]);
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       const target = event.target;
-      if (target instanceof HTMLElement && (target.tagName === "SELECT" || target.tagName === "INPUT")) {
+      if (target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement) return;
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        setOpen(true);
         return;
       }
-      if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") {
-        return;
-      }
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      const index = sheets.findIndex((sheet) => sheet.id === frontId);
+      const next = event.key === "ArrowRight" ? index + 1 : index - 1;
+      const sheet = sheets[next];
+      if (!sheet) return;
       event.preventDefault();
-      nudge(event.key === "ArrowRight" ? 1 : -1);
+      if (sheet.id === baseId) {
+        const other = sheets.find((item) => item.id !== sheet.id);
+        if (other) setBaseId(other.id);
+      }
+      setFrontId(sheet.id);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  });
+  }, [sheets, frontId, baseId]);
 
-  function chooseCase(nextId: string) {
-    setCaseId(nextId);
-    setMode("split");
-    setPulseId(null);
-    if (nextId === FIXTURE_ID) {
-      setBaseId(FIXTURE_BASE_ID);
-      setCompareId(FIXTURE_COMPARE_ID);
-      setLedgerId(FIXTURE_LEDGER[0].id);
+  function chooseCase(id: string) {
+    setCaseId(id);
+    setOpen(false);
+    if (id === "HFXI") {
+      setFrontId("fy22");
+      setBaseId("q2");
+      setSelected("p2");
       return;
     }
-    const row = manifest.find((item) => item.id === nextId);
-    if (!row || row.filings.length === 0) {
-      return;
-    }
-    setBaseId(row.filings[0].accession);
-    setCompareId(row.filings[row.filings.length - 1].accession);
-    setLedgerId(row.scoring_pairs[0]?.join("|") ?? "");
+    const item = cases.find((row) => row.id === id);
+    if (!item) return;
+    const next = manifestSheets(item);
+    setFrontId(next[next.length - 1]?.id ?? id);
+    setBaseId(next[Math.max(0, next.length - 2)]?.id ?? id);
+    setSelected("p2");
   }
 
-  function pick(id: string) {
-    const pre = timeline.nodes.filter((node) => !node.postCutoff);
-    const index = pre.findIndex((node) => node.id === id);
-    if (index < 0) {
-      return;
+  function chooseFront(id: string) {
+    if (id === baseId) {
+      const other = sheets.find((sheet) => sheet.id !== id);
+      if (other) setBaseId(other.id);
     }
-    const baseIndex = pre.findIndex((node) => node.id === baseId);
-    const compareIndex = pre.findIndex((node) => node.id === compareId);
-    if (index <= baseIndex) {
-      setBaseId(id);
-      return;
-    }
-    if (index >= compareIndex) {
-      setCompareId(id);
-      return;
-    }
-    if (index - baseIndex <= compareIndex - index) {
-      setBaseId(id);
-    } else {
-      setCompareId(id);
-    }
+    setFrontId(id);
   }
 
-  function nudge(direction: 1 | -1) {
-    const pre = timeline.nodes.filter((node) => !node.postCutoff);
-    const compareIndex = pre.findIndex((node) => node.id === compareId);
-    const baseIndex = pre.findIndex((node) => node.id === baseId);
-    const nextIndex = compareIndex + direction;
-    if (nextIndex < 0 || nextIndex >= pre.length) {
-      return;
-    }
-    if (nextIndex <= baseIndex) {
-      if (baseIndex + direction < 0) {
-        return;
+  function chooseRange(nextBase: string, nextFront: string) {
+    setBaseId(nextBase);
+    setFrontId(nextFront);
+  }
+
+  function choosePara(para: string) {
+    setSelected(para);
+    setPulse((value) => value + 1);
+  }
+
+  const parts = visibleParts(FIXTURE_RUN, sample ? partCount : FIXTURE_RUN.parts.length);
+  const revealed = driftRevealed(parts);
+  const tool = parts.find((part): part is Extract<RadarMessage["parts"][number], { type: "tool-diff_filing" }> => part.type === "tool-diff_filing");
+  const meta = metaFor(partCount, FIXTURE_RUN.parts.length, playing && sample);
+  const status = meta.step >= meta.steps ? "ready" : "streaming";
+  const choice = choices.find((item) => item.id === caseId) ?? choices[0];
+  const lead = sample ? String(FIXTURE_LEAD_DAYS) : null;
+
+  const evidence = (
+    <PalimpsestStack
+      sheets={sheets}
+      frontId={frontId}
+      baseId={baseId}
+      onFront={chooseFront}
+      sample={sample && frontId === "fy22"}
+      revealed={sample && (revealed.mutated.size > 0 || revealed.deleted.has("p2"))}
+      struck={sample && revealed.deleted.has("p2")}
+      final={finalFrame}
+      selected={selected}
+      pulse={pulse}
+      face={
+        active ? (
+          <ManifestFace
+            title="Primary-document text is not in this manifest."
+            detail={manifestDetail(active)}
+          />
+        ) : (
+          <ManifestFace title="Sample pair only." detail="This sheet has no word-level diff in the fixture." />
+        )
       }
-      setBaseId(pre[baseIndex + direction].id);
-    }
-    setCompareId(pre[nextIndex].id);
-  }
+      blade={
+        <CutoffBlade
+          still={finalFrame}
+          label={
+            sample
+              ? "ITEM 4.02 · NON-RELIANCE 8-K · 2023-05-08"
+              : `ITEM 4.02 · ${active?.item_402.filed ?? ""}`
+          }
+          lead={lead ? `+${lead} days after the first flag` : null}
+        />
+      }
+    />
+  );
 
-  function selectLedger(id: string) {
-    setLedgerId(id);
-    setPulseId(id);
-    window.setTimeout(() => {
-      setPulseId((current) => (current === id ? null : current));
-    }, 420);
-  }
-
-  const baseNode = timeline.nodes.find((node) => node.id === baseId);
-  const compareNode = timeline.nodes.find((node) => node.id === compareId);
-  const baseLabel = baseNode?.label ?? "";
-  const compareLabel = compareNode?.label ?? "";
+  const side = (
+    <div className="side">
+      {tool && sample ? <ToolPartRow part={tool} open={!finalFrame} /> : null}
+      <section className="erasure" aria-label="Erasure log">
+        <header className="secth">
+          <span className="sn">02</span>
+          <span>Erasure log</span>
+        </header>
+        <ItemGroup>
+          {sample
+            ? ERASURE.map((row) => (
+                <Item
+                  key={row.para}
+                  className={selected === row.para ? "erase on" : "erase"}
+                  render={<button type="button" data-para={row.para} />}
+                  onClick={() => choosePara(row.para)}
+                >
+                  <Badge variant="outline" className={`op ${row.op.toLowerCase()}`}>
+                    {row.op}
+                  </Badge>
+                  <ItemContent>
+                    <ItemTitle>{row.title}</ItemTitle>
+                  </ItemContent>
+                  <span className="erase-cite">{row.cite}</span>
+                </Item>
+              ))
+            : (
+                <Item className="erase">
+                  <ItemContent>
+                    <ItemTitle>No word-level diff</ItemTitle>
+                  </ItemContent>
+                </Item>
+              )}
+        </ItemGroup>
+      </section>
+      {lead ? (
+        <p className="lead">
+          <span className="lead-num">{lead}</span>
+          <span className="lead-unit">d</span>
+          <span className="lead-cap">
+            from the first flagged filing
+            <br />
+            to the Item 4.02 8-K
+          </span>
+        </p>
+      ) : (
+        <p className="lead quiet-lead">Lead time stays blank until a filing body is in the pack.</p>
+      )}
+      <ScoreLedger benchmark={benchmark} />
+    </div>
+  );
 
   return (
-    <div className={ready ? "app ready" : "app"} data-app="rr" data-ready={ready ? "true" : "false"}>
-      <header className="top">
-        <div className="brand">
-          <div className="mark">th</div>
-          <span className="domain">tylerjharden.dev</span>
-        </div>
-        <div className="sep" />
-        <div className="appname">Restatement <b>Radar</b></div>
-        <span className="tag">Silent Footnote Drift</span>
-        <div className="spacer" />
-        <label className="case">
-          <span className="k">case</span>
-          <select aria-label="Case" value={caseId} onChange={(event) => chooseCase(event.target.value)}>
-            <option value={FIXTURE_ID}>07/10 · HFXI · Halvorsen Fixture Industries</option>
-            {manifest.map((row) => (
-              <option key={row.id} value={row.id}>
-                {row.id} · {row.ticker} · {row.company_name}
-              </option>
-            ))}
-          </select>
-        </label>
-        <span className="pill acc nc"><span className="dot" />n=3</span>
-        <span className="pill">Savant vs Fair RAG+RR</span>
-        <button
-          type="button"
-          className="pill"
-          aria-pressed={theme === "paper"}
-          onClick={() => setTheme(theme === "dark" ? "paper" : "dark")}
+    <div className={ready ? "shell ready" : "shell"} data-ready={ready ? "true" : "false"} data-case={caseId}>
+      <header className="toprule">
+        <span className="mark">th</span>
+        <span className="dom">
+          tylerjharden.dev <span>/ Restatement Radar</span>
+        </span>
+        <span className="metaphor">palimpsest</span>
+        <Separator orientation="vertical" className="vrule" />
+        <Popover open={open} onOpenChange={setOpen}>
+          <PopoverTrigger className="case-btn" data-case-trigger>
+            case {choice.caseIndex} · {choice.ticker} · {choice.name}
+          </PopoverTrigger>
+          <PopoverContent className="case-pop" align="start">
+            <Command>
+              <CommandInput placeholder="Case" />
+              <CommandList>
+                <CommandEmpty>No case</CommandEmpty>
+                <CommandGroup>
+                  {choices.map((item) => (
+                    <CommandItem key={item.id} value={item.id} data-case-id={item.id} onSelect={() => chooseCase(item.id)}>
+                      {item.ticker} · {item.name}
+                    </CommandItem>
+                  ))}
+                </CommandGroup>
+              </CommandList>
+            </Command>
+          </PopoverContent>
+        </Popover>
+        <span className="spacer" />
+        <span className="kv">n=3</span>
+        <span className="kv">Savant vs Fair RAG+RR</span>
+        <a className="handle" href="https://x.com/tylerjharden">
+          @tylerjharden
+        </a>
+        <ToggleGroup
+          value={[theme]}
+          onValueChange={(next) => {
+            const picked = next[next.length - 1];
+            if (picked === "dark" || picked === "paper") setTheme(picked);
+          }}
+          size="sm"
+          spacing={0}
         >
-          {themeName(theme)}
-        </button>
-        <div className="sep" />
-        <span className="handle">@tylerjharden</span>
+          <ToggleGroupItem value="dark">Dark</ToggleGroupItem>
+          <ToggleGroupItem value="paper" data-theme-toggle>
+            Paper
+          </ToggleGroupItem>
+        </ToggleGroup>
       </header>
-      <main className="main">
-        {fixture ? (
-          <div className="hrow">
-            <div>
-              <div className="lbl acc">Note 7 · Revenue recognition · 9 filings scanned</div>
-              <h1 className="h-hero">
-                Footnote drift caught <em>{FIXTURE_LEAD_DAYS} days before</em> the restatement{" "}
-                <span className="sample-tag">[SAMPLE FIXTURE]</span>
-              </h1>
-            </div>
-            <div className="spacer" />
-            <span className="pill acc"><span className="dot" />Pre-cutoff signal</span>
-          </div>
-        ) : active ? (
-          <div className="hrow">
-            <div>
-              <div className="lbl acc">
-                {active.ticker} · CIK {active.cik} · {active.filings.length} filings · cutoff {active.cutoff}
-              </div>
-              <h1 className="h-hero">
-                Filings packed through <em>{active.cutoff}</em>
-              </h1>
-            </div>
-            <div className="spacer" />
-            <span className="pill acc"><span className="dot" />T-1 cutoff</span>
-          </div>
-        ) : null}
-        <Timeline
-          nodes={timeline.nodes}
-          baseId={baseId}
-          compareId={compareId}
-          barrierX={timeline.barrierX}
-          barrierLabel={fixture ? `8-K · ${FIXTURE_ITEM_402_DATE}` : `8-K · ${active?.item_402.filed ?? ""}`}
-          width={timeline.width}
-          onPick={pick}
-        />
-        <section className="mid">
-          {fixture ? (
-            <DiffView
-              baseLabel={baseLabel}
-              compareLabel={compareLabel}
-              mode={mode}
-              selectedId={ledgerId}
-              pulseId={pulseId}
-              onToggle={() => setMode(mode === "split" ? "unified" : "split")}
-            />
-          ) : active ? (
-            <div className="panel note">
-              <h2>Scoring pairs inside the cutoff</h2>
-              <p>
-                Primary-document text is not in this manifest, so there is no word-level footnote diff.
-                The pack keeps filings filed on or before {active.cutoff}. The Item 4.02 accession {active.item_402.accession} is outside the context.
-              </p>
-              <ul>
-                {active.scoring_pairs.map((pair) => (
-                  <li key={pair.join("|")}>{pair[0]} · {pair[1]}</li>
-                ))}
-              </ul>
-              {active.non_target_accessions.length > 0 ? (
-                <p>
-                  Earlier Item 4.02 {active.non_target_accessions.join(", ")} is context, not a scoring target.
-                </p>
-              ) : null}
-            </div>
-          ) : null}
-          <aside className="panel ledger">
-            <div className="ph">
-              <span className="lbl">
-                {fixture ? `Drift ledger · ${baseLabel} → ${compareLabel}` : `Oracle pairs · ${active?.ticker ?? ""}`}
-              </span>
-            </div>
-            <div className="items">
-              {fixture
-                ? FIXTURE_LEDGER.map((item) => (
-                    <button
-                      key={item.id}
-                      type="button"
-                      className={item.id === ledgerId ? "item sel" : "item"}
-                      onClick={() => selectLedger(item.id)}
-                    >
-                      <span className={item.severity === "high" ? "sev h" : "sev m"}>{item.op}</span>
-                      <span>
-                        <span className="it">{item.title}</span>
-                        <span className="im">{item.cite}</span>
-                      </span>
-                    </button>
-                  ))
-                : active?.scoring_pairs.map((pair) => {
-                    const id = pair.join("|");
-                    return (
-                      <button
-                        key={id}
-                        type="button"
-                        className={id === ledgerId ? "item sel" : "item"}
-                        onClick={() => setLedgerId(id)}
-                      >
-                        <span className="sev pair">PAIR</span>
-                        <span>
-                          <span className="it">{pair[1]}</span>
-                          <span className="im">{pair[0]}</span>
-                        </span>
-                      </button>
-                    );
-                  })}
-            </div>
-            {fixture ? (
-              <div className="signal">
-                <div className="s1">PRE-CUTOFF SIGNAL</div>
-                <div className="s2">
-                  <span className="big">{FIXTURE_LEAD_DAYS}</span>
-                  <span className="sample-tag">[SAMPLE FIXTURE]</span>
-                  <span className="s3">days from first flag (FY22 10-K) to the Item 4.02 non-reliance 8-K</span>
-                </div>
-              </div>
+      <main className="stage">
+        <p className="idx">
+          {sample
+            ? "01 Palimpsest · Note 7 revenue recognition · 9 filings"
+            : `01 ${active?.ticker ?? ""} · packed through ${active?.cutoff ?? ""} · ${active?.filings.length ?? 0} filings`}
+        </p>
+        <div className="headline-row">
+          <h1 className="disp">
+            {sample ? (
+              <>
+                The footnote changed <em>{lead} days</em>
+                <br />
+                <span className="dim">before anyone restated.</span>
+              </>
             ) : (
-              <div className="signal neutral">
-                <div className="s1">NO WORD-LEVEL DIFF</div>
-                <div className="s2">
-                  <span className="s3">
-                    Lead time stays blank until filing text is in the corpus. Cutoff {active?.cutoff}. Item 4.02 filed {active?.item_402.filed}.
-                  </span>
-                </div>
-              </div>
+              <>
+                Filings packed through <em>{active?.cutoff}</em>
+                <br />
+                <span className="dim">{active?.company_name}</span>
+              </>
             )}
-          </aside>
-        </section>
-        <Scorecard benchmark={benchmark} variant="strip" />
-        <Scorecard benchmark={benchmark} variant="card" />
+          </h1>
+          <LiveReadout meta={meta} status={status} showProgress={playing} />
+        </div>
+        {booting ? (
+          <div className="boot">
+            <Skeleton className="boot-sheet" />
+            <Skeleton className="boot-side" />
+          </div>
+        ) : wide ? (
+          <ResizablePanelGroup orientation="horizontal" className="columns">
+            <ResizablePanel defaultSize="68" minSize="40">
+              {evidence}
+            </ResizablePanel>
+            <ResizableHandle />
+            <ResizablePanel defaultSize="32" minSize="24">
+              {side}
+            </ResizablePanel>
+          </ResizablePanelGroup>
+        ) : (
+          <div className="columns locked">
+            <div className="evidence">{evidence}</div>
+            {side}
+          </div>
+        )}
+        <div className="keys">
+          <Kbd>←</Kbd>
+          <Kbd>→</Kbd>
+          <span>scrub filings</span>
+          <Slider
+            className="range"
+            min={0}
+            max={Math.max(sheets.length - 1, 1)}
+            step={1}
+            value={[
+              Math.min(sheetIndex(sheets, baseId), sheetIndex(sheets, frontId)),
+              Math.max(sheetIndex(sheets, baseId), sheetIndex(sheets, frontId)),
+            ]}
+            aria-label="Base and compare filings"
+            onValueChange={(value) => {
+              if (!Array.isArray(value) || value.length < 2 || value[0] === value[1]) return;
+              const nextBase = sheets[value[0]];
+              const nextFront = sheets[value[1]];
+              if (nextBase && nextFront) chooseRange(nextBase.id, nextFront.id);
+            }}
+          />
+          <Kbd>⌘</Kbd>
+          <Kbd>K</Kbd>
+          <span>cases</span>
+        </div>
       </main>
       <footer className="foot">
-        <span>tylerjharden.dev</span>
-        <span>·</span>
-        <span>@tylerjharden</span>
-        <span>·</span>
-        <span>SubQ Contextmaxxing</span>
-        <span>·</span>
-        <span>Restatement Radar</span>
-        <div className="spacer" />
-        <span className="fixture">MOCKUP FIXTURE · WIRE TO LIVE BENCHMARK JSON</span>
+        <span>
+          {sample ? "HFXI · Halvorsen Fixture Industries" : `${active?.id} · ${active?.ticker} · CIK ${active?.cik}`}
+        </span>
+        <Tooltip>
+          <TooltipTrigger className="foot-tip">Filing dates are the manifest. Word diffs are the fixture pair.</TooltipTrigger>
+          <TooltipContent>Post-cutoff Item 4.02 filings stay outside the pack.</TooltipContent>
+        </Tooltip>
+        <Badge variant="outline" className="fixture-badge">
+          MOCKUP FIXTURE · WIRE TO LIVE BENCHMARK JSON
+        </Badge>
       </footer>
     </div>
   );
+}
+
+function sheetIndex(sheets: { id: string }[], id: string): number {
+  const index = sheets.findIndex((sheet) => sheet.id === id);
+  return index < 0 ? 0 : index;
+}
+
+function manifestDetail(item: ManifestCase): string {
+  const pairs = item.scoring_pairs.map((pair) => `${pair[0]} ${pair[1]}`).join("; ");
+  const held = item.non_target_accessions.length
+    ? ` Earlier Item 4.02 accession ${item.non_target_accessions.join(", ")} stays in context and is not a scoring target.`
+    : "";
+  return `Context is packed through ${item.cutoff}. Item 4.02 ${item.item_402.accession} filed ${item.item_402.filed} is outside the pack. Scoring pairs: ${pairs}.${held}`;
 }
