@@ -1,7 +1,12 @@
 import type { ReactNode } from "react";
 import type { Metadata } from "next";
-import { IBM_Plex_Serif, Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import { IBM_Plex_Serif, Inter, JetBrains_Mono, Space_Grotesk, Geist } from "next/font/google";
 import "./globals.css";
+import "./v2.css";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const inter = Inter({
   subsets: ["latin"],
@@ -38,8 +43,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" data-app="rr" data-theme="dark" className={`${inter.variable} ${mono.variable} ${display.variable} ${serif.variable}`}>
-      <body>{children}</body>
+    <html lang="en" data-app="rr" data-theme="dark" className={cn(inter.variable, mono.variable, display.variable, serif.variable, geist.variable)}>
+      <body>
+        <TooltipProvider>{children}</TooltipProvider>
+      </body>
     </html>
   );
 }
