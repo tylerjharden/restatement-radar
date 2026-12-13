@@ -126,6 +126,15 @@ try {
     const spwr = document.body.innerText;
     notes.push(spwr.includes("0000867773") ? "legacy-cik" : "legacy-missing");
     notes.push(spwr.includes("0001838987") ? "live-cik-shown" : "live-cik-absent");
+    document.querySelector("[data-case-trigger]")?.click();
+    await new Promise((resolve) => setTimeout(resolve, 80));
+    document.querySelector("[data-case-id='RR-C03']")?.click();
+    await new Promise((resolve) => setTimeout(resolve, 80));
+    const control = document.body.innerText;
+    notes.push(control.includes("0000886128") ? "control-cik" : "control-missing");
+    notes.push(control.includes("No-restatement control") ? "control-copy" : "control-copy-missing");
+    notes.push(control.includes("NO ITEM 4.02 IN SUBMISSIONS") ? "control-blade" : "control-blade-missing");
+    notes.push(control.includes("0001838987") ? "live-cik-shown" : "control-live-absent");
     return notes;
   });
   console.log(`flow ${flow.join(" ")}`);

@@ -21,7 +21,7 @@ The client sends `reasoning_effort` high, `max_tokens` 64000, and a 1800s deadli
 
 ## Methodology
 
-The locked manifest is `benchmark/datasets/restatement-radar-dataset.json`. Four companies are targets.
+The locked manifest is `benchmark/datasets/restatement-radar-dataset.json`. Four companies are targets. Four more are no-restatement controls, matched on SIC and corpus window, with zero Item 4.02 in their submissions JSON.
 
 | Case | Company | CIK | Cutoff |
 | --- | --- | --- | --- |
@@ -29,6 +29,12 @@ The locked manifest is `benchmark/datasets/restatement-radar-dataset.json`. Four
 | RR-02 | Kraft Heinz | 0001637459 | 2019-02-20 |
 | RR-03 | Plug Power | 0001093691 | 2021-03-01 |
 | RR-04 | SunPower, legacy registrant | 0000867773 | 2023-10-23 |
+| RR-C01 | Darling Ingredients | 0000916540 | 2024-01-21 |
+| RR-C02 | Marzetti | 0000057515 | 2019-02-20 |
+| RR-C03 | FuelCell Energy | 0000886128 | 2021-03-01 |
+| RR-C04 | Advanced Micro Devices | 0000002488 | 2023-10-23 |
+
+RR-C01 through RR-C04 are controls for RR-01 through RR-04. Each control uses the target's SIC and the target's corpus window. A control has no Item 4.02 filing and no scoring pairs. One FuelCell proxy, accession `0001104659-21-025808`, has a period after the cutoff and is left out of the pack.
 
 RR-04 uses the legacy registrant. The loader rejects the CIK that now trades under the same ticker.
 
@@ -36,7 +42,9 @@ The cutoff is the day before the earliest public disclosure, and it is inclusive
 
 ADM scoring pairs are FY2021 and FY2022 only. Later periods in the Item 4.02 are after the cutoff and are not targets. Kraft Heinz has an earlier Item 4.02 on 2017-11-06, accession `0001193125-17-334467`. That accession is context if a filing record includes it. It is not a scoring target.
 
-Pair recall is matched `(period, line item)` pairs divided by the oracle pairs. Pair precision is matched pairs divided by the unique pairs a response flags. A control (`is_control: true`) has no Item 4.02 and no scoring pairs. Flagged pairs on a control count as false positives. The locked file has no controls yet, so false-positive rate is undefined until you add them. The scorer already returns that rate when controls are present.
+Pair recall is matched `(period, line item)` pairs divided by the oracle pairs. Pair precision is matched pairs divided by the unique pairs a response flags. A control (`is_control: true`) has no Item 4.02 and no scoring pairs. Flagged pairs on a control count in the precision denominator and never match. A response that calls a control a restatement is a false positive.
+
+Detection precision, pair precision, and false-positive rate are null when a run has no controls. The four controls make those rates defined for a scored run. This tree does not score a live model, so the page still shows the sample fixture. Those cells are not a precision claim.
 
 Quotes must be verbatim substrings of an allowed filing. An empty quote is a null, including a quote that exists only in a post-cutoff document or only in a URL. Declared-source, any-source, and null counts add up to the quote count.
 
@@ -66,6 +74,6 @@ cd ..
 node --test deploy/worker.test.mjs
 ```
 
-`deploy/build-worker.sh` copies the static export and the scorecard into `deploy/dist` for Wrangler. It does not deploy.
+`deploy/build-worker.sh` copies the static export and the scorecard into `deploy/dist`. The published Worker is [restatement-radar.exos.workers.dev](https://restatement-radar.exos.workers.dev). `POST /api/analyze` returns the stored fixture and sets `model_invoked` to false.
 
 To score saved responses later, pass `--responses` with an object of `{case_id: {raw: "..."}}`. The harness still will not open a network connection unless you call `SubQClient` yourself.

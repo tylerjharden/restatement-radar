@@ -46,6 +46,7 @@ type CaseChoice = {
   ticker: string;
   name: string;
   caseIndex: string;
+  control: boolean;
 };
 
 function manifestSheets(item: ManifestCase): SheetModel[] {
@@ -78,8 +79,14 @@ function metaFor(count: number, total: number, playing: boolean): RunMeta {
 
 export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: ManifestCase[] }) {
   const choices: CaseChoice[] = [
-    { id: "HFXI", ticker: "HFXI", name: "Halvorsen Fixture Industries", caseIndex: "07/10" },
-    ...cases.map((item) => ({ id: item.id, ticker: item.ticker, name: item.company_name, caseIndex: item.id })),
+    { id: "HFXI", ticker: "HFXI", name: "Halvorsen Fixture Industries", caseIndex: "07/10", control: false },
+    ...cases.map((item) => ({
+      id: item.id,
+      ticker: item.ticker,
+      name: item.company_name,
+      caseIndex: item.id,
+      control: item.is_control,
+    })),
   ];
   const [caseId, setCaseId] = useState("HFXI");
   const [theme, setTheme] = useState<ThemeName>("dark");
@@ -232,7 +239,9 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
           label={
             sample
               ? "ITEM 4.02 · NON-RELIANCE 8-K · 2023-05-08"
-              : `ITEM 4.02 · ${active?.item_402.filed ?? ""}`
+              : active?.is_control
+                ? "NO ITEM 4.02 IN SUBMISSIONS"
+                : `ITEM 4.02 · ${active?.item_402?.filed ?? ""}`
           }
           lead={lead ? `+${lead} days after the first flag` : null}
         />
@@ -314,6 +323,7 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
                   {choices.map((item) => (
                     <CommandItem key={item.id} value={item.id} data-case-id={item.id} onSelect={() => chooseCase(item.id)}>
                       {item.ticker} · {item.name}
+                      {item.control ? " · control" : ""}
                     </CommandItem>
                   ))}
                 </CommandGroup>
@@ -415,7 +425,9 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
       </main>
       <footer className="foot">
         <span>
-          {sample ? "HFXI · Halvorsen Fixture Industries" : `${active?.id} · ${active?.ticker} · CIK ${active?.cik}`}
+          {sample
+            ? "HFXI · Halvorsen Fixture Industries"
+            : `${active?.id} · ${active?.ticker} · CIK ${active?.cik}${active?.is_control ? " · control" : ""}`}
         </span>
         <Tooltip>
           <TooltipTrigger className="foot-tip">Filing dates are the manifest. Word diffs are the fixture pair.</TooltipTrigger>
@@ -435,6 +447,9 @@ function sheetIndex(sheets: { id: string }[], id: string): number {
 }
 
 function manifestDetail(item: ManifestCase): string {
+  if (item.is_control || item.item_402 === null) {
+    return `No-restatement control packed through ${item.cutoff}. Submissions JSON for this CIK contains no Item 4.02. There are no scoring pairs.`;
+  }
   const pairs = item.scoring_pairs.map((pair) => `${pair[0]} ${pair[1]}`).join("; ");
   const held = item.non_target_accessions.length
     ? ` Earlier Item 4.02 accession ${item.non_target_accessions.join(", ")} stays in context and is not a scoring target.`

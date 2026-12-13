@@ -36,6 +36,18 @@ test("analyze returns the stored fixture and does not invent a score", async () 
   assert.equal(body.model_invoked, false);
   assert.equal(body.provenance.source, "fixture");
   assert.deepEqual(body.scorecard, benchmark.scorecard);
+  const control = await handle(
+    new Request("https://radar.test/api/analyze", {
+      method: "POST",
+      body: JSON.stringify({ case_id: "RR-C01", arm: "fair_rag" }),
+    }),
+    env(),
+  );
+  assert.equal(control.status, 200);
+  const controlBody = await control.json();
+  assert.equal(controlBody.model_invoked, false);
+  assert.equal(controlBody.provenance.source, "fixture");
+  assert.deepEqual(controlBody.scorecard, benchmark.scorecard);
 });
 
 test("unknown cases, bad bodies, and GET are refused", async () => {

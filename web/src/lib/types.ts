@@ -61,7 +61,7 @@ export type ManifestCase = {
   cik: string;
   cutoff: string;
   is_control: boolean;
-  item_402: { accession: string; filed: string };
+  item_402: { accession: string; filed: string } | null;
   mechanism_label: string | null;
   non_target_accessions: string[];
   scoring_pairs: [string, string][];
