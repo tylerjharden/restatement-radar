@@ -22,14 +22,24 @@ describe("benchmark contract", () => {
     expect(() => parseBenchmark({ schema_version: 2 })).toThrow(/schema_version/);
   });
 
-  it("loads the four manifest companies and refuses the live SPWR registrant", () => {
+  it("loads the manifest companies and refuses the live SPWR registrant", () => {
     const cases = parseCases(casesJson);
-    expect(cases.map((row) => row.cik)).toEqual(["0000007084", "0001637459", "0001093691", "0000867773"]);
+    expect(cases.filter((row) => !row.is_control).map((row) => row.cik)).toEqual([
+      "0000007084",
+      "0001637459",
+      "0001093691",
+      "0000867773",
+    ]);
+    expect(cases.filter((row) => row.is_control).map((row) => row.ticker)).toEqual(["DAR", "MZTI", "FCEL", "AMD"]);
+    expect(cases.filter((row) => row.is_control).every((row) => row.item_402 === null && row.scoring_pairs.length === 0)).toBe(true);
     expect(cases[0].scoring_pairs.every((pair) => pair[0] === "FY2021" || pair[0] === "FY2022")).toBe(true);
     expect(cases[1].non_target_accessions).toEqual(["0001193125-17-334467"]);
     const forged = structuredClone(casesJson) as Array<Record<string, unknown>>;
     forged[0].cik = ["000183", "8987"].join("");
     expect(() => parseCases(forged)).toThrow(/live SPWR/);
+    forged[0].cik = "0000007084";
+    forged[4].item_402 = { accession: "0000000000-00-000000", filed: "2020-01-01" };
+    expect(() => parseCases(forged)).toThrow(/control cannot carry/);
   });
 
   it("keeps the sample lead tied to the fixture dates", () => {

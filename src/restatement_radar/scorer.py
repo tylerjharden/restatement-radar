@@ -3,7 +3,9 @@
 Pair recall uses only oracle scoring_pairs. Those pairs are the pre-cutoff
 targets. A prior Item 4.02 listed as a non-target accession is not a pair.
 Controls (is_control) are negatives: they contribute false positives and
-true negatives, not recall. FPR is null when the run has no controls.
+true negatives, not recall. Detection precision, pair precision, and FPR
+are null when the run has no controls, so a target-only run cannot publish
+a precision claim.
 """
 
 from __future__ import annotations
@@ -239,10 +241,11 @@ def _score_run(
                 other += 1
             else:
                 nulls += 1
-    precision = _rate(tp, tp + fp)
+    has_controls = any(company.is_control for company in companies)
+    precision = _rate(tp, tp + fp) if has_controls else None
     recall = _rate(tp, tp + fn)
     fpr = _rate(fp, fp + tn)
-    pair_precision = _rate(pair_matched, pair_flagged)
+    pair_precision = _rate(pair_matched, pair_flagged) if has_controls else None
     pair_recall = _rate(pair_matched, pair_oracle)
     quote_n = declared + other + nulls
     return {

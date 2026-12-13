@@ -31,11 +31,25 @@ export function parseCases(input: unknown): ManifestCase[] {
     throw new Error("case index must be a non-empty array");
   }
   return input.map((row) => {
-    if (!isRecord(row) || !isRecord(row.item_402)) {
-      throw new Error("case is missing its Item 4.02 record");
+    if (!isRecord(row)) {
+      throw new Error("case must be an object");
     }
     if (typeof row.cik !== "string" || row.cik === FORBIDDEN_CIK) {
       throw new Error("case CIK is missing or is the live SPWR registrant");
+    }
+    const control = row.is_control === true;
+    let item402: { accession: string; filed: string } | null = null;
+    if (control) {
+      if (row.item_402 !== null) {
+        throw new Error("a control cannot carry an Item 4.02 record");
+      }
+    } else if (!isRecord(row.item_402)) {
+      throw new Error("case is missing its Item 4.02 record");
+    } else {
+      item402 = {
+        accession: String(row.item_402.accession),
+        filed: String(row.item_402.filed),
+      };
     }
     if (!Array.isArray(row.filings) || !Array.isArray(row.scoring_pairs)) {
       throw new Error("case is missing filings or scoring pairs");
@@ -52,11 +66,8 @@ export function parseCases(input: unknown): ManifestCase[] {
       ticker: String(row.ticker),
       cik: row.cik,
       cutoff: String(row.cutoff),
-      is_control: row.is_control === true,
-      item_402: {
-        accession: String(row.item_402.accession),
-        filed: String(row.item_402.filed),
-      },
+      is_control: control,
+      item_402: item402,
       mechanism_label: typeof row.mechanism_label === "string" ? row.mechanism_label : null,
       non_target_accessions: Array.isArray(row.non_target_accessions)
         ? row.non_target_accessions.map((item) => String(item))

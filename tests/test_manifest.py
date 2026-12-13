@@ -59,8 +59,9 @@ KHC_PRIOR = "0001193125-17-334467"
 
 def test_official_manifest_locks_the_four_companies():
     dataset = load_dataset(official_dataset_path())
-    assert [company.id for company in dataset.companies] == list(EXPECTED)
-    for company in dataset.companies:
+    targets = [company for company in dataset.companies if not company.is_control]
+    assert [company.id for company in targets] == list(EXPECTED)
+    for company in targets:
         expected = EXPECTED[company.id]
         assert company.cik == expected["cik"]
         assert company.ticker == expected["ticker"]
@@ -71,9 +72,8 @@ def test_official_manifest_locks_the_four_companies():
         assert company.mechanism_label == expected["label"]
         assert company.item_402 is not None
         assert company.item_402.accession == expected["item_402"]
-        assert company.is_control is False
         assert company.cik != FORBIDDEN_CIK
-    khc = dataset.companies[1]
+    khc = targets[1]
     assert khc.non_target_accessions == (KHC_PRIOR,)
     assert all(company.non_target_accessions == () for company in dataset.companies if company.id != "RR-02")
     packs = pack_dataset(dataset.companies)
@@ -81,7 +81,8 @@ def test_official_manifest_locks_the_four_companies():
         assert pack.leakage_check == "PASS"
         assert pack.cik == company.cik
         assert len(pack.filings) == len(company.filings)
-        assert company.item_402.accession not in pack.accessions
+        if company.item_402 is not None:
+            assert company.item_402.accession not in pack.accessions
         assert KHC_PRIOR not in pack.accessions
         assert all(item.filed <= company.cutoff for item in pack.filings)
         assert all(not item.form.endswith("/A") or item.filed <= company.cutoff for item in pack.filings)

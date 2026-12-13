@@ -55,7 +55,16 @@ Leakage rule: corpus = filings with filingDate on or before the cutoff, and the 
 
 ## Scoring
 - Recall = matched (period, line item) pairs / scoring_pairs. Precision = matched / pairs the model flags. Mechanism label is a secondary exact-match check.
-- Precision needs no-restatement control filers before any public claim. Recommend 4 matched controls (same SIC, same years, no 4.02 in submissions JSON).
+- Precision needs no-restatement control filers before any public claim. Four matched controls are now in the JSON (same SIC, same corpus window, zero Item 4.02 in submissions JSON, including older submission files). Detection precision and false-positive rate stay unpublished until a scored run includes them. The page scorecard remains the sample fixture.
+
+| ID | Matched to | Company | CIK | SIC | Filings scanned | Item 4.02 | Periodic filings packed |
+|---|---|---|---|---|---|---|---|
+| RR-C01 | RR-01 | Darling Ingredients Inc. | 0000916540 | 2070 Fats & Oils | 1817 across 1 older file | 0 | 25 |
+| RR-C02 | RR-02 | Marzetti Co | 0000057515 | 2030 Canned, Frozen & Preservd Fruit, Veg & Food Specialties | 1021 across 1 older file | 0 | 19 |
+| RR-C03 | RR-03 | FuelCell Energy Inc | 0000886128 | 3620 Electrical Industrial Apparatus | 1666 across 1 older file | 0 | 25 |
+| RR-C04 | RR-04 | Advanced Micro Devices Inc | 0000002488 | 3674 Semiconductors & Related Devices | 3351 across 2 older files | 0 | 24 |
+
+Checked 2026-12-13 against `data.sec.gov` submissions JSON. Packed forms are 10-K, 10-Q, their amendments, DEF 14A, and NT 10-K or NT 10-Q whose file date is inside the matched window and whose period is not after the cutoff. FuelCell DEF 14A `0001104659-21-025808` (filed 2021-02-19, period 2021-04-08) is omitted because the period is after 2021-03-01. Bunge Ltd (`0001144519`, SIC 2070) and Bloom Energy (`0001664703`, SIC 3620) were rejected because their submissions contain Item 4.02.
 
 ## Verification notes and caveats
 - Token counts: every primary doc in range fetched, HTML and iXBRL header stripped, chars/4. Range is about 1.0M to 1.9M tokens per company. To hit the 2M to 6M target, add 8-K EX-99 exhibits (earnings releases, shareholder letters) and 10-K exhibits, or extend start dates a year.

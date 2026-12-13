@@ -136,6 +136,9 @@ def test_fpr_is_null_when_the_run_has_no_controls():
     prediction = Prediction(True, "revenue_timing", ("Revenue",), (("FY2019", "Revenue"),), (), True)
     report = score_arm([positive], RunInputs("full", {1: {"POS": prediction}}, {"POS": {}}))
     assert report["runs"][0]["detection"]["fpr"] is None
+    assert report["runs"][0]["detection"]["precision"] is None
+    assert report["runs"][0]["detection"]["f1"] is None
+    assert report["runs"][0]["pairs"]["precision"] is None
     assert report["runs"][0]["detection"]["recall"]["n"] == 1
 
 

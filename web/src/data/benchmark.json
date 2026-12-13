@@ -3,7 +3,7 @@
   "provenance": {
     "source": "fixture"
   },
-  "case_ids": ["HFXI", "RR-01", "RR-02", "RR-03", "RR-04"],
+  "case_ids": ["HFXI", "RR-01", "RR-02", "RR-03", "RR-04", "RR-C01", "RR-C02", "RR-C03", "RR-C04"],
   "scorecard": {
     "n": 3,
     "cases": 10,

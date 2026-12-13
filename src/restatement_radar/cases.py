@@ -8,8 +8,14 @@ from restatement_radar.models import Dataset
 def case_index(dataset: Dataset) -> list[dict]:
     rows: list[dict] = []
     for company in dataset.companies:
-        if company.item_402 is None:
+        if company.item_402 is None and not company.is_control:
             raise ValueError(f"{company.id} has no Item 4.02 record")
+        item_402 = None
+        if company.item_402 is not None:
+            item_402 = {
+                "accession": company.item_402.accession,
+                "filed": company.item_402.filing_date.isoformat(),
+            }
         rows.append(
             {
                 "id": company.id,
@@ -18,10 +24,7 @@ def case_index(dataset: Dataset) -> list[dict]:
                 "cik": company.cik,
                 "cutoff": company.cutoff.isoformat(),
                 "is_control": company.is_control,
-                "item_402": {
-                    "accession": company.item_402.accession,
-                    "filed": company.item_402.filing_date.isoformat(),
-                },
+                "item_402": item_402,
                 "mechanism_label": company.mechanism_label,
                 "non_target_accessions": list(company.non_target_accessions),
                 "scoring_pairs": [list(pair) for pair in company.scoring_pairs],
