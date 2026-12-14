@@ -1,0 +1,218 @@
+{
+  "cik": "0000057515",
+  "company_id": "RR-C02",
+  "cutoff": "2019-02-20",
+  "excluded": [],
+  "filings": [
+    {
+      "accession": "0000057515-15-000021",
+      "filed": "2015-08-28",
+      "form": "10-K",
+      "period": "2015-06-30",
+      "sha256": "ff920430b935f0bd69f5b838b6616bfe001b6a87152ab99078aa1f1df2715188",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 42901,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751515000021/lanc-2015630x10k.htm"
+    },
+    {
+      "accession": "0001626129-15-000222",
+      "filed": "2015-10-09",
+      "form": "DEF 14A",
+      "period": "2015-11-16",
+      "sha256": "80857796a383606bf94750afdbf71a56803c43f4a6c3c36fdab8ac9dda451fc1",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 54596,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000162612915000222/lanc-def14a_111615.htm"
+    },
+    {
+      "accession": "0000057515-15-000027",
+      "filed": "2015-11-03",
+      "form": "10-Q",
+      "period": "2015-09-30",
+      "sha256": "a62e7c45f72eaa4e85f377520c3b5e25ed01b490787957dd6ebe6a05bce34b62",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 11176,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751515000027/lanc-2015930x10q.htm"
+    },
+    {
+      "accession": "0000057515-16-000035",
+      "filed": "2016-02-05",
+      "form": "10-Q",
+      "period": "2015-12-31",
+      "sha256": "0a3e0b91c3fe0ca9d1bfb561f773d13c0fec88622731f6fe6c6a7ec33d2ebed5",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 12784,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000035/lanc-20151231x10q.htm"
+    },
+    {
+      "accession": "0000057515-16-000042",
+      "filed": "2016-05-03",
+      "form": "10-Q",
+      "period": "2016-03-31",
+      "sha256": "c6a1d3ec25f24d8aa15c220f9444d14ae250d1f2e7de8a6da67c69dae46fda66",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 13527,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000042/lanc-2016331x10q.htm"
+    },
+    {
+      "accession": "0000057515-16-000050",
+      "filed": "2016-08-24",
+      "form": "10-K",
+      "period": "2016-06-30",
+      "sha256": "c7135051a9bbf57146bea6d522f72cf7a38bd9be704b5cb3a6cf9c48418809f7",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 41100,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000050/lanc-2016630x10k.htm"
+    },
+    {
+      "accession": "0001626129-16-000916",
+      "filed": "2016-10-19",
+      "form": "DEF 14A",
+      "period": "2016-11-21",
+      "sha256": "25d8bf4c5623fc8a1e1416eef00ea3dc451993e7f5a17078781d0f141b19cf63",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 36512,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000162612916000916/lanc-def14a_112116.htm"
+    },
+    {
+      "accession": "0000057515-16-000056",
+      "filed": "2016-10-31",
+      "form": "10-Q",
+      "period": "2016-09-30",
+      "sha256": "60fdaba45fac37b66dbe018ec075bf7c3d9ae57a9163fce28e15bfaf91876f4a",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 10755,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000056/lanc-2016930x10q.htm"
+    },
+    {
+      "accession": "0000057515-17-000008",
+      "filed": "2017-02-07",
+      "form": "10-Q",
+      "period": "2016-12-31",
+      "sha256": "cb9fc7206d4c2e316caf8a42c47ecc5f7b000409158b72f4b0a98dbe820d606a",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 13548,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000008/lanc-20161231x10q.htm"
+    },
+    {
+      "accession": "0000057515-17-000013",
+      "filed": "2017-05-02",
+      "form": "10-Q",
+      "period": "2017-03-31",
+      "sha256": "093da3ac2bc6db4e0c152ab5ed45db62123b9ede4b00e6e5b1e990f75fe523a3",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 13848,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000013/lanc-2017331x10q.htm"
+    },
+    {
+      "accession": "0000057515-17-000021",
+      "filed": "2017-08-24",
+      "form": "10-K",
+      "period": "2017-06-30",
+      "sha256": "dad5dca0e606f1e077d5433a4595262a7b277b4e17a27b47aed1afe3c141de99",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 41764,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000021/lanc-2017630x10k.htm"
+    },
+    {
+      "accession": "0000057515-17-000024",
+      "filed": "2017-10-11",
+      "form": "DEF 14A",
+      "period": "2017-11-15",
+      "sha256": "d017879d5fb73c3dd36ab467198926213564525510e878a7237f9473c49095f1",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 33626,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000024/lancasterproxy2017.htm"
+    },
+    {
+      "accession": "0000057515-17-000031",
+      "filed": "2017-11-08",
+      "form": "10-Q",
+      "period": "2017-09-30",
+      "sha256": "5a8b9911238f96c0b68a8f1db4f00ab26137da754f7d8a4d83f6217b5e48c5e1",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 13160,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000031/lanc-2017930x10q.htm"
+    },
+    {
+      "accession": "0000057515-18-000005",
+      "filed": "2018-01-30",
+      "form": "10-Q",
+      "period": "2017-12-31",
+      "sha256": "a4cad3717448494ad77608f0049a094980499357f51499ecae1e383475b4e85a",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 15777,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000005/lanc-20171231x10q.htm"
+    },
+    {
+      "accession": "0000057515-18-000010",
+      "filed": "2018-05-01",
+      "form": "10-Q",
+      "period": "2018-03-31",
+      "sha256": "dc1f8cfbb9b261ed8a7f87accc22e4a91f3dbcd352dfd200f3c132ddbce9f5fb",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 16649,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000010/lanc-2018331x10q.htm"
+    },
+    {
+      "accession": "0000057515-18-000020",
+      "filed": "2018-08-27",
+      "form": "10-K",
+      "period": "2018-06-30",
+      "sha256": "35f46d084cd6fd26ad5480082f0dde7a47157fd91f6ca896e431e7b409fdc277",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 46541,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000020/lanc-2018630x10k.htm"
+    },
+    {
+      "accession": "0000057515-18-000023",
+      "filed": "2018-10-10",
+      "form": "DEF 14A",
+      "period": "2018-11-14",
+      "sha256": "7d2484c6f62b0bcccc11651012932e2e479266c68ce56a5daf4b99465ed7cb50",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 36409,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000023/lancasterproxy2018.htm"
+    },
+    {
+      "accession": "0000057515-18-000031",
+      "filed": "2018-11-01",
+      "form": "10-Q",
+      "period": "2018-09-30",
+      "sha256": "255ac402cf180afda006755884a86168ebadd6acb872d2f3e4c89747611128c2",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 14578,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000031/lanc-2018930x10q.htm"
+    },
+    {
+      "accession": "0000057515-19-000006",
+      "filed": "2019-02-06",
+      "form": "10-Q",
+      "period": "2018-12-31",
+      "sha256": "dc33c7ecca9730bf8ac529cbf2578e87686af2d5744cab0a79bd057cae30db5b",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 18952,
+      "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751519000006/lanc-20181231x10q.htm"
+    }
+  ],
+  "leakage_check": "PASS"
+}

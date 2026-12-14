@@ -1,0 +1,273 @@
+{
+  "cik": "0000002488",
+  "company_id": "RR-C04",
+  "cutoff": "2023-10-23",
+  "excluded": [],
+  "filings": [
+    {
+      "accession": "0000002488-19-000011",
+      "filed": "2019-02-08",
+      "form": "10-K",
+      "period": "2018-12-29",
+      "sha256": "a8f09cc931ec84afdf53d0108118d09feba48f6f730b71b9d979014d6c2b5621",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 91342,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000011/amd-12292018x10k.htm"
+    },
+    {
+      "accession": "0001193125-19-082205",
+      "filed": "2019-03-21",
+      "form": "DEF 14A",
+      "period": "2019-05-15",
+      "sha256": "e4b9467eab2622ef0e4503820770afa44973e0d7456e62ca45afc6a9dcd62054",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 84419,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312519082205/d659595ddef14a.htm"
+    },
+    {
+      "accession": "0000002488-19-000045",
+      "filed": "2019-05-01",
+      "form": "10-Q",
+      "period": "2019-03-30",
+      "sha256": "da642c5e5823807386dec2c621667864046daeb345e03912b6ef84fb692f3ecc",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 39788,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000045/amd0330201910q.htm"
+    },
+    {
+      "accession": "0000002488-19-000104",
+      "filed": "2019-07-31",
+      "form": "10-Q",
+      "period": "2019-06-29",
+      "sha256": "f8fb37ba12614126bdf6802901227cdb1993df4c09be24b27df3cfb99d94182d",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 46072,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000104/amd0629201910q.htm"
+    },
+    {
+      "accession": "0000002488-19-000159",
+      "filed": "2019-10-30",
+      "form": "10-Q",
+      "period": "2019-09-28",
+      "sha256": "f49ffad48e047519848e654f0e76231112b000a78b01d46130597e58337083d0",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 40218,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000159/amd0928201910q.htm"
+    },
+    {
+      "accession": "0000002488-20-000008",
+      "filed": "2020-02-04",
+      "form": "10-K",
+      "period": "2019-12-28",
+      "sha256": "d9c2e7b2f86766ee968388f74f61403e236d70b0fcb76597064607ce765170f6",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 74946,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000008/amdform10-kfy2019.htm"
+    },
+    {
+      "accession": "0000002488-20-000038",
+      "filed": "2020-03-26",
+      "form": "DEF 14A",
+      "period": "2020-05-07",
+      "sha256": "551abf47ae22e0c8eeea31c719864a1a0cdeb132678fd8f3be88da6c352a8d52",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 61729,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000038/amd2020proxystatement.htm"
+    },
+    {
+      "accession": "0000002488-20-000051",
+      "filed": "2020-04-29",
+      "form": "10-Q",
+      "period": "2020-03-28",
+      "sha256": "8aeb8cc5676150eb7e352fc328acc0d347d4c3dcad78c9e7e8542b20b7c75d9c",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 32529,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000051/amdq1fy2010q.htm"
+    },
+    {
+      "accession": "0000002488-20-000103",
+      "filed": "2020-07-29",
+      "form": "10-Q",
+      "period": "2020-06-27",
+      "sha256": "aafc8b29381bb2121f5d98076bf92b83b0354daf704cd4b9dacb0155665925a7",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 32427,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000103/amd-20200627.htm"
+    },
+    {
+      "accession": "0000002488-20-000164",
+      "filed": "2020-10-28",
+      "form": "10-Q",
+      "period": "2020-09-26",
+      "sha256": "ec8a53b177f9269a2fbbeff467ec92391af1eec9c240d296e195c3c4df057a2e",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 39010,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000164/amd-20200926.htm"
+    },
+    {
+      "accession": "0001628280-21-001185",
+      "filed": "2021-01-29",
+      "form": "10-K",
+      "period": "2020-12-26",
+      "sha256": "f32bb14954c5789ba22455d13f7d38f301b0e1d33c00b220d528767537ddfba9",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 75006,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000162828021001185/amd-20201226.htm"
+    },
+    {
+      "accession": "0001193125-21-102463",
+      "filed": "2021-03-31",
+      "form": "DEF 14A",
+      "period": "2021-05-19",
+      "sha256": "e6b1aaa88a174fa0d892dfd40d8ddc0d7cbdbf7a155ce08146256a6d3353c52d",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 61581,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312521102463/d85905ddef14a.htm"
+    },
+    {
+      "accession": "0000002488-21-000056",
+      "filed": "2021-04-28",
+      "form": "10-Q",
+      "period": "2021-03-27",
+      "sha256": "5e8294a362d392bd70acd941e5f2868d72748e638b687258e4b2f1e4fee68448",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 35866,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000056/amd-20210327.htm"
+    },
+    {
+      "accession": "0000002488-21-000116",
+      "filed": "2021-07-28",
+      "form": "10-Q",
+      "period": "2021-06-26",
+      "sha256": "ec08e6150bd9579adf128a0f2d4cd3b37eb617651ae166df3688beb507db13d0",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 36801,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000116/amd-20210626.htm"
+    },
+    {
+      "accession": "0000002488-21-000178",
+      "filed": "2021-10-27",
+      "form": "10-Q",
+      "period": "2021-09-25",
+      "sha256": "ba99908e04c187b7ad42b3ae757eeed4140fd1de4aa0f90f14dd5310e305fa8a",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 36679,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000178/amd-20210925.htm"
+    },
+    {
+      "accession": "0000002488-22-000016",
+      "filed": "2022-02-03",
+      "form": "10-K",
+      "period": "2021-12-25",
+      "sha256": "6f8fab592deed501f7a69d20ed5fc910e12a7e2514652c5218a846ded68a8ff4",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 71079,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm"
+    },
+    {
+      "accession": "0001193125-22-091792",
+      "filed": "2022-03-31",
+      "form": "DEF 14A",
+      "period": "2022-05-18",
+      "sha256": "3b555629997775a70c05945eab301cf3abbf1874e2b83bebef1f713ed96eebe6",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 65242,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522091792/d261716ddef14a.htm"
+    },
+    {
+      "accession": "0000002488-22-000078",
+      "filed": "2022-05-04",
+      "form": "10-Q",
+      "period": "2022-03-26",
+      "sha256": "1e34cde35fc7c0f0195a2b2a4f9f0adee5ebe479b6a0dbc8baad27a0230ed696",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 43709,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000078/amd-20220326.htm"
+    },
+    {
+      "accession": "0000002488-22-000123",
+      "filed": "2022-08-03",
+      "form": "10-Q",
+      "period": "2022-06-25",
+      "sha256": "6dd5863d901e1e6337fa8587756b07faeabc6288a3d0d8940cdcf498840f4de9",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 46991,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000123/amd-20220625.htm"
+    },
+    {
+      "accession": "0000002488-22-000170",
+      "filed": "2022-11-02",
+      "form": "10-Q",
+      "period": "2022-09-24",
+      "sha256": "e2e3a32bd5edb659bc4b3b68f5eab09e36d349ffc5ecba34740af9659d370d4b",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 47053,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000170/amd-20220924.htm"
+    },
+    {
+      "accession": "0000002488-23-000047",
+      "filed": "2023-02-27",
+      "form": "10-K",
+      "period": "2022-12-31",
+      "sha256": "235339a452b7d77807ecc22c658db4e29601db5163e83f0001edec743e5ab923",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 79457,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+    },
+    {
+      "accession": "0001193125-23-088096",
+      "filed": "2023-03-31",
+      "form": "DEF 14A",
+      "period": null,
+      "sha256": "641f1b01c3c4f286444c3f5658d0f1a36b357e2c0c1de609c80260cfeb2e959d",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 97064,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312523088096/d425773ddef14a.htm"
+    },
+    {
+      "accession": "0000002488-23-000076",
+      "filed": "2023-05-03",
+      "form": "10-Q",
+      "period": "2023-04-01",
+      "sha256": "25e70b05533d147227ac139a20511a34cc2dc743f0b215e8773e9104d6377cc3",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 36813,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm"
+    },
+    {
+      "accession": "0000002488-23-000139",
+      "filed": "2023-08-02",
+      "form": "10-Q",
+      "period": "2023-07-01",
+      "sha256": "aa4cb74f7b6244227678f066554dc145f036ba27514100a6fcffcac37baec045",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 38499,
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm"
+    }
+  ],
+  "leakage_check": "PASS"
+}

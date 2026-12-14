@@ -1,0 +1,90 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-02",
+  "cik": "0001637459",
+  "latency_s": 50.32,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Net cash provided by/(used for) operating activities",
+      "Net cash provided by/(used for) investing activities",
+      "Trade receivables",
+      "Sold receivables",
+      "Cash receipts on sold receivables"
+    ],
+    "category": "cash_flow_classification",
+    "pairs": [
+      [
+        "Q1 2017",
+        "Net cash provided by/(used for) operating activities"
+      ],
+      [
+        "Q1 2017",
+        "Net cash provided by/(used for) investing activities"
+      ],
+      [
+        "Q1 2017",
+        "Trade receivables"
+      ],
+      [
+        "Q1 2017",
+        "Sold receivables"
+      ],
+      [
+        "Q2 2017",
+        "Net cash provided by/(used for) operating activities"
+      ],
+      [
+        "Q2 2017",
+        "Net cash provided by/(used for) investing activities"
+      ],
+      [
+        "Q2 2017",
+        "Trade receivables"
+      ],
+      [
+        "Q2 2017",
+        "Sold receivables"
+      ],
+      [
+        "Q2 2017",
+        "Cash receipts on sold receivables"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001637459-17-000117",
+        "text": "We have restated our unaudited condensed consolidated financial statements to correct a misclassification within our condensed consolidated statements of cash flows."
+      },
+      {
+        "accession": "0001637459-17-000117",
+        "text": "we incorrectly continued to classify cash receipts on sold receivables within operating activities instead of investing activities."
+      },
+      {
+        "accession": "0001637459-17-000118",
+        "text": "This control deficiency resulted in the misstatement of our operating and investing cash flows and related financial disclosures, and in the restatement of our consolidated financial statements for the quarters ended April 1, 2017 and July 1, 2017, including the comparable prior periods."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "2a793f378d9a00b202b8eccbcd3b2da746bae2c56d84e15439d258f15a4fddfb",
+  "prompt_tokens": 950724,
+  "raw": "{\"restatement\":true,\"category\":\"cash_flow_classification\",\"accounts\":[\"Net cash provided by/(used for) operating activities\",\"Net cash provided by/(used for) investing activities\",\"Trade receivables\",\"Sold receivables\",\"Cash receipts on sold receivables\"],\"pairs\":[[\"Q1 2017\",\"Net cash provided by/(used for) operating activities\"],[\"Q1 2017\",\"Net cash provided by/(used for) investing activities\"],[\"Q1 2017\",\"Trade receivables\"],[\"Q1 2017\",\"Sold receivables\"],[\"Q2 2017\",\"Net cash provided by/(used for) operating activities\"],[\"Q2 2017\",\"Net cash provided by/(used for) investing activities\"],[\"Q2 2017\",\"Trade receivables\"],[\"Q2 2017\",\"Sold receivables\"],[\"Q2 2017\",\"Cash receipts on sold receivables\"]],\"quotes\":[{\"text\":\"We have restated our unaudited condensed consolidated financial statements to correct a misclassification within our condensed consolidated statements of cash flows.\",\"accession\":\"0001637459-17-000117\"},{\"text\":\"we incorrectly continued to classify cash receipts on sold receivables within operating activities instead of investing activities.\",\"accession\":\"0001637459-17-000117\"},{\"text\":\"This control deficiency resulted in the misstatement of our operating and investing cash flows and related financial disclosures, and in the restatement of our consolidated financial statements for the quarters ended April 1, 2017 and July 1, 2017, including the comparable prior periods.\",\"accession\":\"0001637459-17-000118\"}]}",
+  "run": 1,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 2387,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2039
+    },
+    "prompt_tokens": 933252,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 935639
+  }
+}

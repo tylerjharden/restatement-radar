@@ -23,7 +23,7 @@ function env() {
   };
 }
 
-test("analyze returns the stored fixture and does not invent a score", async () => {
+test("analyze returns the stored scorecard and does not invent a score", async () => {
   const response = await handle(
     new Request("https://radar.test/api/analyze", {
       method: "POST",
@@ -34,7 +34,7 @@ test("analyze returns the stored fixture and does not invent a score", async () 
   assert.equal(response.status, 200);
   const body = await response.json();
   assert.equal(body.model_invoked, false);
-  assert.equal(body.provenance.source, "fixture");
+  assert.equal(body.provenance.source, "live");
   assert.deepEqual(body.scorecard, benchmark.scorecard);
   const control = await handle(
     new Request("https://radar.test/api/analyze", {
@@ -46,7 +46,7 @@ test("analyze returns the stored fixture and does not invent a score", async () 
   assert.equal(control.status, 200);
   const controlBody = await control.json();
   assert.equal(controlBody.model_invoked, false);
-  assert.equal(controlBody.provenance.source, "fixture");
+  assert.equal(controlBody.provenance.source, "live");
   assert.deepEqual(controlBody.scorecard, benchmark.scorecard);
 });
 

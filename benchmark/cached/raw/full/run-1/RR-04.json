@@ -1,0 +1,64 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-04",
+  "cik": "0000867773",
+  "latency_s": 62.56,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "total cost of revenues",
+      "sales, general, and administrative expense",
+      "net (loss) income from discontinued operations"
+    ],
+    "category": "discontinued_operations_reclassification",
+    "pairs": [
+      [
+        "Q1 2023",
+        "total cost of revenues"
+      ],
+      [
+        "Q1 2023",
+        "sales, general, and administrative expense"
+      ],
+      [
+        "Q1 2023",
+        "net (loss) income from discontinued operations"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0000867773-23-000081",
+        "text": "We determined that certain charges related to indemnifications on warranty obligations and legal costs we have retained in connection with the sale of our C&I Solutions business to TotalEnergies Renewables should have been classified as discontinued operations instead of continuing operations in the condensed consolidated statements of operations."
+      },
+      {
+        "accession": "0000867773-23-000081",
+        "text": "Accordingly, the prior presentation for the three months ended April 2, 2023 has been corrected in the six months ended July 2, 2023."
+      },
+      {
+        "accession": "0000867773-23-000081",
+        "text": "The correction has no effect on \u201cnet (loss) income attributable to stockholders,\u201d the condensed consolidated balance sheets, the condensed consolidated statements of equity, or the condensed consolidated statements of cash flows."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "54076ef7e6dce91012244174889c1e756ea346cf16c4031bedb700bea56716d3",
+  "prompt_tokens": 1542745,
+  "raw": "{\"restatement\":true,\"category\":\"discontinued_operations_reclassification\",\"accounts\":[\"total cost of revenues\",\"sales, general, and administrative expense\",\"net (loss) income from discontinued operations\"],\"pairs\":[[\"Q1 2023\",\"total cost of revenues\"],[\"Q1 2023\",\"sales, general, and administrative expense\"],[\"Q1 2023\",\"net (loss) income from discontinued operations\"]],\"quotes\":[{\"text\":\"We determined that certain charges related to indemnifications on warranty obligations and legal costs we have retained in connection with the sale of our C&I Solutions business to TotalEnergies Renewables should have been classified as discontinued operations instead of continuing operations in the condensed consolidated statements of operations.\",\"accession\":\"0000867773-23-000081\"},{\"text\":\"Accordingly, the prior presentation for the three months ended April 2, 2023 has been corrected in the six months ended July 2, 2023.\",\"accession\":\"0000867773-23-000081\"},{\"text\":\"The correction has no effect on \u201cnet (loss) income attributable to stockholders,\u201d the condensed consolidated balance sheets, the condensed consolidated statements of equity, or the condensed consolidated statements of cash flows.\",\"accession\":\"0000867773-23-000081\"}]}",
+  "run": 1,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 6138,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5866
+    },
+    "prompt_tokens": 1534577,
+    "prompt_tokens_details": {
+      "cached_tokens": 1534464
+    },
+    "total_tokens": 1540715
+  }
+}

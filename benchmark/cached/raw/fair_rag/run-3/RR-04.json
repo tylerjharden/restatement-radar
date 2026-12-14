@@ -1,0 +1,74 @@
+{
+  "arm": "fair_rag",
+  "attempts": 1,
+  "case_id": "RR-04",
+  "cik": "0000867773",
+  "latency_s": 209.43,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Revenue",
+      "Cost of revenue",
+      "Retail installment contract receivables, net",
+      "Accounts receivable, net",
+      "Other long-term assets"
+    ],
+    "category": "revenue_recognition",
+    "pairs": [
+      [
+        "FY2022",
+        "Revenue"
+      ],
+      [
+        "FY2022",
+        "Cost of revenue"
+      ],
+      [
+        "FY2022",
+        "Retail installment contract receivables, net"
+      ],
+      [
+        "Q1-Q2 2022",
+        "Retail installment contract receivables, net"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0000867773-23-000026",
+        "text": "In situations when we are not responsible for construction and installation of solar power systems, usually when the sales are made by one of our installing dealers or resellers, we recognize revenue when the components of the solar power system are delivered at the customer site."
+      },
+      {
+        "accession": "0000867773-23-000026",
+        "text": "We recognize the interest income as revenue given the contracts are entered into in connection with the sales of our solar power systems and within our ordinary business activities."
+      },
+      {
+        "accession": "0000867773-23-000026",
+        "text": "As of fiscal 2022, our retail installment contract portfolio did not experience any customer defaults, however, they may occur as we continue our business."
+      },
+      {
+        "accession": "0000867773-22-000055",
+        "text": "We are actively looking to refinance the contracts with several third-party financial institutions."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "ab636cf1478be76e66952d81357cf48ee2df6b28498f07e50ab956ee4a10d13b",
+  "prompt_tokens": 62791,
+  "raw": "{\"restatement\":true,\"category\":\"revenue_recognition\",\"accounts\":[\"Revenue\",\"Cost of revenue\",\"Retail installment contract receivables, net\",\"Accounts receivable, net\",\"Other long-term assets\"],\"pairs\":[[\"FY2022\",\"Revenue\"],[\"FY2022\",\"Cost of revenue\"],[\"FY2022\",\"Retail installment contract receivables, net\"],[\"Q1-Q2 2022\",\"Retail installment contract receivables, net\"]],\"quotes\":[{\"text\":\"In situations when we are not responsible for construction and installation of solar power systems, usually when the sales are made by one of our installing dealers or resellers, we recognize revenue when the components of the solar power system are delivered at the customer site.\",\"accession\":\"0000867773-23-000026\"},{\"text\":\"We recognize the interest income as revenue given the contracts are entered into in connection with the sales of our solar power systems and within our ordinary business activities.\",\"accession\":\"0000867773-23-000026\"},{\"text\":\"As of fiscal 2022, our retail installment contract portfolio did not experience any customer defaults, however, they may occur as we continue our business.\",\"accession\":\"0000867773-23-000026\"},{\"text\":\"We are actively looking to refinance the contracts with several third-party financial institutions.\",\"accession\":\"0000867773-22-000055\"}]}",
+  "run": 3,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 18354,
+    "completion_tokens_details": {
+      "reasoning_tokens": 18059
+    },
+    "prompt_tokens": 62549,
+    "prompt_tokens_details": {
+      "cached_tokens": 62464
+    },
+    "total_tokens": 80903
+  }
+}

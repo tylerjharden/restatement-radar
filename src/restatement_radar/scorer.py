@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from fractions import Fraction
 from typing import Mapping, Sequence
 
-from scipy.stats import beta
+from scipy.stats import beta, norm
 
 from restatement_radar.models import Company, Prediction, Quote
 
@@ -31,6 +31,103 @@ def normalize_label(value: str) -> str:
 
 def normalize_pair(period: str, line_item: str) -> tuple[str, str]:
     return normalize_label(period), normalize_label(line_item)
+
+
+_WORD = re.compile(r"[a-z0-9]+")
+_STOP = frozenset(
+    "a an and as at by for from in of on or the to vs versus with related total net segment".split()
+)
+_PHRASES = (
+    (re.compile(r"cost of (?:products|goods) sold|cost of sales|cost of revenues?"), "cost of revenue"),
+    (re.compile(r"right[- ]of[- ]use"), "right of use"),
+)
+_WORD_FORMS = {"sales": "revenue", "sale": "revenue", "revenues": "revenue", "income": "profit", "earnings": "profit"}
+_ALT_SPLIT = re.compile(r"\s*/\s*|\s+vs\.?\s+")
+_YEAR = re.compile(r"(?<!\d)(20\d\d)(?!\d)")
+_QUARTER_WORDS = {"first": 1, "second": 2, "third": 3, "fourth": 4}
+
+
+def _stem(word: str) -> str:
+    if word in _WORD_FORMS:
+        return _WORD_FORMS[word]
+    if word.endswith("ies") and len(word) > 4:
+        return word[:-3] + "y"
+    if word.endswith("s") and not word.endswith("ss") and len(word) > 3:
+        return word[:-1]
+    return word
+
+
+def item_tokens(value: str) -> frozenset[str]:
+    text = value.casefold()
+    for pattern, replacement in _PHRASES:
+        text = pattern.sub(replacement, text)
+    words = [_stem(word) for word in _WORD.findall(text) if word not in _STOP]
+    return frozenset(words)
+
+
+def item_alternatives(value: str) -> list[frozenset[str]]:
+    parts = _ALT_SPLIT.split(value) if value.count("/") or " vs" in value.casefold() else [value]
+    alternatives = [item_tokens(part) for part in parts]
+    return [tokens for tokens in alternatives if tokens]
+
+
+def line_item_match(oracle_item: str, flagged_item: str) -> bool:
+    """A flagged line item hits an oracle one when it names the same thing.
+
+    Word order, plurals, and filler words (including "segment") do not matter.
+    Every oracle word must appear in the flagged item, and the oracle words
+    must be at least half of the flagged words, so a list of every account
+    cannot match everything and a near miss such as "operating margin" for
+    "operating profit" does not match. An item written as "a / b" or "a vs b"
+    has two alternatives, on either side, and one matching pair of them is
+    enough.
+    """
+    flagged_options = item_alternatives(flagged_item)
+    for alternative in item_alternatives(oracle_item):
+        for flagged in flagged_options:
+            shared = len(alternative & flagged)
+            if shared == len(alternative) and shared / len(flagged) >= 0.5:
+                return True
+    return False
+
+
+def canonical_period(value: str) -> str:
+    """FY2021, Q3 2020, or Q1-Q3 2018 in, lower-case canonical form out."""
+    text = value.casefold().replace("\u2013", "-").replace("\u2014", "-").strip()
+    year = _YEAR.findall(text)
+    if not year:
+        return " ".join(text.split())
+    y = year[-1]
+    span = re.search(r"q([1-4])\s*(?:-|to|through)\s*q([1-4])", text)
+    if span:
+        return f"q{span.group(1)}-q{span.group(2)} {y}"
+    if re.search(r"nine[- ]months?|9[- ]months?", text):
+        return f"q1-q3 {y}"
+    if re.search(r"six[- ]months?|6[- ]months?", text):
+        return f"q1-q2 {y}"
+    quarter = re.search(r"\bq([1-4])\b|\b([1-4])q\b", text)
+    if quarter:
+        return f"q{quarter.group(1) or quarter.group(2)} {y}"
+    word = re.search(r"\b(first|second|third|fourth) quarter", text)
+    if word:
+        return f"q{_QUARTER_WORDS[word.group(1)]} {y}"
+    return f"fy{y}"
+
+
+def pair_match(oracle: tuple[str, str], flagged: tuple[str, str]) -> bool:
+    return canonical_period(oracle[0]) == canonical_period(flagged[0]) and line_item_match(oracle[1], flagged[1])
+
+
+def wilson(k: int, n: int, confidence: float = 0.95) -> tuple[float, float]:
+    """Wilson score interval. k successes in n trials."""
+    if n <= 0 or k < 0 or k > n:
+        raise ValueError(f"invalid binomial count k={k} n={n}")
+    z = float(norm.ppf(1.0 - (1.0 - confidence) / 2.0))
+    p = k / n
+    denom = 1.0 + z * z / n
+    centre = (p + z * z / (2 * n)) / denom
+    half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / denom
+    return max(0.0, centre - half), min(1.0, centre + half)
 
 
 def clopper_pearson(k: int, n: int, confidence: float = 0.95) -> tuple[float, float]:
@@ -66,7 +163,8 @@ def _rate(k: int, n: int) -> dict | None:
     if n == 0:
         return None
     lower, upper = clopper_pearson(k, n)
-    return {"k": k, "n": n, "estimate": k / n, "ci95": [lower, upper]}
+    w_lower, w_upper = wilson(k, n)
+    return {"k": k, "n": n, "estimate": k / n, "ci95": [lower, upper], "ci95_wilson": [w_lower, w_upper]}
 
 
 def _f1(precision: float | None, recall: float | None) -> float | None:
@@ -170,8 +268,11 @@ def binary_correct(company: Company, prediction: Prediction) -> bool:
     return predicted_positive(prediction) != company.is_control
 
 
-def _unique_pairs(pairs: Sequence[tuple[str, str]]) -> set[tuple[str, str]]:
-    return {normalize_pair(period, line) for period, line in pairs}
+def _unique_pairs(pairs: Sequence[tuple[str, str]]) -> list[tuple[str, str]]:
+    seen: dict[tuple[str, str], tuple[str, str]] = {}
+    for period, line in pairs:
+        seen.setdefault((canonical_period(period), normalize_label(line)), (period, line))
+    return list(seen.values())
 
 
 def score_arm(companies: Sequence[Company], run_inputs: RunInputs) -> dict:
@@ -195,6 +296,7 @@ def _score_run(
     pair_matched = 0
     pair_oracle = 0
     pair_flagged = 0
+    pair_flagged_matched = 0
     category_hits = 0
     category_n = 0
     account_hits = 0
@@ -216,8 +318,8 @@ def _score_run(
             tn += 1
         oracle = _unique_pairs(company.scoring_pairs)
         flagged = _unique_pairs(prediction.pairs)
-        matched = oracle & flagged
-        pair_matched += len(matched)
+        pair_matched += sum(1 for o in oracle if any(pair_match(o, f) for f in flagged))
+        pair_flagged_matched += sum(1 for f in flagged if any(pair_match(o, f) for o in oracle))
         pair_oracle += len(oracle)
         pair_flagged += len(flagged)
         if positive_label:
@@ -228,9 +330,11 @@ def _score_run(
                 and normalize_label(prediction.category) == normalize_label(company.mechanism_label)
             ):
                 category_hits += 1
-            oracle_accounts = {normalize_label(line) for _, line in company.scoring_pairs}
-            pred_accounts = {normalize_label(account) for account in prediction.accounts}
-            if oracle_accounts == pred_accounts and oracle_accounts:
+            oracle_accounts = {normalize_label(line): line for _, line in company.scoring_pairs}
+            if oracle_accounts and all(
+                any(line_item_match(line, account) for account in prediction.accounts)
+                for line in oracle_accounts.values()
+            ):
                 account_hits += 1
         texts = allowed_text.get(company.id, {})
         for quote in prediction.quotes:
@@ -245,7 +349,7 @@ def _score_run(
     precision = _rate(tp, tp + fp) if has_controls else None
     recall = _rate(tp, tp + fn)
     fpr = _rate(fp, fp + tn)
-    pair_precision = _rate(pair_matched, pair_flagged) if has_controls else None
+    pair_precision = _rate(pair_flagged_matched, pair_flagged) if has_controls else None
     pair_recall = _rate(pair_matched, pair_oracle)
     quote_n = declared + other + nulls
     return {
@@ -267,6 +371,7 @@ def _score_run(
             "matched": pair_matched,
             "oracle": pair_oracle,
             "flagged": pair_flagged,
+            "flagged_matched": pair_flagged_matched,
             "recall": pair_recall,
             "precision": pair_precision,
         },

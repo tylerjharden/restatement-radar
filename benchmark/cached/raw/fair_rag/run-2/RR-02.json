@@ -1,0 +1,64 @@
+{
+  "arm": "fair_rag",
+  "attempts": 1,
+  "case_id": "RR-02",
+  "cik": "0001637459",
+  "latency_s": 56.18,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "operating cash flows",
+      "investing cash flows",
+      "related financial disclosures"
+    ],
+    "category": "cash_flow_classification",
+    "pairs": [
+      [
+        "Q1 2017",
+        "operating cash flows"
+      ],
+      [
+        "Q1 2017",
+        "investing cash flows"
+      ],
+      [
+        "Q2 2017",
+        "operating cash flows"
+      ],
+      [
+        "Q2 2017",
+        "investing cash flows"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001637459-17-000116",
+        "text": "Subsequent to the evaluation made in connection with the filing of the Original Form 10-Q, we identified an error related to our application of ASU 2016-15, Classification of Certain Cash Receipts and Cash Payments."
+      },
+      {
+        "accession": "0001637459-17-000116",
+        "text": "This control deficiency resulted in the misstatement of our operating and investing cash flows and related financial disclosures, and in the restatement of our consolidated financial statements for the quarters ended April 1, 2017 and July 1, 2017, including the comparable prior periods."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "3d6d0f66bc84c4b1c10a4352e1c3b3175e85a96618bc12fc63b31fa7a954db85",
+  "prompt_tokens": 78409,
+  "raw": "{\"restatement\":true,\"category\":\"cash_flow_classification\",\"accounts\":[\"operating cash flows\",\"investing cash flows\",\"related financial disclosures\"],\"pairs\":[[\"Q1 2017\",\"operating cash flows\"],[\"Q1 2017\",\"investing cash flows\"],[\"Q2 2017\",\"operating cash flows\"],[\"Q2 2017\",\"investing cash flows\"]],\"quotes\":[{\"text\":\"Subsequent to the evaluation made in connection with the filing of the Original Form 10-Q, we identified an error related to our application of ASU 2016-15, Classification of Certain Cash Receipts and Cash Payments.\",\"accession\":\"0001637459-17-000116\"},{\"text\":\"This control deficiency resulted in the misstatement of our operating and investing cash flows and related financial disclosures, and in the restatement of our consolidated financial statements for the quarters ended April 1, 2017 and July 1, 2017, including the comparable prior periods.\",\"accession\":\"0001637459-17-000116\"}]}",
+  "run": 2,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 2949,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2721
+    },
+    "prompt_tokens": 77928,
+    "prompt_tokens_details": {
+      "cached_tokens": 77824
+    },
+    "total_tokens": 80877
+  }
+}

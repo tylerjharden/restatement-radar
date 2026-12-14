@@ -1,0 +1,34 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-01",
+  "cik": "0000007084",
+  "latency_s": 42.06,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [],
+    "category": null,
+    "pairs": [],
+    "parse_ok": true,
+    "quotes": [],
+    "restatement": false
+  },
+  "prompt_sha256": "a1e0941f5f58f14e220356d90278e880fc443d30a0cecd63972e746b52467194",
+  "prompt_tokens": 1312416,
+  "raw": "{\"restatement\": false, \"category\": null, \"accounts\": [], \"pairs\": [], \"quotes\": []}",
+  "run": 3,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 2742,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2714
+    },
+    "prompt_tokens": 1308323,
+    "prompt_tokens_details": {
+      "cached_tokens": 1308288
+    },
+    "total_tokens": 1311065
+  }
+}

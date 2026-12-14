@@ -1,0 +1,92 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-03",
+  "cik": "0001093691",
+  "latency_s": 13.73,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Services performed on fuel cell systems and related infrastructure (revenue)",
+      "Power Purchase Agreements (cost of revenue)",
+      "Provision for common stock warrants (revenue line item)"
+    ],
+    "category": "misclassified_service_revenue_and_finance_obligation_amortization",
+    "pairs": [
+      [
+        "FY2016",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "FY2017",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "FY2017",
+        "Power Purchase Agreements"
+      ],
+      [
+        "FY2017",
+        "Provision for common stock warrants"
+      ],
+      [
+        "FY2018",
+        "Power Purchase Agreements"
+      ],
+      [
+        "Q1 2018",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "Q1 2018",
+        "Power Purchase Agreements"
+      ],
+      [
+        "Q2 2018",
+        "Power Purchase Agreements"
+      ],
+      [
+        "Q3 2018",
+        "Power Purchase Agreements"
+      ],
+      [
+        "Q1-Q3 2018",
+        "Power Purchase Agreements"
+      ],
+      [
+        "Q1-Q3 2019",
+        "Provision for common stock warrants"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001558370-20-013381",
+        "text": "In the third quarter of 2018, it was determined that the presentation in our consolidated statements of operations of certain service arrangements and the amortization of the associated finance obligations had not been appropriately accounted for resulting in an overstatement of our revenue and cost of revenue."
+      },
+      {
+        "accession": "0001558370-20-002267",
+        "text": "The provision for common stock warrants presented historically as one line item on the consolidated statements of operations has been allocated to each of the relevant revenue line items."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "4caed6c3361f3d07958df50bc3a20e10086a094ac080a47da98856af6308031f",
+  "prompt_tokens": 1051031,
+  "raw": "{\n  \"restatement\": true,\n  \"category\": \"misclassified_service_revenue_and_finance_obligation_amortization\",\n  \"accounts\": [\n    \"Services performed on fuel cell systems and related infrastructure (revenue)\",\n    \"Power Purchase Agreements (cost of revenue)\",\n    \"Provision for common stock warrants (revenue line item)\"\n  ],\n  \"pairs\": [\n    [\"FY2016\", \"Services performed on fuel cell systems and related infrastructure\"],\n    [\"FY2017\", \"Services performed on fuel cell systems and related infrastructure\"],\n    [\"FY2017\", \"Power Purchase Agreements\"],\n    [\"FY2017\", \"Provision for common stock warrants\"],\n    [\"FY2018\", \"Power Purchase Agreements\"],\n    [\"Q1 2018\", \"Services performed on fuel cell systems and related infrastructure\"],\n    [\"Q1 2018\", \"Power Purchase Agreements\"],\n    [\"Q2 2018\", \"Power Purchase Agreements\"],\n    [\"Q3 2018\", \"Power Purchase Agreements\"],\n    [\"Q1-Q3 2018\", \"Power Purchase Agreements\"],\n    [\"Q1-Q3 2019\", \"Provision for common stock warrants\"]\n  ],\n  \"quotes\": [\n    {\n      \"text\": \"In the third quarter of 2018, it was determined that the presentation in our consolidated statements of operations of certain service arrangements and the amortization of the associated finance obligations had not been appropriately accounted for resulting in an overstatement of our revenue and cost of revenue.\",\n      \"accession\": \"0001558370-20-013381\"\n    },\n    {\n      \"text\": \"The provision for common stock warrants presented historically as one line item on the consolidated statements of operations has been allocated to each of the relevant revenue line items.\",\n      \"accession\": \"0001558370-20-002267\"\n    }\n  ]\n}",
+  "run": 3,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 906,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    },
+    "prompt_tokens": 1046055,
+    "prompt_tokens_details": {
+      "cached_tokens": 1046016
+    },
+    "total_tokens": 1046961
+  }
+}

@@ -6,12 +6,18 @@ import { parseCases } from "./cases";
 import { FIXTURE_COMPARE_DATE, FIXTURE_ITEM_402_DATE, FIXTURE_LEAD_DAYS } from "./fixture";
 
 describe("benchmark contract", () => {
-  it("parses the shipped fixture and tags it", () => {
+  it("parses the shipped live scorecard and tags it with its run", () => {
     const benchmark = parseBenchmark(benchmarkJson);
     expect(benchmark.schema_version).toBe(1);
-    expect(provenanceLabel(benchmark.provenance)).toBe("[SAMPLE FIXTURE]");
-    expect(benchmark.scorecard.systems[0].metrics.detection.display).toBe("3/3");
-    expect(benchmark.scorecard.systems[1].metrics.fpr.display).toBe("22%");
+    expect(benchmark.provenance.source).toBe("live");
+    expect(provenanceLabel(benchmark.provenance)).toMatch(/^run rr-live-n3 · \d{4}-\d{2}-\d{2}$/);
+    expect(benchmark.scorecard.cases).toBe(8);
+    expect(benchmark.case_ids).toEqual(casesJson.map((row) => row.id));
+    for (const row of benchmark.scorecard.systems) {
+      expect(row.metrics.detection.perRun).toHaveLength(3);
+      expect(row.metrics.detection.display).toMatch(/^\d+\/12$/);
+      expect(row.metrics.latency.display).toMatch(/^\d+\.\ds$/);
+    }
     expect(benchmark.scorecard.slots[2].lowerIsBetter).toBe(true);
     expect(splitDisplay("21.6s")).toEqual({ value: "21.6", unit: "s" });
     expect(splitDisplay("96%")).toEqual({ value: "96", unit: "%" });

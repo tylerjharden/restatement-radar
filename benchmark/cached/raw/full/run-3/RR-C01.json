@@ -1,0 +1,63 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-C01",
+  "cik": "0000916540",
+  "latency_s": 64.0,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Goodwill",
+      "Contingent consideration"
+    ],
+    "category": "contingent_consideration_valuation",
+    "pairs": [
+      [
+        "Q3 2022",
+        "Goodwill"
+      ],
+      [
+        "Q3 2022",
+        "Contingent consideration"
+      ],
+      [
+        "FY2022",
+        "Goodwill"
+      ],
+      [
+        "FY2022",
+        "Contingent consideration"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0000916540-23-000030",
+        "text": "During the quarter ended July 1, 2023, the Company determined the fair value of the contingent consideration liability recorded related to the FASA Group of approximately R$ 867.5 million (approximately $ 168.1 million USD at the exchange rate in effect on the closing date of the acquisition) was overstated in the initial purchase price allocation."
+      },
+      {
+        "accession": "0000916540-23-000030",
+        "text": "This resulted in an overstatement of the fair value of the contingent consideration liability of approximately $ 85.1 million on the acquisition date."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "92d2a04b58db57541ce19ff42feacf27ab932fed10a48cf0d2391d429087eca3",
+  "prompt_tokens": 1689919,
+  "raw": "{\n  \"restatement\": true,\n  \"category\": \"contingent_consideration_valuation\",\n  \"accounts\": [\"Goodwill\", \"Contingent consideration\"],\n  \"pairs\": [[\"Q3 2022\", \"Goodwill\"], [\"Q3 2022\", \"Contingent consideration\"], [\"FY2022\", \"Goodwill\"], [\"FY2022\", \"Contingent consideration\"]],\n  \"quotes\": [\n    {\n      \"text\": \"During the quarter ended July 1, 2023, the Company determined the fair value of the contingent consideration liability recorded related to the FASA Group of approximately R$ 867.5 million (approximately $ 168.1 million USD at the exchange rate in effect on the closing date of the acquisition) was overstated in the initial purchase price allocation.\",\n      \"accession\": \"0000916540-23-000030\"\n    },\n    {\n      \"text\": \"This resulted in an overstatement of the fair value of the contingent consideration liability of approximately $ 85.1 million on the acquisition date.\",\n      \"accession\": \"0000916540-23-000030\"\n    }\n  ]\n}",
+  "run": 3,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 6267,
+    "completion_tokens_details": {
+      "reasoning_tokens": 6020
+    },
+    "prompt_tokens": 1682159,
+    "prompt_tokens_details": {
+      "cached_tokens": 1682048
+    },
+    "total_tokens": 1688426
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-03",
+  "cik": "0001093691",
+  "latency_s": 61.79,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Services performed on fuel cell systems and related infrastructure",
+      "Cost of revenue \u2013 Power Purchase Agreements"
+    ],
+    "category": "service_revenue_and_ppa_cost_gross_up",
+    "pairs": [
+      [
+        "FY2017",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "FY2016",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "FY2017",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ],
+      [
+        "FY2016",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ],
+      [
+        "Q3 2017",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "Q1-Q3 2017",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "Q3 2017",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ],
+      [
+        "Q1-Q3 2017",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ],
+      [
+        "Q2 2018",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "Q1-Q2 2018",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "Q2 2018",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ],
+      [
+        "Q1-Q2 2018",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001558370-20-002267",
+        "text": "The amount reclassified from revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for years ended December 31, 2017 and 2016 was $3.8 million and $3.6 million, respectively."
+      },
+      {
+        "accession": "0001558370-20-002267",
+        "text": "The amount reclassified from cost of revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the years ended December 31, 2017 and 2016 was $3.1 million and $3.1 million, respectively."
+      },
+      {
+        "accession": "0001558370-18-009196",
+        "text": "The amount reclassified from revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and nine months ended September 30, 2017 was $0.8 million and $2.3 million, respectively."
+      },
+      {
+        "accession": "0001558370-18-009196",
+        "text": "The amount reclassified from cost of revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and nine months ended September 30, 2017 was $1.2 million and $2.7 million, respectively."
+      },
+      {
+        "accession": "0001558370-20-010213",
+        "text": "The amount reclassified from revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and six months ended June 30, 2018 was $0.8 million and $1.6 million, respectively."
+      },
+      {
+        "accession": "0001558370-20-010213",
+        "text": "The amount reclassified from cost of revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and six months ended June 30, 2018 was $1.0 million and $2.2 million, respectively."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "4caed6c3361f3d07958df50bc3a20e10086a094ac080a47da98856af6308031f",
+  "prompt_tokens": 1051031,
+  "raw": "{\"restatement\":true,\"category\":\"service_revenue_and_ppa_cost_gross_up\",\"accounts\":[\"Services performed on fuel cell systems and related infrastructure\",\"Cost of revenue \u2013 Power Purchase Agreements\"],\"pairs\":[[\"FY2017\",\"Services performed on fuel cell systems and related infrastructure\"],[\"FY2016\",\"Services performed on fuel cell systems and related infrastructure\"],[\"FY2017\",\"Cost of revenue \u2013 Power Purchase Agreements\"],[\"FY2016\",\"Cost of revenue \u2013 Power Purchase Agreements\"],[\"Q3 2017\",\"Services performed on fuel cell systems and related infrastructure\"],[\"Q1-Q3 2017\",\"Services performed on fuel cell systems and related infrastructure\"],[\"Q3 2017\",\"Cost of revenue \u2013 Power Purchase Agreements\"],[\"Q1-Q3 2017\",\"Cost of revenue \u2013 Power Purchase Agreements\"],[\"Q2 2018\",\"Services performed on fuel cell systems and related infrastructure\"],[\"Q1-Q2 2018\",\"Services performed on fuel cell systems and related infrastructure\"],[\"Q2 2018\",\"Cost of revenue \u2013 Power Purchase Agreements\"],[\"Q1-Q2 2018\",\"Cost of revenue \u2013 Power Purchase Agreements\"]],\"quotes\":[{\"text\":\"The amount reclassified from revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for years ended December 31, 2017 and 2016 was $3.8 million and $3.6 million, respectively.\",\"accession\":\"0001558370-20-002267\"},{\"text\":\"The amount reclassified from cost of revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the years ended December 31, 2017 and 2016 was $3.1 million and $3.1 million, respectively.\",\"accession\":\"0001558370-20-002267\"},{\"text\":\"The amount reclassified from revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and nine months ended September 30, 2017 was $0.8 million and $2.3 million, respectively.\",\"accession\":\"0001558370-18-009196\"},{\"text\":\"The amount reclassified from cost of revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and nine months ended September 30, 2017 was $1.2 million and $2.7 million, respectively.\",\"accession\":\"0001558370-18-009196\"},{\"text\":\"The amount reclassified from revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and six months ended June 30, 2018 was $0.8 million and $1.6 million, respectively.\",\"accession\":\"0001558370-20-010213\"},{\"text\":\"The amount reclassified from cost of revenue on service performed on fuel cell systems and related infrastructure to cost of revenue on PPAs for the three and six months ended June 30, 2018 was $1.0 million and $2.2 million, respectively.\",\"accession\":\"0001558370-20-010213\"}]}",
+  "run": 2,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 6714,
+    "completion_tokens_details": {
+      "reasoning_tokens": 6049
+    },
+    "prompt_tokens": 1046055,
+    "prompt_tokens_details": {
+      "cached_tokens": 1046016
+    },
+    "total_tokens": 1052769
+  }
+}

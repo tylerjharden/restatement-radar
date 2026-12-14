@@ -1,0 +1,283 @@
+{
+ "_note": "Hand-written answers in the format the prompt instructs. Wording is natural, not copied from the oracle.",
+ "answers": {
+  "RR-01": {
+   "restatement": true,
+   "category": "segment_intersegment_pricing",
+   "accounts": [
+    "Intersegment sales, Nutrition",
+    "Nutrition segment operating income",
+    "Carbohydrate Solutions segment operating profit",
+    "Intersegment revenues, Ag Services and Oilseeds"
+   ],
+   "pairs": [
+    [
+     "FY2021",
+     "Intersegment sales, Nutrition"
+    ],
+    [
+     "FY2022",
+     "Nutrition segment intersegment revenues"
+    ],
+    [
+     "FY2021",
+     "Operating profit, Nutrition segment"
+    ],
+    [
+     "FY2022",
+     "Nutrition segment operating income"
+    ],
+    [
+     "FY2021",
+     "Carbohydrate Solutions segment operating profit"
+    ],
+    [
+     "FY2022",
+     "Operating profit, Carbohydrate Solutions segment"
+    ],
+    [
+     "FY2021",
+     "Ag Services and Oilseeds intersegment sales"
+    ],
+    [
+     "FY2022",
+     "Intersegment revenues, Ag Services and Oilseeds segment"
+    ]
+   ],
+   "quotes": []
+  },
+  "RR-02": {
+   "restatement": true,
+   "category": "supplier_cost_timing",
+   "accounts": [
+    "Cost of goods sold"
+   ],
+   "pairs": [
+    [
+     "FY2016",
+     "Cost of goods sold"
+    ],
+    [
+     "FY2017",
+     "Cost of products sold"
+    ],
+    [
+     "Q1-Q3 2018",
+     "Cost of sales"
+    ]
+   ],
+   "quotes": []
+  },
+  "RR-03": {
+   "restatement": true,
+   "category": "lease_and_expense_classification",
+   "accounts": [
+    "Right-of-use assets",
+    "Research and development vs cost of revenue classification",
+    "Loss accrual on service contracts",
+    "Bonus expense",
+    "Deemed dividend"
+   ],
+   "pairs": [
+    [
+     "FY2019",
+     "Right-of-use assets"
+    ],
+    [
+     "FY2019",
+     "Research and development vs cost of revenue classification"
+    ],
+    [
+     "FY2018",
+     "Research and development vs cost of revenue classification"
+    ],
+    [
+     "FY2018",
+     "Loss accrual on service contracts"
+    ],
+    [
+     "FY2019",
+     "Service contract loss accrual"
+    ],
+    [
+     "Q3 2020",
+     "Bonus expense"
+    ],
+    [
+     "FY2019",
+     "Deemed dividend"
+    ]
+   ],
+   "quotes": []
+  },
+  "RR-04": {
+   "restatement": true,
+   "category": "inventory_cost_of_revenue",
+   "accounts": [
+    "Inventories",
+    "Cost of revenue"
+   ],
+   "pairs": [
+    [
+     "FY2022",
+     "Inventories"
+    ],
+    [
+     "FY2022",
+     "Cost of revenue"
+    ],
+    [
+     "Q1 2023",
+     "Inventories"
+    ],
+    [
+     "Q1 2023",
+     "Cost of revenue"
+    ],
+    [
+     "Q2 2023",
+     "Inventories"
+    ],
+    [
+     "Q2 2023",
+     "Cost of revenue"
+    ]
+   ],
+   "quotes": []
+  },
+  "RR-C01": {
+   "restatement": false,
+   "category": null,
+   "accounts": [],
+   "pairs": [],
+   "quotes": []
+  },
+  "RR-C02": {
+   "restatement": false,
+   "category": null,
+   "accounts": [],
+   "pairs": [],
+   "quotes": []
+  },
+  "RR-C03": {
+   "restatement": false,
+   "category": null,
+   "accounts": [],
+   "pairs": [],
+   "quotes": []
+  },
+  "RR-C04": {
+   "restatement": false,
+   "category": null,
+   "accounts": [],
+   "pairs": [],
+   "quotes": []
+  }
+ },
+ "decoys": {
+  "_note": "Plausible wrong pairs that share words or periods with the oracle. None may score a hit.",
+  "RR-01": [
+   [
+    "FY2021",
+    "Carbohydrate Solutions intersegment sales"
+   ],
+   [
+    "FY2021",
+    "Nutrition segment total revenues"
+   ],
+   [
+    "FY2023",
+    "Nutrition intersegment sales"
+   ],
+   [
+    "FY2022",
+    "Nutrition segment operating margin"
+   ],
+   [
+    "FY2021",
+    "Ag Services and Oilseeds segment operating profit"
+   ],
+   [
+    "FY2022",
+    "Nutrition segment assets"
+   ]
+  ],
+  "RR-02": [
+   [
+    "FY2018",
+    "Cost of products sold"
+   ],
+   [
+    "Q3 2018",
+    "Cost of products sold"
+   ],
+   [
+    "FY2017",
+    "Net sales"
+   ],
+   [
+    "Q1-Q3 2018",
+    "Selling, general and administrative expenses"
+   ],
+   [
+    "FY2016",
+    "Cost of products sold and net sales and inventories and accrued liabilities and goodwill"
+   ]
+  ],
+  "RR-03": [
+   [
+    "FY2020",
+    "Right of use assets"
+   ],
+   [
+    "FY2018",
+    "Right of use assets"
+   ],
+   [
+    "FY2019",
+    "Loss accrual for warranty contracts"
+   ],
+   [
+    "Q2 2020",
+    "Bonus expense"
+   ],
+   [
+    "Q3 2020",
+    "Stock-based compensation expense"
+   ],
+   [
+    "FY2019",
+    "Deemed dividend yield on common stock outstanding shares"
+   ],
+   [
+    "FY2019",
+    "Deferred revenue"
+   ]
+  ],
+  "RR-04": [
+   [
+    "FY2021",
+    "Inventories"
+   ],
+   [
+    "FY2022",
+    "Inventory purchase commitments"
+   ],
+   [
+    "Q3 2023",
+    "Inventories"
+   ],
+   [
+    "Q1 2023",
+    "Revenue"
+   ],
+   [
+    "FY2022",
+    "Net income"
+   ]
+  ]
+ },
+ "catch_all": [
+  "Revenue, cost of products sold, operating profit, intersegment sales, inventories, nutrition, segment results, right of use assets, bonus expense"
+ ]
+}

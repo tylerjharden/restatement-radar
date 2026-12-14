@@ -1,0 +1,56 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-04",
+  "cik": "0000867773",
+  "latency_s": 84.33,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "total cost of revenues",
+      "sales, general, and administrative expense",
+      "net (loss) income from discontinued operations"
+    ],
+    "category": "discontinued_operations_misclassification",
+    "pairs": [
+      [
+        "Q1 2023",
+        "total cost of revenues"
+      ],
+      [
+        "Q1 2023",
+        "sales, general, and administrative expense"
+      ],
+      [
+        "Q1 2023",
+        "net (loss) income from discontinued operations"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0000867773-23-000081",
+        "text": "For the three months ended April 2, 2023, warranty claims of $6.8 million, and legal costs of $0.5 million, previously included in the financial statement line items \u201ctotal cost of revenues\u201d and \u201csales, general, and administrative expense\u201d, respectively, should be included in the line item \u201cnet (loss) income from discontinued operations.\u201d"
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "54076ef7e6dce91012244174889c1e756ea346cf16c4031bedb700bea56716d3",
+  "prompt_tokens": 1542745,
+  "raw": "{\"restatement\":true,\"category\":\"discontinued_operations_misclassification\",\"accounts\":[\"total cost of revenues\",\"sales, general, and administrative expense\",\"net (loss) income from discontinued operations\"],\"pairs\":[[\"Q1 2023\",\"total cost of revenues\"],[\"Q1 2023\",\"sales, general, and administrative expense\"],[\"Q1 2023\",\"net (loss) income from discontinued operations\"]],\"quotes\":[{\"text\":\"For the three months ended April 2, 2023, warranty claims of $6.8 million, and legal costs of $0.5 million, previously included in the financial statement line items \u201ctotal cost of revenues\u201d and \u201csales, general, and administrative expense\u201d, respectively, should be included in the line item \u201cnet (loss) income from discontinued operations.\u201d\",\"accession\":\"0000867773-23-000081\"}]}",
+  "run": 3,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 8154,
+    "completion_tokens_details": {
+      "reasoning_tokens": 7966
+    },
+    "prompt_tokens": 1534577,
+    "prompt_tokens_details": {
+      "cached_tokens": 1534464
+    },
+    "total_tokens": 1542731
+  }
+}

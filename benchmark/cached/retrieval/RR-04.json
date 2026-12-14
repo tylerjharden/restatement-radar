@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0000867773-20-000010",
+      "bm25": 121.21021823493352,
+      "end": 89661,
+      "heading": "ITEM 1. BUSINESS",
+      "rerank": -1.8719717264175415,
+      "start": 10875,
+      "text_sha256": "21f1b5c832e03cb8c79d578dff41b3db4aa92975724ec94e3e9f2b073f8334fb"
+    },
+    {
+      "accession": "0000867773-19-000023",
+      "bm25": 128.90073535321582,
+      "end": 39716,
+      "heading": "Note 1. ORGANIZATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+      "rerank": -1.9419193267822266,
+      "start": 17280,
+      "text_sha256": "97c48bac452ca50931623a44b22f634d38b3da0a44ba47e9887a88a1c66de9a8"
+    },
+    {
+      "accession": "0000867773-19-000006",
+      "bm25": 134.98644568959477,
+      "end": 535342,
+      "heading": "Note 1. ORGANIZATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+      "rerank": -1.9672425985336304,
+      "start": 461997,
+      "text_sha256": "5207d4b917ad7c906bdd8ba56c8ed5a95b985556be496a94680c7d2d7d64e739"
+    },
+    {
+      "accession": "0000867773-19-000047",
+      "bm25": 119.03333926130617,
+      "end": 42338,
+      "heading": "Note 4, Business Divestiture , for details of the sale of our commercial sale-leaseback portfolio during the six months ended June 30, 2019.",
+      "rerank": -1.9752271175384521,
+      "start": 29320,
+      "text_sha256": "c0c776f3c08c4147ff21ee28a44c320149e88f914daf2465021cf541f4785b02"
+    },
+    {
+      "accession": "0000867773-20-000010",
+      "bm25": 127.99965026708955,
+      "end": 497015,
+      "heading": "Note 1. ORGANIZATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+      "rerank": -1.989452838897705,
+      "start": 437978,
+      "text_sha256": "9a8500a5aae4d4ae8101ce337b6136221384773152c623eb1346aa7b888b0af5"
+    },
+    {
+      "accession": "0000867773-22-000055",
+      "bm25": 123.0531003531041,
+      "end": 31629,
+      "heading": "Note 1. ORGANIZATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+      "rerank": -2.0687010288238525,
+      "start": 19836,
+      "text_sha256": "054b3282f06c220224b03112b6639e62a7fefabea7036fc03e786357f471f819"
+    },
+    {
+      "accession": "0000867773-23-000026",
+      "bm25": 126.67996757253819,
+      "end": 349122,
+      "heading": "Note 1. ORGANIZATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES",
+      "rerank": -2.071410655975342,
+      "start": 304697,
+      "text_sha256": "253c632426b715c62a5fd14087238d853b2940b358ca94626f6eb25a51ca4602"
+    },
+    {
+      "accession": "0000867773-19-000006",
+      "bm25": 119.16899386401383,
+      "end": 637361,
+      "heading": "Note 10 . COMMITMENTS AND CONTINGENCIES",
+      "rerank": -2.09604811668396,
+      "start": 617900,
+      "text_sha256": "d06b8c802a99184544d54f3aaeae4d74e599064c22eeee0f25e9f132aa738427"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

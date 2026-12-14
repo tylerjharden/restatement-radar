@@ -491,7 +491,9 @@ export function RadarApp({ benchmark, cases }: { benchmark: Benchmark; cases: Ma
           <TooltipContent>Post-cutoff Item 4.02 filings stay outside the pack.</TooltipContent>
         </Tooltip>
         <Badge variant="outline" className="fixture-badge">
-          MOCKUP FIXTURE · WIRE TO LIVE BENCHMARK JSON
+          {benchmark.provenance.source === "live"
+            ? "LIVE SCORECARD · WORD DIFFS ARE A FIXTURE"
+            : "MOCKUP FIXTURE · WIRE TO LIVE BENCHMARK JSON"}
         </Badge>
       </footer>
     </div>

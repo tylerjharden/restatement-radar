@@ -1,0 +1,1667 @@
+{
+ "0000002488-19-000011": {
+  "case_id": "RR-C04",
+  "chars": 431438,
+  "filed": "2019-02-08",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "a8f09cc931ec84afdf53d0108118d09feba48f6f730b71b9d979014d6c2b5621",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000011/amd-12292018x10k.htm"
+ },
+ "0000002488-19-000045": {
+  "case_id": "RR-C04",
+  "chars": 196061,
+  "filed": "2019-05-01",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "da642c5e5823807386dec2c621667864046daeb345e03912b6ef84fb692f3ecc",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000045/amd0330201910q.htm"
+ },
+ "0000002488-19-000104": {
+  "case_id": "RR-C04",
+  "chars": 222183,
+  "filed": "2019-07-31",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "f8fb37ba12614126bdf6802901227cdb1993df4c09be24b27df3cfb99d94182d",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000104/amd0629201910q.htm"
+ },
+ "0000002488-19-000159": {
+  "case_id": "RR-C04",
+  "chars": 195735,
+  "filed": "2019-10-30",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "f49ffad48e047519848e654f0e76231112b000a78b01d46130597e58337083d0",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000159/amd0928201910q.htm"
+ },
+ "0000002488-20-000008": {
+  "case_id": "RR-C04",
+  "chars": 361097,
+  "filed": "2020-02-04",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "d9c2e7b2f86766ee968388f74f61403e236d70b0fcb76597064607ce765170f6",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000008/amdform10-kfy2019.htm"
+ },
+ "0000002488-20-000038": {
+  "case_id": "RR-C04",
+  "chars": 287449,
+  "filed": "2020-03-26",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "551abf47ae22e0c8eeea31c719864a1a0cdeb132678fd8f3be88da6c352a8d52",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000038/amd2020proxystatement.htm"
+ },
+ "0000002488-20-000051": {
+  "case_id": "RR-C04",
+  "chars": 164626,
+  "filed": "2020-04-29",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "8aeb8cc5676150eb7e352fc328acc0d347d4c3dcad78c9e7e8542b20b7c75d9c",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000051/amdq1fy2010q.htm"
+ },
+ "0000002488-20-000103": {
+  "case_id": "RR-C04",
+  "chars": 163347,
+  "filed": "2020-07-29",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "aafc8b29381bb2121f5d98076bf92b83b0354daf704cd4b9dacb0155665925a7",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000103/amd-20200627.htm"
+ },
+ "0000002488-20-000164": {
+  "case_id": "RR-C04",
+  "chars": 198470,
+  "filed": "2020-10-28",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "ec8a53b177f9269a2fbbeff467ec92391af1eec9c240d296e195c3c4df057a2e",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000164/amd-20200926.htm"
+ },
+ "0000002488-21-000056": {
+  "case_id": "RR-C04",
+  "chars": 184795,
+  "filed": "2021-04-28",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "5e8294a362d392bd70acd941e5f2868d72748e638b687258e4b2f1e4fee68448",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000056/amd-20210327.htm"
+ },
+ "0000002488-21-000116": {
+  "case_id": "RR-C04",
+  "chars": 185864,
+  "filed": "2021-07-28",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "ec08e6150bd9579adf128a0f2d4cd3b37eb617651ae166df3688beb507db13d0",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000116/amd-20210626.htm"
+ },
+ "0000002488-21-000178": {
+  "case_id": "RR-C04",
+  "chars": 185341,
+  "filed": "2021-10-27",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "ba99908e04c187b7ad42b3ae757eeed4140fd1de4aa0f90f14dd5310e305fa8a",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000178/amd-20210925.htm"
+ },
+ "0000002488-22-000016": {
+  "case_id": "RR-C04",
+  "chars": 353181,
+  "filed": "2022-02-03",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "6f8fab592deed501f7a69d20ed5fc910e12a7e2514652c5218a846ded68a8ff4",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm"
+ },
+ "0000002488-22-000078": {
+  "case_id": "RR-C04",
+  "chars": 221950,
+  "filed": "2022-05-04",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "1e34cde35fc7c0f0195a2b2a4f9f0adee5ebe479b6a0dbc8baad27a0230ed696",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000078/amd-20220326.htm"
+ },
+ "0000002488-22-000123": {
+  "case_id": "RR-C04",
+  "chars": 233945,
+  "filed": "2022-08-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "6dd5863d901e1e6337fa8587756b07faeabc6288a3d0d8940cdcf498840f4de9",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000123/amd-20220625.htm"
+ },
+ "0000002488-22-000170": {
+  "case_id": "RR-C04",
+  "chars": 235922,
+  "filed": "2022-11-02",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "e2e3a32bd5edb659bc4b3b68f5eab09e36d349ffc5ecba34740af9659d370d4b",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000170/amd-20220924.htm"
+ },
+ "0000002488-23-000047": {
+  "case_id": "RR-C04",
+  "chars": 394198,
+  "filed": "2023-02-27",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "235339a452b7d77807ecc22c658db4e29601db5163e83f0001edec743e5ab923",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm"
+ },
+ "0000002488-23-000076": {
+  "case_id": "RR-C04",
+  "chars": 186869,
+  "filed": "2023-05-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "25e70b05533d147227ac139a20511a34cc2dc743f0b215e8773e9104d6377cc3",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm"
+ },
+ "0000002488-23-000139": {
+  "case_id": "RR-C04",
+  "chars": 190670,
+  "filed": "2023-08-02",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "aa4cb74f7b6244227678f066554dc145f036ba27514100a6fcffcac37baec045",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm"
+ },
+ "0000007084-19-000012": {
+  "case_id": "RR-01",
+  "chars": 368412,
+  "filed": "2019-02-19",
+  "form": "10-K",
+  "manifest_stripped_chars": 368414,
+  "sha256": "3e8922c53fc9532be2a1600f34e6a2623cd8128a27c5aafe84f6c5578e101dad",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000012/adm-20181231x10k.htm"
+ },
+ "0000007084-19-000018": {
+  "case_id": "RR-01",
+  "chars": 129321,
+  "filed": "2019-04-26",
+  "form": "10-Q",
+  "manifest_stripped_chars": 129323,
+  "sha256": "cccce4ca92ed29a5f1cab3a78c2238bbdec57916e8091f2c9b2aa7095b0fc12a",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000018/adm-2019331x10q.htm"
+ },
+ "0000007084-19-000028": {
+  "case_id": "RR-01",
+  "chars": 160392,
+  "filed": "2019-08-01",
+  "form": "10-Q",
+  "manifest_stripped_chars": 160394,
+  "sha256": "e9605ae21c0155d3e8ab99c7ec74d780c22b42bf66a819ba153327e9717ff9f3",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000028/adm-2019630x10q.htm"
+ },
+ "0000007084-19-000034": {
+  "case_id": "RR-01",
+  "chars": 166522,
+  "filed": "2019-10-31",
+  "form": "10-Q",
+  "manifest_stripped_chars": 166524,
+  "sha256": "43a28ee13d3d87ed9c1190736316b1ba262ba57ad95e5e89149c4f4e012992ed",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708419000034/adm-2019930x10q.htm"
+ },
+ "0000007084-20-000009": {
+  "case_id": "RR-01",
+  "chars": 370134,
+  "filed": "2020-02-18",
+  "form": "10-K",
+  "manifest_stripped_chars": 370136,
+  "sha256": "00551f4c0f352ddc285f899216ae1f4eddcf52bfd4a85984e81df0eb06960cdb",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000009/adm-20191231x10k.htm"
+ },
+ "0000007084-20-000015": {
+  "case_id": "RR-01",
+  "chars": 139926,
+  "filed": "2020-05-01",
+  "form": "10-Q",
+  "manifest_stripped_chars": 139928,
+  "sha256": "e1a6e4363ab1bce20d704fdf74bd76d1b26c23ed33c13b413d1cd2c999924ddc",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000015/adm-2020331x10q.htm"
+ },
+ "0000007084-20-000025": {
+  "case_id": "RR-01",
+  "chars": 168731,
+  "filed": "2020-07-30",
+  "form": "10-Q",
+  "manifest_stripped_chars": 168733,
+  "sha256": "4a24a4644c7bc2c0d9c2f66f9c672ffdde160e360337dcfd6959d92108c75676",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000025/adm-2020630x10q.htm"
+ },
+ "0000007084-20-000038": {
+  "case_id": "RR-01",
+  "chars": 179973,
+  "filed": "2020-10-30",
+  "form": "10-Q",
+  "manifest_stripped_chars": 179975,
+  "sha256": "8c15b4fd000a057056e096a9e61c2ae4cdd9b8c1562d5f7328856c8cd3a5cb0a",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708420000038/adm-2020930x10q.htm"
+ },
+ "0000007084-21-000008": {
+  "case_id": "RR-01",
+  "chars": 387266,
+  "filed": "2021-02-18",
+  "form": "10-K",
+  "manifest_stripped_chars": 387268,
+  "sha256": "cff1715647fc516a391865318f29ab2d0c61e0a5255fe6b6ba97505e50832eb9",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000008/adm-20201231.htm"
+ },
+ "0000007084-21-000018": {
+  "case_id": "RR-01",
+  "chars": 127345,
+  "filed": "2021-04-28",
+  "form": "10-Q",
+  "manifest_stripped_chars": 127347,
+  "sha256": "e74897530276ddb2805bc83da9dcbc9fb977c3910b4fb5dfbfbffd7b24bee256",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000018/adm-20210331.htm"
+ },
+ "0000007084-21-000031": {
+  "case_id": "RR-01",
+  "chars": 162490,
+  "filed": "2021-07-27",
+  "form": "10-Q",
+  "manifest_stripped_chars": 162492,
+  "sha256": "9dd521327ec905f9cebb4eca9f98d2f8f0455f726ad0896fbcb15ea2c7506178",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000031/adm-20210630.htm"
+ },
+ "0000007084-21-000039": {
+  "case_id": "RR-01",
+  "chars": 168903,
+  "filed": "2021-10-26",
+  "form": "10-Q",
+  "manifest_stripped_chars": 168905,
+  "sha256": "c631090be7b472581c9c1d1c31a3695effb72f498a7d0d3e4afd56041daf9f06",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708421000039/adm-20210930.htm"
+ },
+ "0000007084-22-000008": {
+  "case_id": "RR-01",
+  "chars": 362037,
+  "filed": "2022-02-17",
+  "form": "10-K",
+  "manifest_stripped_chars": 362039,
+  "sha256": "69307d7ee14ce61800c7a991b37003361c1847f2a1e0ac5d23e69d2a0e5ba592",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000008/adm-20211231.htm"
+ },
+ "0000007084-22-000013": {
+  "case_id": "RR-01",
+  "chars": 126339,
+  "filed": "2022-04-26",
+  "form": "10-Q",
+  "manifest_stripped_chars": 126341,
+  "sha256": "e3b2ab3e8ddfa7110f711d1148a6dd79cae04b8d4af632c8cba22b66e8593cd1",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000013/adm-20220331.htm"
+ },
+ "0000007084-22-000023": {
+  "case_id": "RR-01",
+  "chars": 162737,
+  "filed": "2022-07-26",
+  "form": "10-Q",
+  "manifest_stripped_chars": 162739,
+  "sha256": "21e3170ba1d62aab20685c1555191d203673dd28c6a6e4f526646adb716f3cbd",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000023/adm-20220630.htm"
+ },
+ "0000007084-22-000029": {
+  "case_id": "RR-01",
+  "chars": 170025,
+  "filed": "2022-10-25",
+  "form": "10-Q",
+  "manifest_stripped_chars": 170027,
+  "sha256": "b9d965b17b16f61ac23846d1ac0bff418b6d949ca029f0d1f2eebed8ae3e8682",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708422000029/adm-20220930.htm"
+ },
+ "0000007084-23-000010": {
+  "case_id": "RR-01",
+  "chars": 358050,
+  "filed": "2023-02-14",
+  "form": "10-K",
+  "manifest_stripped_chars": 358052,
+  "sha256": "4582ca2fee596eadfd3ca6fa94284f84e20bf1311b12432df786b4e283f73488",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000010/adm-20221231.htm"
+ },
+ "0000007084-23-000017": {
+  "case_id": "RR-01",
+  "chars": 127871,
+  "filed": "2023-04-25",
+  "form": "10-Q",
+  "manifest_stripped_chars": 127873,
+  "sha256": "8aa98f28abc4205e1d970165ded5fc5a7db5f59c5f3da2b0c2cdb2270044d091",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000017/adm-20230331.htm"
+ },
+ "0000007084-23-000028": {
+  "case_id": "RR-01",
+  "chars": 160788,
+  "filed": "2023-07-25",
+  "form": "10-Q",
+  "manifest_stripped_chars": 160790,
+  "sha256": "31db22739e7e680c52f34c5698f232e7192cebbf7e941202651043042ff3b172",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000028/adm-20230630.htm"
+ },
+ "0000007084-23-000033": {
+  "case_id": "RR-01",
+  "chars": 161626,
+  "filed": "2023-09-11",
+  "form": "10-Q/A",
+  "manifest_stripped_chars": 161628,
+  "sha256": "4aad44b799e454634eb722459e7a481b8c0a69839e44aac251d381e501fafb73",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000033/adm-20230630.htm"
+ },
+ "0000007084-23-000039": {
+  "case_id": "RR-01",
+  "chars": 166031,
+  "filed": "2023-10-24",
+  "form": "10-Q",
+  "manifest_stripped_chars": 166033,
+  "sha256": "40561b3b3d3a315a298c8a41082f866cebf6237b182a44f64a1c241cb833d32b",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708423000039/adm-20230930.htm"
+ },
+ "0000057515-15-000021": {
+  "case_id": "RR-C02",
+  "chars": 193159,
+  "filed": "2015-08-28",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "ff920430b935f0bd69f5b838b6616bfe001b6a87152ab99078aa1f1df2715188",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751515000021/lanc-2015630x10k.htm"
+ },
+ "0000057515-15-000027": {
+  "case_id": "RR-C02",
+  "chars": 48953,
+  "filed": "2015-11-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "a62e7c45f72eaa4e85f377520c3b5e25ed01b490787957dd6ebe6a05bce34b62",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751515000027/lanc-2015930x10q.htm"
+ },
+ "0000057515-16-000035": {
+  "case_id": "RR-C02",
+  "chars": 54072,
+  "filed": "2016-02-05",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "0a3e0b91c3fe0ca9d1bfb561f773d13c0fec88622731f6fe6c6a7ec33d2ebed5",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000035/lanc-20151231x10q.htm"
+ },
+ "0000057515-16-000042": {
+  "case_id": "RR-C02",
+  "chars": 57614,
+  "filed": "2016-05-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "c6a1d3ec25f24d8aa15c220f9444d14ae250d1f2e7de8a6da67c69dae46fda66",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000042/lanc-2016331x10q.htm"
+ },
+ "0000057515-16-000050": {
+  "case_id": "RR-C02",
+  "chars": 185953,
+  "filed": "2016-08-24",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "c7135051a9bbf57146bea6d522f72cf7a38bd9be704b5cb3a6cf9c48418809f7",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000050/lanc-2016630x10k.htm"
+ },
+ "0000057515-16-000056": {
+  "case_id": "RR-C02",
+  "chars": 47344,
+  "filed": "2016-10-31",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "60fdaba45fac37b66dbe018ec075bf7c3d9ae57a9163fce28e15bfaf91876f4a",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751516000056/lanc-2016930x10q.htm"
+ },
+ "0000057515-17-000008": {
+  "case_id": "RR-C02",
+  "chars": 58965,
+  "filed": "2017-02-07",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "cb9fc7206d4c2e316caf8a42c47ecc5f7b000409158b72f4b0a98dbe820d606a",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000008/lanc-20161231x10q.htm"
+ },
+ "0000057515-17-000013": {
+  "case_id": "RR-C02",
+  "chars": 59896,
+  "filed": "2017-05-02",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "093da3ac2bc6db4e0c152ab5ed45db62123b9ede4b00e6e5b1e990f75fe523a3",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000013/lanc-2017331x10q.htm"
+ },
+ "0000057515-17-000021": {
+  "case_id": "RR-C02",
+  "chars": 189881,
+  "filed": "2017-08-24",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "dad5dca0e606f1e077d5433a4595262a7b277b4e17a27b47aed1afe3c141de99",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000021/lanc-2017630x10k.htm"
+ },
+ "0000057515-17-000024": {
+  "case_id": "RR-C02",
+  "chars": 156563,
+  "filed": "2017-10-11",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "d017879d5fb73c3dd36ab467198926213564525510e878a7237f9473c49095f1",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000024/lancasterproxy2017.htm"
+ },
+ "0000057515-17-000031": {
+  "case_id": "RR-C02",
+  "chars": 59833,
+  "filed": "2017-11-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "5a8b9911238f96c0b68a8f1db4f00ab26137da754f7d8a4d83f6217b5e48c5e1",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751517000031/lanc-2017930x10q.htm"
+ },
+ "0000057515-18-000005": {
+  "case_id": "RR-C02",
+  "chars": 69097,
+  "filed": "2018-01-30",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "a4cad3717448494ad77608f0049a094980499357f51499ecae1e383475b4e85a",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000005/lanc-20171231x10q.htm"
+ },
+ "0000057515-18-000010": {
+  "case_id": "RR-C02",
+  "chars": 73061,
+  "filed": "2018-05-01",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "dc1f8cfbb9b261ed8a7f87accc22e4a91f3dbcd352dfd200f3c132ddbce9f5fb",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000010/lanc-2018331x10q.htm"
+ },
+ "0000057515-18-000020": {
+  "case_id": "RR-C02",
+  "chars": 213102,
+  "filed": "2018-08-27",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "35f46d084cd6fd26ad5480082f0dde7a47157fd91f6ca896e431e7b409fdc277",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000020/lanc-2018630x10k.htm"
+ },
+ "0000057515-18-000023": {
+  "case_id": "RR-C02",
+  "chars": 164756,
+  "filed": "2018-10-10",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "7d2484c6f62b0bcccc11651012932e2e479266c68ce56a5daf4b99465ed7cb50",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000023/lancasterproxy2018.htm"
+ },
+ "0000057515-18-000031": {
+  "case_id": "RR-C02",
+  "chars": 66524,
+  "filed": "2018-11-01",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "255ac402cf180afda006755884a86168ebadd6acb872d2f3e4c89747611128c2",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751518000031/lanc-2018930x10q.htm"
+ },
+ "0000057515-19-000006": {
+  "case_id": "RR-C02",
+  "chars": 83426,
+  "filed": "2019-02-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "dc33c7ecca9730bf8ac529cbf2578e87686af2d5744cab0a79bd057cae30db5b",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000005751519000006/lanc-20181231x10q.htm"
+ },
+ "0000867773-19-000006": {
+  "case_id": "RR-04",
+  "chars": 753148,
+  "filed": "2019-02-14",
+  "form": "10-K",
+  "manifest_stripped_chars": 753150,
+  "sha256": "2c3753374c95054a3a3d2064422450e720c2f3277916182458dec3eec5e95274",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000006/spwr_12302018x10-k.htm"
+ },
+ "0000867773-19-000023": {
+  "case_id": "RR-04",
+  "chars": 243116,
+  "filed": "2019-05-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": 243118,
+  "sha256": "4243bbab5d6660588168aa897d60a0c6f4b20b175aa5e4b5ad88b03907b7354b",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000023/spwr0331201910-q.htm"
+ },
+ "0000867773-19-000047": {
+  "case_id": "RR-04",
+  "chars": 259320,
+  "filed": "2019-08-01",
+  "form": "10-Q",
+  "manifest_stripped_chars": 259322,
+  "sha256": "0c632895309656819ab69ed44fd062b316592c2542ef73aca772fd9f3918a085",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000047/spwr0630201910-q.htm"
+ },
+ "0000867773-19-000066": {
+  "case_id": "RR-04",
+  "chars": 286552,
+  "filed": "2019-10-31",
+  "form": "10-Q",
+  "manifest_stripped_chars": 286554,
+  "sha256": "55558932b0b2ee3d4807149413172b5c960421c5330e3b4ec6e408f923597ddd",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777319000066/spwr0929201910-q.htm"
+ },
+ "0000867773-20-000010": {
+  "case_id": "RR-04",
+  "chars": 681582,
+  "filed": "2020-02-18",
+  "form": "10-K",
+  "manifest_stripped_chars": 681584,
+  "sha256": "1c2a3b3999f7e1ca03200f033303704b953eab299b29ff4cbe3e2de935d572c8",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000010/spwr-20191229.htm"
+ },
+ "0000867773-20-000041": {
+  "case_id": "RR-04",
+  "chars": 265811,
+  "filed": "2020-05-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 265813,
+  "sha256": "c392cc82b9d01884dd350036ea88ffebcc4345cb37ec0c1e86b607d7bd5ab698",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000041/spwr-20200329.htm"
+ },
+ "0000867773-20-000076": {
+  "case_id": "RR-04",
+  "chars": 301013,
+  "filed": "2020-08-05",
+  "form": "10-Q",
+  "manifest_stripped_chars": 301015,
+  "sha256": "aedd649bc66c4571adc2892fc512b39c96b206a6c5f74a744d710e52c1a7298e",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000076/spwr-20200628.htm"
+ },
+ "0000867773-20-000098": {
+  "case_id": "RR-04",
+  "chars": 278311,
+  "filed": "2020-10-30",
+  "form": "10-Q",
+  "manifest_stripped_chars": 278313,
+  "sha256": "cf5f0856c1052ea6dd79bebbec8150c31e2e6cfb9780f505035ed4c56a4bd015",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777320000098/spwr-20200927.htm"
+ },
+ "0000867773-21-000026": {
+  "case_id": "RR-04",
+  "chars": 580875,
+  "filed": "2021-02-22",
+  "form": "10-K",
+  "manifest_stripped_chars": 580877,
+  "sha256": "4c2824e8f35ac49370246f4b869000e8db48348adca211a9468b644b6d08aed9",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000026/spwr-20210103.htm"
+ },
+ "0000867773-21-000045": {
+  "case_id": "RR-04",
+  "chars": 150656,
+  "filed": "2021-05-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": 150658,
+  "sha256": "efcd49362650d45203e17301ed19ae13dc2fde81b96f2abd1cffc333b7036584",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000045/spwr-20210404.htm"
+ },
+ "0000867773-21-000060": {
+  "case_id": "RR-04",
+  "chars": 165290,
+  "filed": "2021-08-04",
+  "form": "10-Q",
+  "manifest_stripped_chars": 165292,
+  "sha256": "5c15c18673750e7294bed1e828e1c72aaed7099888cb44ae370edf05ba35f449",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000060/spwr-20210704.htm"
+ },
+ "0000867773-21-000076": {
+  "case_id": "RR-04",
+  "chars": 175079,
+  "filed": "2021-11-04",
+  "form": "10-Q",
+  "manifest_stripped_chars": 175081,
+  "sha256": "fce9fdb6ddc9b307b824f15c1c05de0a19922e18f8d7efcc222abf4a5a75f7ce",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777321000076/spwr-20211003.htm"
+ },
+ "0000867773-22-000016": {
+  "case_id": "RR-04",
+  "chars": 539862,
+  "filed": "2022-02-25",
+  "form": "10-K",
+  "manifest_stripped_chars": 539864,
+  "sha256": "929fda9be95f98a8477945862c323ffa2efceb12d7e73a40a68db2e4ae36ff32",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000016/spwr-20220102.htm"
+ },
+ "0000867773-22-000029": {
+  "case_id": "RR-04",
+  "chars": 142048,
+  "filed": "2022-05-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": 142050,
+  "sha256": "53e8e867730245529ed26f5322cc64f8cfb3599dcd99ba58358b7c21633443ca",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000029/spwr-20220403.htm"
+ },
+ "0000867773-22-000055": {
+  "case_id": "RR-04",
+  "chars": 151239,
+  "filed": "2022-08-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": 151241,
+  "sha256": "bce69ceccd37d9c67bbbf562a6396a6a0f148bfff4461a0bf2d53ced4fb2ab3e",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000055/spwr-20220703.htm"
+ },
+ "0000867773-22-000089": {
+  "case_id": "RR-04",
+  "chars": 166803,
+  "filed": "2022-11-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 166805,
+  "sha256": "c0b0bd04b910f5d600f8a69a3867a327f957416e487379854cabf5cab7797d55",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777322000089/spwr-20221002.htm"
+ },
+ "0000867773-23-000020": {
+  "case_id": "RR-04",
+  "chars": 5617,
+  "filed": "2023-03-02",
+  "form": "NT 10-K",
+  "manifest_stripped_chars": 5619,
+  "sha256": "e296551e830359c6136ce33f159623a360d6d05a7ccc6b951328119e96f737e3",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000020/formnt10-k.htm"
+ },
+ "0000867773-23-000026": {
+  "case_id": "RR-04",
+  "chars": 483730,
+  "filed": "2023-03-10",
+  "form": "10-K",
+  "manifest_stripped_chars": 483732,
+  "sha256": "1cb3db368476931d502818c51591ffd49c87eb109aeb16ee070f99e21f3215b0",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000026/spwr-20230101.htm"
+ },
+ "0000867773-23-000052": {
+  "case_id": "RR-04",
+  "chars": 125420,
+  "filed": "2023-05-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": 125422,
+  "sha256": "2c1375084be4db221f3b5e47b12e40711c8019321f6bbb9ef1b17468f974ef50",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000052/spwr-20230402.htm"
+ },
+ "0000867773-23-000081": {
+  "case_id": "RR-04",
+  "chars": 152299,
+  "filed": "2023-08-02",
+  "form": "10-Q",
+  "manifest_stripped_chars": 152301,
+  "sha256": "7404de91fc9b9bd05445b54f9767fdb61dac56eb4f76384aed97160dd220debf",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000086777323000081/spwr-20230702.htm"
+ },
+ "0000886128-17-000007": {
+  "case_id": "RR-C03",
+  "chars": 430191,
+  "filed": "2017-01-12",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "1d0d5165166f618441fd0250ef3cae0f871d56eeec1afcb805269058f60ef8a0",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000088612817000007/fcel-103116x10k.htm"
+ },
+ "0000886128-17-000012": {
+  "case_id": "RR-C03",
+  "chars": 122645,
+  "filed": "2017-03-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "5f6780fe3d2cef45ef09d58ae958fcc404e55f0a440ae0a8a336460a1001cee0",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000088612817000012/fcel-2017131x10q.htm"
+ },
+ "0000916540-19-000004": {
+  "case_id": "RR-C01",
+  "chars": 548020,
+  "filed": "2019-02-27",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "ccf67dce4e1fb73f4350f06b198b86790eadb7252b4dd6d261bbc1f7a1396502",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654019000004/dar-2018122910xk.htm"
+ },
+ "0000916540-19-000015": {
+  "case_id": "RR-C01",
+  "chars": 195818,
+  "filed": "2019-05-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "8685298d2b14802703d18c9f8dd4fef5a06c50c58c82e17bb1efec1dfe6b6ba6",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654019000015/dar-20190330x10q.htm"
+ },
+ "0000916540-19-000023": {
+  "case_id": "RR-C01",
+  "chars": 237637,
+  "filed": "2019-08-07",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "bb46d5db1ad7203e5d48064b023b93835b8f06a30697866987030b1e7cffafce",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654019000023/dar-20190629x10q.htm"
+ },
+ "0000916540-19-000030": {
+  "case_id": "RR-C01",
+  "chars": 247928,
+  "filed": "2019-11-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "35a83204c8443398f7651513184887fd7858866d233a4dd6cc1c20024c92c3fc",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654019000030/dar-20190928x10q.htm"
+ },
+ "0000916540-20-000007": {
+  "case_id": "RR-C01",
+  "chars": 569141,
+  "filed": "2020-02-25",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "822d17325ecf97675ccaeb2c029a7c6ce0790dafab45bc0d5012ae07d0507aa3",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654020000007/dar-2019122810xk.htm"
+ },
+ "0000916540-20-000016": {
+  "case_id": "RR-C01",
+  "chars": 210134,
+  "filed": "2020-05-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "81bc2b2052e8f95ee1b594b85dd6b111943ef6eb541a42714956770505f08838",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654020000016/dar-20200328x10q.htm"
+ },
+ "0000916540-20-000022": {
+  "case_id": "RR-C01",
+  "chars": 239907,
+  "filed": "2020-08-05",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "65c4c0d55939265094eb48ac1a1f36a96d2df189b3847a804ea6c668baeb8a76",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654020000022/dar-20200627.htm"
+ },
+ "0000916540-20-000027": {
+  "case_id": "RR-C01",
+  "chars": 242748,
+  "filed": "2020-11-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "742e9756e56526e08d1c3e4f1c306fe602ea3135229f2ab7ceb1db0119322fe6",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654020000027/dar-20200926.htm"
+ },
+ "0000916540-21-000010": {
+  "case_id": "RR-C01",
+  "chars": 527726,
+  "filed": "2021-03-02",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "a8fd09f5b5defe0d8d3fe5781b100fb8d8322df4e794b5245bfb2fc780668bb2",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654021000010/dar-20210102.htm"
+ },
+ "0000916540-21-000017": {
+  "case_id": "RR-C01",
+  "chars": 182822,
+  "filed": "2021-05-11",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "f34426f706aca610942a7c1842f4d7d43c7656ed2887ad70d475168dbff51d6d",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654021000017/dar-20210403.htm"
+ },
+ "0000916540-21-000028": {
+  "case_id": "RR-C01",
+  "chars": 188782,
+  "filed": "2021-08-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "8272e1b250189d353822ea1e24cf819ac35f076b3c32d6094fd366ca3bdf8184",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654021000028/dar-20210703.htm"
+ },
+ "0000916540-21-000034": {
+  "case_id": "RR-C01",
+  "chars": 192809,
+  "filed": "2021-11-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "baef1496887a29e55a30f1c0af0703d45f6a503b17909a481374a5fde137980a",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654021000034/dar-20211002.htm"
+ },
+ "0000916540-22-000006": {
+  "case_id": "RR-C01",
+  "chars": 509401,
+  "filed": "2022-03-01",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "3f220cf9fd751103a2f1007dd9fb0c276e027d15d83815c8e9e4243ea3069a83",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654022000006/dar-20220101.htm"
+ },
+ "0000916540-22-000016": {
+  "case_id": "RR-C01",
+  "chars": 168990,
+  "filed": "2022-05-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "3bb78751c1b312af6b55653e8636414540e7163f6e048637681b503b9752cf17",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654022000016/dar-20220402.htm"
+ },
+ "0000916540-22-000024": {
+  "case_id": "RR-C01",
+  "chars": 206876,
+  "filed": "2022-08-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "89ee227fef7ffa4694741161c0fe8d7cc4423f16a7c73182b75a00a8453746d5",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654022000024/dar-20220702.htm"
+ },
+ "0000916540-22-000034": {
+  "case_id": "RR-C01",
+  "chars": 228132,
+  "filed": "2022-11-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "baf71f27ba6ffa0c257a71347cacaf32821c9c4286ae26b052b557d1ac89a109",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654022000034/dar-20221001.htm"
+ },
+ "0000916540-23-000007": {
+  "case_id": "RR-C01",
+  "chars": 554539,
+  "filed": "2023-02-27",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "53e6c6f405c445ef98fd630541b0866239be65b5060924dad023e4ee3fff3a25",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654023000007/dar-20221231.htm"
+ },
+ "0000916540-23-000018": {
+  "case_id": "RR-C01",
+  "chars": 197492,
+  "filed": "2023-05-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "3a6383634d81bc27668be0ec4bdf8a7dae90bb3a0ac259c3318f1b4ad0bc174c",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654023000018/dar-20230401.htm"
+ },
+ "0000916540-23-000030": {
+  "case_id": "RR-C01",
+  "chars": 231284,
+  "filed": "2023-08-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "f77a8922e0698d948db5f91ea80ace826fe630177c7692d12db3e48518cac635",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654023000030/dar-20230701.htm"
+ },
+ "0000916540-23-000036": {
+  "case_id": "RR-C01",
+  "chars": 233133,
+  "filed": "2023-11-07",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "a82bb42b78f82fc727880964310a16037be83cb9ca95aba60506e03ac2fb0104",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654023000036/dar-20230930.htm"
+ },
+ "0001047469-17-003579": {
+  "case_id": "RR-03",
+  "chars": 268757,
+  "filed": "2017-05-23",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 268775,
+  "sha256": "355fe474149b262be1aaa6f060cc79a2a6dea8aa97c479dcf45c8ebb58cbf821",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746917003579/a2232258zdef14a.htm"
+ },
+ "0001047469-17-005923": {
+  "case_id": "RR-03",
+  "chars": 150251,
+  "filed": "2017-09-18",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 150253,
+  "sha256": "2cf9abcb1b4a71e25ea3f14a1d6affae78786ea7e61b498f4d3b56e81932aa90",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746917005923/a2233315zdef14a.htm"
+ },
+ "0001047469-18-002388": {
+  "case_id": "RR-03",
+  "chars": 173490,
+  "filed": "2018-03-30",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 173508,
+  "sha256": "6abdb07bec9453410d08caa22eff06e9d8bc98b1cb1aa516f39652cc1313a048",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746918002388/a2235119zdef14a.htm"
+ },
+ "0001047469-19-001996": {
+  "case_id": "RR-03",
+  "chars": 240575,
+  "filed": "2019-04-05",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 240593,
+  "sha256": "a37cf1b0815b5081c1e944554d6440b185cc7f6517aa0e69232714c9dd4d4d09",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746919001996/a2238347zdef14a.htm"
+ },
+ "0001047469-20-002700": {
+  "case_id": "RR-03",
+  "chars": 185799,
+  "filed": "2020-04-29",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 185827,
+  "sha256": "dfa4343cf29c4e978ee528dc0a244c0f4f362a1365730206e46f097764368b04",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746920002700/a2241489zdef14a.htm"
+ },
+ "0001104659-17-028318": {
+  "case_id": "RR-03",
+  "chars": 87412,
+  "filed": "2017-05-01",
+  "form": "10-K/A",
+  "manifest_stripped_chars": 87414,
+  "sha256": "8fb3ab2d35625213e838d1992415601b1249cafef3f278a7787e00663e80ba6d",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465917028318/a17-12107_110ka.htm"
+ },
+ "0001104659-19-060287": {
+  "case_id": "RR-C03",
+  "chars": 97504,
+  "filed": "2019-11-06",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "2f24bf1326b75bd4c575fbdfc0c9fe83b9ff74764c47383de5042edbbb692aef",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465919060287/tv531271-def14a.htm"
+ },
+ "0001104659-20-024282": {
+  "case_id": "RR-C03",
+  "chars": 356634,
+  "filed": "2020-02-24",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "23dc8465786022de3334c6e7d7211dcd7a34760fb235ba2414655e415a2fa832",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465920024282/tm207232-2_def14a.htm"
+ },
+ "0001140361-19-006550": {
+  "case_id": "RR-04",
+  "chars": 278289,
+  "filed": "2019-04-05",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 278291,
+  "sha256": "59343890abfa4f32f962706faf7021d205442ea2a483b0d08b5bce1a73761407",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036119006550/bp17328x2_def14a.htm"
+ },
+ "0001140361-20-007880": {
+  "case_id": "RR-04",
+  "chars": 267954,
+  "filed": "2020-04-03",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 267956,
+  "sha256": "0e771863e99ae4ac09eed8d7b970d63d918ebbced8a272b99ddc4d721315deea",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036120007880/nc10009729x2_def14a.htm"
+ },
+ "0001140361-21-011347": {
+  "case_id": "RR-04",
+  "chars": 247269,
+  "filed": "2021-04-02",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 252947,
+  "sha256": "4508cb42ac6608fd23c4077f928d08b866b5e333aaaf2ec27a409e9acf8f70f5",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036121011347/nc10021702x2_def14a.htm"
+ },
+ "0001140361-22-012604": {
+  "case_id": "RR-04",
+  "chars": 237771,
+  "filed": "2022-04-01",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 243221,
+  "sha256": "f79211a416c9e8e7968b8389f07c4ecfb66a4f106173e43b6fabd5566cdf6ad6",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036122012604/ny20002230x2_def14a.htm"
+ },
+ "0001140361-23-015089": {
+  "case_id": "RR-04",
+  "chars": 222076,
+  "filed": "2023-03-31",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 227642,
+  "sha256": "fb8efad63ecbe7cc5e64a77848237401c89e8ee06967cde2f7240b09310264d7",
+  "url": "https://www.sec.gov/Archives/edgar/data/867773/000114036123015089/ny20006690x2_def14.htm"
+ },
+ "0001144204-19-008914": {
+  "case_id": "RR-C03",
+  "chars": 308998,
+  "filed": "2019-02-19",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "289ff74cd3055487b003f5a3eee7c96eacc7c78f5540a0fa2604eb15ffc49602",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000114420419008914/tv512731-1coldef14a.htm"
+ },
+ "0001144204-19-030604": {
+  "case_id": "RR-C03",
+  "chars": 15168,
+  "filed": "2019-06-11",
+  "form": "NT 10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "811e302393c36c7aa2b89c13e5cc35d484f5f5dabb4b8e4f30fccc50e8ea8634",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000114420419030604/tv523435_nt10q.htm"
+ },
+ "0001193125-16-491751": {
+  "case_id": "RR-02",
+  "chars": 270884,
+  "filed": "2016-03-03",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 270886,
+  "sha256": "ee630a327de2a9c6dec16e300a9fee4decd177574c2813a9fee349394886dd54",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000119312516491751/d110322ddef14a.htm"
+ },
+ "0001193125-19-082205": {
+  "case_id": "RR-C04",
+  "chars": 387378,
+  "filed": "2019-03-21",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "e4b9467eab2622ef0e4503820770afa44973e0d7456e62ca45afc6a9dcd62054",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312519082205/d659595ddef14a.htm"
+ },
+ "0001193125-19-082754": {
+  "case_id": "RR-01",
+  "chars": 244226,
+  "filed": "2019-03-22",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 244155,
+  "sha256": "6b31c82014f98f7fdbe2b0e1ff75d038450fe36578045128271d332253f72a9c",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312519082754/d692801ddef14a.htm"
+ },
+ "0001193125-19-087292": {
+  "case_id": "RR-C01",
+  "chars": 280348,
+  "filed": "2019-03-27",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "be0d9e3cfaf238e9f8004a3ce4b7aedead0fe6c8156b08691061285480b04b98",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000119312519087292/d677940ddef14a.htm"
+ },
+ "0001193125-20-084320": {
+  "case_id": "RR-01",
+  "chars": 370171,
+  "filed": "2020-03-25",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 370043,
+  "sha256": "a58b3ee7a1bbd2b7d09e8234c55bc1e6c2d3d09b8377904c451c0d34ffc11002",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312520084320/d865428ddef14a.htm"
+ },
+ "0001193125-20-085051": {
+  "case_id": "RR-C01",
+  "chars": 271441,
+  "filed": "2020-03-25",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "7a248c853795b9bf85371f371dd5cdd0ec58f7ab242cbdbe8bc183305c8a34d4",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000119312520085051/d838329ddef14a.htm"
+ },
+ "0001193125-21-092596": {
+  "case_id": "RR-C01",
+  "chars": 280534,
+  "filed": "2021-03-24",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "56b163202f48b77deb3d1494c2141cfdee37e8726f7e9ba3cb866877700e22bf",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000119312521092596/d135685ddef14a.htm"
+ },
+ "0001193125-21-095487": {
+  "case_id": "RR-01",
+  "chars": 267122,
+  "filed": "2021-03-26",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 266996,
+  "sha256": "ec047354a596580b78d28e1461471f49f3ebaadc873cfb14091884b5fbd95ec9",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312521095487/d305057ddef14a.htm"
+ },
+ "0001193125-21-102463": {
+  "case_id": "RR-C04",
+  "chars": 282750,
+  "filed": "2021-03-31",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "e6b1aaa88a174fa0d892dfd40d8ddc0d7cbdbf7a155ce08146256a6d3353c52d",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312521102463/d85905ddef14a.htm"
+ },
+ "0001193125-22-081019": {
+  "case_id": "RR-01",
+  "chars": 305962,
+  "filed": "2022-03-22",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 148612,
+  "sha256": "33f94ef9a731e7369cce8aed046fa932beaf5de87d9a0783318b5ead3f855477",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312522081019/d224373ddef14a.htm"
+ },
+ "0001193125-22-083905": {
+  "case_id": "RR-C01",
+  "chars": 290642,
+  "filed": "2022-03-24",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "317568855b6ba43a6d14ed18a13e62dec0a2f3efeceeacd6ae64a93a91159bfa",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000119312522083905/d246378ddef14a.htm"
+ },
+ "0001193125-22-091792": {
+  "case_id": "RR-C04",
+  "chars": 297757,
+  "filed": "2022-03-31",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "3b555629997775a70c05945eab301cf3abbf1874e2b83bebef1f713ed96eebe6",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312522091792/d261716ddef14a.htm"
+ },
+ "0001193125-23-070173": {
+  "case_id": "RR-01",
+  "chars": 322143,
+  "filed": "2023-03-14",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 321905,
+  "sha256": "1a685d9d360c9d5bfd1411d378d93037d90b7b883e0fee3f45f818b9ab0a737f",
+  "url": "https://www.sec.gov/Archives/edgar/data/7084/000119312523070173/d14194ddef14a.htm"
+ },
+ "0001193125-23-077897": {
+  "case_id": "RR-C01",
+  "chars": 303055,
+  "filed": "2023-03-23",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "9571ded7ee4e2932a0f22cba434ac90ab8acacbf1c63219cc62c5d203c9e8f51",
+  "url": "https://www.sec.gov/Archives/edgar/data/916540/000119312523077897/d425300ddef14a.htm"
+ },
+ "0001193125-23-088096": {
+  "case_id": "RR-C04",
+  "chars": 460430,
+  "filed": "2023-03-31",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "641f1b01c3c4f286444c3f5658d0f1a36b357e2c0c1de609c80260cfeb2e959d",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312523088096/d425773ddef14a.htm"
+ },
+ "0001308179-17-000015": {
+  "case_id": "RR-C03",
+  "chars": 255523,
+  "filed": "2017-02-17",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "313c2e20b8d8b0e9b553efd5d249d6be8735c2e6bfb1e95ab650111d23e43957",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000130817917000015/lfcel2017_def14a.htm"
+ },
+ "0001308179-18-000011": {
+  "case_id": "RR-C03",
+  "chars": 346250,
+  "filed": "2018-02-16",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "5768cc6174dfb63b279140cd084805fd62b593e3c49050a40eb9db911e744376",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000130817918000011/lfcel2018_def14a.htm"
+ },
+ "0001558370-17-001631": {
+  "case_id": "RR-03",
+  "chars": 286641,
+  "filed": "2017-03-10",
+  "form": "10-K",
+  "manifest_stripped_chars": 286643,
+  "sha256": "41c2bd4faec676983874cf5b542f05d0bb96bae813ee56067653b07a6dd557a4",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017001631/plug-20161231x10k.htm"
+ },
+ "0001558370-17-004026": {
+  "case_id": "RR-03",
+  "chars": 116754,
+  "filed": "2017-05-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": 116756,
+  "sha256": "d4fb91ad818511ce3924fa855ab5c5eb3ef19dd9846462f5cba14e25789ef19b",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017004026/plug-20170331x10q.htm"
+ },
+ "0001558370-17-006291": {
+  "case_id": "RR-03",
+  "chars": 147689,
+  "filed": "2017-08-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 147691,
+  "sha256": "8e2ba03875d63235fe7095966f0f476322a30c9e14f4dce0d5a06346d2d069e4",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017006291/plug-20170630x10q.htm"
+ },
+ "0001558370-17-008557": {
+  "case_id": "RR-03",
+  "chars": 158392,
+  "filed": "2017-11-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 158394,
+  "sha256": "453ac3389adcb0b2163b6b5011a4011a454ece271fa5f13482e0dcfd48158a15",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017008557/plug-20170930x10q.htm"
+ },
+ "0001558370-18-001828": {
+  "case_id": "RR-03",
+  "chars": 308835,
+  "filed": "2018-03-12",
+  "form": "10-K",
+  "manifest_stripped_chars": 308837,
+  "sha256": "6ad437fe177a8af2f084c554152916fb4d8d42d328bc154d6f04067129eeb23a",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018001828/plug-20171231x10k.htm"
+ },
+ "0001558370-18-004683": {
+  "case_id": "RR-03",
+  "chars": 166442,
+  "filed": "2018-05-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": 166444,
+  "sha256": "2498c4aa9cd98aff8923300fa48d82f3141ae456f22212532f59bde34e120aa8",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018004683/plug-20180331x10q.htm"
+ },
+ "0001558370-18-006886": {
+  "case_id": "RR-03",
+  "chars": 189885,
+  "filed": "2018-08-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": 189887,
+  "sha256": "035551e51efe136be6cf848dad7adae6feabcb05d0434adcf3d17dc1a4e610d1",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018006886/plug-20180630x10q.htm"
+ },
+ "0001558370-18-009196": {
+  "case_id": "RR-03",
+  "chars": 212605,
+  "filed": "2018-11-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": 212607,
+  "sha256": "1881ffec2d527b3677fb68074a40afa07f5918ddf684dc88332a55385cb5b12c",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018009196/plug-20180930x10q.htm"
+ },
+ "0001558370-19-001929": {
+  "case_id": "RR-03",
+  "chars": 373894,
+  "filed": "2019-03-13",
+  "form": "10-K",
+  "manifest_stripped_chars": 373896,
+  "sha256": "15405f890f9a71005d6b2e1bf4db243aec18a038fcd6d6273f5b740617dc302b",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019001929/plug-20181231x10k.htm"
+ },
+ "0001558370-19-004508": {
+  "case_id": "RR-03",
+  "chars": 188405,
+  "filed": "2019-05-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 188407,
+  "sha256": "8270f7d242abb791645ebee5f2d42cdda6decf6afbd948eaf8fa1b952020bade",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019004508/plug-20190331x10q.htm"
+ },
+ "0001558370-19-007894": {
+  "case_id": "RR-03",
+  "chars": 204366,
+  "filed": "2019-08-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": 204368,
+  "sha256": "738858099511f6a5d5342512929e7862f14ad2e4cdc68a378e21035b4136a579",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019007894/plug-20190630x10q.htm"
+ },
+ "0001558370-19-010607": {
+  "case_id": "RR-03",
+  "chars": 223485,
+  "filed": "2019-11-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 223487,
+  "sha256": "87f642ef13f1f300ff6444a0dc881cf6b4c3c29cd37e1cd453aefc499f0502a0",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019010607/plug-20190930x10q.htm"
+ },
+ "0001558370-20-002267": {
+  "case_id": "RR-03",
+  "chars": 405430,
+  "filed": "2020-03-10",
+  "form": "10-K",
+  "manifest_stripped_chars": 405432,
+  "sha256": "11ea35f31e3647d9923c97a9b3015b6b60374a93f9aa81e7333573a7fa8d2b1a",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020002267/plug-20191231x10k.htm"
+ },
+ "0001558370-20-005975": {
+  "case_id": "RR-03",
+  "chars": 292632,
+  "filed": "2020-05-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": 292634,
+  "sha256": "7188ece50a31a4b96098d293b731ebe033d4053461225170a91ec999e036b095",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020005975/plug-20200331x10q.htm"
+ },
+ "0001558370-20-010213": {
+  "case_id": "RR-03",
+  "chars": 270017,
+  "filed": "2020-08-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": 276225,
+  "sha256": "a2300defe393c0b50b2fa8e2c8a0466b66c5472fe2858a19752123f53ff47699",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020010213/plug-20200630x10q.htm"
+ },
+ "0001558370-20-013381": {
+  "case_id": "RR-03",
+  "chars": 259130,
+  "filed": "2020-11-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": 265384,
+  "sha256": "5c8d30f6b9f9a1209881e6636eb202c9277f9880105e4c57f029849bca9e4044",
+  "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020013381/plug-20200930x10q.htm"
+ },
+ "0001564590-17-012328": {
+  "case_id": "RR-C03",
+  "chars": 215766,
+  "filed": "2017-06-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "15b76ec01e82a86d6bf27b61e870101cbe11fc5d45e9e3cc7a045494e6f50cee",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459017012328/fcel-10q_20170430.htm"
+ },
+ "0001564590-17-018506": {
+  "case_id": "RR-C03",
+  "chars": 237354,
+  "filed": "2017-09-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "0a85f7896a527fcce4a4a2c457d292b0c2ad5b9f99e1d1180cb38797e05e4e0a",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459017018506/fcel-10q_20170731.htm"
+ },
+ "0001564590-18-000401": {
+  "case_id": "RR-C03",
+  "chars": 464682,
+  "filed": "2018-01-11",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "1e57cb5250392f14d425d7def86191b533f7e1b9302d9161cef7b07aa087791e",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459018000401/fcel-10k_20171031.htm"
+ },
+ "0001564590-18-004818": {
+  "case_id": "RR-C03",
+  "chars": 127634,
+  "filed": "2018-03-08",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "5a95685af6a1149da95ec776450b26aa082b0a47d70ba7a817a926f87ee475ca",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459018004818/fcel-10q_20180131.htm"
+ },
+ "0001564590-18-015202": {
+  "case_id": "RR-C03",
+  "chars": 153041,
+  "filed": "2018-06-07",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "28aa1d883995184565efe0e36ae4e984761f070487357d146c93abecca3474c2",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459018015202/fcel-10q_20180430.htm"
+ },
+ "0001564590-18-022707": {
+  "case_id": "RR-C03",
+  "chars": 261692,
+  "filed": "2018-09-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "5ddcaeb8586afdf8d451a585dec2351987f2d0cfacc1873744c0997e491fb5ff",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459018022707/fcel-10q_20180731.htm"
+ },
+ "0001564590-19-000521": {
+  "case_id": "RR-C03",
+  "chars": 551330,
+  "filed": "2019-01-10",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "637ee7beb127f0c2366bf5ef76e2f60068a260ccdfe33457c12413b245db147b",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459019000521/fcel-10k_20181031.htm"
+ },
+ "0001564590-19-006637": {
+  "case_id": "RR-C03",
+  "chars": 308922,
+  "filed": "2019-03-07",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "5c670b038a599d489007b64e87ba768c10683b7faa09e1783e62200b6cc1d361",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459019006637/fcel-10q_20190131.htm"
+ },
+ "0001564590-19-022672": {
+  "case_id": "RR-C03",
+  "chars": 389716,
+  "filed": "2019-06-17",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "dc666be9ff2cac42d4e26503532fd5f1276d435c2d92fd77dd4a438e9c6d4507",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459019022672/fcel-10q_20190430.htm"
+ },
+ "0001564590-19-034309": {
+  "case_id": "RR-C03",
+  "chars": 376391,
+  "filed": "2019-09-09",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "28a0bec08fdee4df0f42eea85bdeec57022aa80bb494cb72f32ce41af7c7c313",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459019034309/fcel-10q_20190731.htm"
+ },
+ "0001564590-20-001558": {
+  "case_id": "RR-C03",
+  "chars": 686336,
+  "filed": "2020-01-22",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "3b8f519aa1f054819ad6604cacd921f814dde50fcdbd02eda5fe1f85139761b6",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459020001558/fcel-10k_20191031.htm"
+ },
+ "0001564590-20-010983": {
+  "case_id": "RR-C03",
+  "chars": 208234,
+  "filed": "2020-03-16",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "74e1267c237e63ff6b9c76f5f68484dc585298b28df7be0259fb549c43e8c3e4",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459020010983/fcel-10q_20200131.htm"
+ },
+ "0001564590-20-029076": {
+  "case_id": "RR-C03",
+  "chars": 398944,
+  "filed": "2020-06-12",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "a142f2a75e9c7b56e054cd1751cd69ddf7e3a3452bdbf45508cd78eae8b970a4",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459020029076/fcel-10q_20200430.htm"
+ },
+ "0001564590-20-043042": {
+  "case_id": "RR-C03",
+  "chars": 432965,
+  "filed": "2020-09-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": null,
+  "sha256": "38207bdb603ef5dacaf1d0bec41f2cac84f563970bfcedc1732a4ae4606f1948",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459020043042/fcel-10q_20200731.htm"
+ },
+ "0001564590-21-001679": {
+  "case_id": "RR-C03",
+  "chars": 613113,
+  "filed": "2021-01-21",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "d18da4877c071bb3c67c149df05e58e6a5467da40574f9af565c928309efbfcb",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000156459021001679/fcel-10k_20201031.htm"
+ },
+ "0001571049-17-007763": {
+  "case_id": "RR-C03",
+  "chars": 88925,
+  "filed": "2017-09-05",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "8c1da5e5c4c5ab3bc8a27c2f8bfc005b3945a4ba259d4e090dc6fa5fb9972ab0",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000157104917007763/t1702482_def14a.htm"
+ },
+ "0001571049-17-008460": {
+  "case_id": "RR-C03",
+  "chars": 62824,
+  "filed": "2017-11-08",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "fccb07f4633af0c5833f4d126b6991d76e203119d155e87918933cc5b9c0b32e",
+  "url": "https://www.sec.gov/Archives/edgar/data/886128/000157104917008460/t1702916_def14a.htm"
+ },
+ "0001626129-15-000222": {
+  "case_id": "RR-C02",
+  "chars": 255839,
+  "filed": "2015-10-09",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "80857796a383606bf94750afdbf71a56803c43f4a6c3c36fdab8ac9dda451fc1",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000162612915000222/lanc-def14a_111615.htm"
+ },
+ "0001626129-16-000916": {
+  "case_id": "RR-C02",
+  "chars": 163310,
+  "filed": "2016-10-19",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": null,
+  "sha256": "25d8bf4c5623fc8a1e1416eef00ea3dc451993e7f5a17078781d0f141b19cf63",
+  "url": "https://www.sec.gov/Archives/edgar/data/57515/000162612916000916/lanc-def14a_112116.htm"
+ },
+ "0001628280-21-001185": {
+  "case_id": "RR-C04",
+  "chars": 372742,
+  "filed": "2021-01-29",
+  "form": "10-K",
+  "manifest_stripped_chars": null,
+  "sha256": "f32bb14954c5789ba22455d13f7d38f301b0e1d33c00b220d528767537ddfba9",
+  "url": "https://www.sec.gov/Archives/edgar/data/2488/000162828021001185/amd-20201226.htm"
+ },
+ "0001637459-15-000021": {
+  "case_id": "RR-02",
+  "chars": 234342,
+  "filed": "2015-08-10",
+  "form": "10-Q",
+  "manifest_stripped_chars": 19795,
+  "sha256": "97a47c20e0d32a1821769663bc95fd870e42161963a15f01a4b1c089e525c540",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745915000021/khc10q62815.htm"
+ },
+ "0001637459-15-000049": {
+  "case_id": "RR-02",
+  "chars": 171798,
+  "filed": "2015-11-06",
+  "form": "10-Q",
+  "manifest_stripped_chars": 171800,
+  "sha256": "54a212376e942820981103fb197c91230a943f3461b58b80c497ceaa41b7d47b",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745915000049/khc10q92715.htm"
+ },
+ "0001637459-16-000100": {
+  "case_id": "RR-02",
+  "chars": 434428,
+  "filed": "2016-03-03",
+  "form": "10-K",
+  "manifest_stripped_chars": 434430,
+  "sha256": "1a66e7d593c688da56b7bee4fd4dd96ebc4819a496e2a5431e0f174a5100a192",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm"
+ },
+ "0001637459-16-000147": {
+  "case_id": "RR-02",
+  "chars": 130032,
+  "filed": "2016-05-05",
+  "form": "10-Q",
+  "manifest_stripped_chars": 130034,
+  "sha256": "b8a6c6f8aa3e14c1976f1d3c85f1f5985266568599d36293cb1a63a29345479f",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000147/khc10q4316.htm"
+ },
+ "0001637459-16-000179": {
+  "case_id": "RR-02",
+  "chars": 169902,
+  "filed": "2016-08-05",
+  "form": "10-Q",
+  "manifest_stripped_chars": 169904,
+  "sha256": "091934f1670423fe31434a9731315bf110854d6fdce33fdf65853b59906ed164",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000179/khc10q7316.htm"
+ },
+ "0001637459-16-000207": {
+  "case_id": "RR-02",
+  "chars": 175087,
+  "filed": "2016-11-04",
+  "form": "10-Q",
+  "manifest_stripped_chars": 175089,
+  "sha256": "ee4be6c718c6f80563926bb18503de2a44317eac330d20edee68ce5e62f084f2",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000207/khc10q10216.htm"
+ },
+ "0001637459-17-000007": {
+  "case_id": "RR-02",
+  "chars": 410844,
+  "filed": "2017-02-23",
+  "form": "10-K",
+  "manifest_stripped_chars": 410846,
+  "sha256": "dae846aedbbed747b8c83e6b8034d7e6a3eb52759d27e5da819e0a5048615217",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/khc201610k.htm"
+ },
+ "0001637459-17-000021": {
+  "case_id": "RR-02",
+  "chars": 167649,
+  "filed": "2017-03-03",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 167651,
+  "sha256": "2590769e3b4c3c70dd390015e8faa575472e3d74af2bec0a705ce6a4ee68d201",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000021/kraft-heinzproxy2017.htm"
+ },
+ "0001637459-17-000081": {
+  "case_id": "RR-02",
+  "chars": 118390,
+  "filed": "2017-05-04",
+  "form": "10-Q",
+  "manifest_stripped_chars": 118392,
+  "sha256": "96148124d006bb59980c2e1310e7d7e1401cc17010fb6e6c2cee523cc2b47250",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000081/khc2017q110q.htm"
+ },
+ "0001637459-17-000101": {
+  "case_id": "RR-02",
+  "chars": 144636,
+  "filed": "2017-08-04",
+  "form": "10-Q",
+  "manifest_stripped_chars": 144638,
+  "sha256": "177e161b96d1c73888f231cf240272e43fe49848bdaea3adb89d204fcfa0e0b5",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000101/form10-qq22017.htm"
+ },
+ "0001637459-17-000116": {
+  "case_id": "RR-02",
+  "chars": 127424,
+  "filed": "2017-11-07",
+  "form": "10-Q/A",
+  "manifest_stripped_chars": 127426,
+  "sha256": "65850f4839420aed3f51325a2df190234472ee847e82dba47402478941efc9eb",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000116/form10-qaq12017.htm"
+ },
+ "0001637459-17-000117": {
+  "case_id": "RR-02",
+  "chars": 153753,
+  "filed": "2017-11-07",
+  "form": "10-Q/A",
+  "manifest_stripped_chars": 153755,
+  "sha256": "845767204bb45b9cde6f0a5d3c874bd424db4ef3253b97468b7eccd8dc3b6e41",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000117/form10-qaq22017.htm"
+ },
+ "0001637459-17-000118": {
+  "case_id": "RR-02",
+  "chars": 156341,
+  "filed": "2017-11-07",
+  "form": "10-Q",
+  "manifest_stripped_chars": 156343,
+  "sha256": "a6b696cda871068165515f9ce1ad3bff99840800916a7cf306924a7ebba14a54",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000118/form10-qq32017.htm"
+ },
+ "0001637459-18-000015": {
+  "case_id": "RR-02",
+  "chars": 418475,
+  "filed": "2018-02-16",
+  "form": "10-K",
+  "manifest_stripped_chars": 418477,
+  "sha256": "9f8a1d6d1325b16d1f8097ee3416c9662b387562c41fdaa5b29216bcb37f63ac",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000015/form10-k2017.htm"
+ },
+ "0001637459-18-000028": {
+  "case_id": "RR-02",
+  "chars": 169855,
+  "filed": "2018-03-02",
+  "form": "DEF 14A",
+  "manifest_stripped_chars": 169857,
+  "sha256": "f04b09f240cb3204a5e659b24b719dc0b5c56d99dbf8aedf989cf9ec964126a3",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000028/kraft-heinzproxy2018.htm"
+ },
+ "0001637459-18-000099": {
+  "case_id": "RR-02",
+  "chars": 139523,
+  "filed": "2018-05-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": 139525,
+  "sha256": "a201f238f36447f38ffc50e88ad581ebbcc23c1ad8ac8db81447cad9f86ca9f4",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000099/form10-qq12018.htm"
+ },
+ "0001637459-18-000116": {
+  "case_id": "RR-02",
+  "chars": 173439,
+  "filed": "2018-08-03",
+  "form": "10-Q",
+  "manifest_stripped_chars": 173441,
+  "sha256": "eccc79f3d7cf1531c916feda6edf1fb5d058b2e33bf13dc86a04b4156236bf61",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000116/form10-qq22018.htm"
+ },
+ "0001637459-18-000124": {
+  "case_id": "RR-02",
+  "chars": 196593,
+  "filed": "2018-11-02",
+  "form": "10-Q",
+  "manifest_stripped_chars": 196595,
+  "sha256": "71cca3f4014049f2b76be797cfd29556e9da26f0f4dbd0c3804307e8edf41565",
+  "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745918000124/form10-qq32018.htm"
+ }
+}

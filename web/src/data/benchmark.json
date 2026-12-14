@@ -1,19 +1,46 @@
 {
   "schema_version": 1,
   "provenance": {
-    "source": "fixture"
+    "source": "live",
+    "runId": "rr-live-n3",
+    "date": "2026-12-13"
   },
-  "case_ids": ["HFXI", "RR-01", "RR-02", "RR-03", "RR-04", "RR-C01", "RR-C02", "RR-C03", "RR-C04"],
+  "case_ids": [
+    "RR-01",
+    "RR-02",
+    "RR-03",
+    "RR-04",
+    "RR-C01",
+    "RR-C02",
+    "RR-C03",
+    "RR-C04"
+  ],
   "scorecard": {
     "n": 3,
-    "cases": 10,
+    "cases": 8,
     "title": "Savant vs Fair RAG+reranker",
     "slots": [
-      { "key": "detection", "label": "Pre-cutoff detection" },
-      { "key": "citation", "label": "Citation precision" },
-      { "key": "fpr", "label": "False-positive rate", "lowerIsBetter": true },
-      { "key": "latency", "label": "Median latency" },
-      { "key": "verification", "label": "Verification" }
+      {
+        "key": "detection",
+        "label": "Pre-cutoff detection"
+      },
+      {
+        "key": "citation",
+        "label": "Citation precision"
+      },
+      {
+        "key": "fpr",
+        "label": "False-positive rate",
+        "lowerIsBetter": true
+      },
+      {
+        "key": "latency",
+        "label": "Median latency"
+      },
+      {
+        "key": "verification",
+        "label": "Verification"
+      }
     ],
     "systems": [
       {
@@ -21,24 +48,88 @@
         "name": "Savant",
         "descriptor": "full history",
         "metrics": {
-          "detection": { "display": "3/3", "perRun": ["3/3", "3/3", "3/3"] },
-          "citation": { "display": "96%", "perRun": ["96%", "96%", "96%"] },
-          "fpr": { "display": "4%", "perRun": ["4%", "4%", "4%"] },
-          "latency": { "display": "21.6s", "perRun": ["21.6s", "21.6s", "21.6s"] }
+          "detection": {
+            "display": "9/12",
+            "perRun": [
+              "3/4",
+              "3/4",
+              "3/4"
+            ]
+          },
+          "citation": {
+            "display": "68%",
+            "perRun": [
+              "100%",
+              "60%",
+              "50%"
+            ]
+          },
+          "fpr": {
+            "display": "8%",
+            "perRun": [
+              "0%",
+              "0%",
+              "25%"
+            ]
+          },
+          "latency": {
+            "display": "50.2s",
+            "perRun": [
+              "56.4s",
+              "50.1s",
+              "33.3s"
+            ]
+          }
         },
-        "verification": { "label": "EDGAR diff", "passed": 3, "of": 3 }
+        "verification": {
+          "label": "Verbatim quotes",
+          "passed": 1,
+          "of": 3
+        }
       },
       {
         "system": "fair_rag_rr",
         "name": "Fair RAG+RR",
-        "descriptor": "top-k 20",
+        "descriptor": "BM25 top 20, rerank top 8",
         "metrics": {
-          "detection": { "display": "0/3", "perRun": ["0/3", "0/3", "0/3"] },
-          "citation": { "display": "58%", "perRun": ["58%", "58%", "58%"] },
-          "fpr": { "display": "22%", "perRun": ["22%", "22%", "22%"] },
-          "latency": { "display": "11.3s", "perRun": ["11.3s", "11.3s", "11.3s"] }
+          "detection": {
+            "display": "6/12",
+            "perRun": [
+              "2/4",
+              "2/4",
+              "2/4"
+            ]
+          },
+          "citation": {
+            "display": "91%",
+            "perRun": [
+              "80%",
+              "100%",
+              "89%"
+            ]
+          },
+          "fpr": {
+            "display": "0%",
+            "perRun": [
+              "0%",
+              "0%",
+              "0%"
+            ]
+          },
+          "latency": {
+            "display": "44.3s",
+            "perRun": [
+              "41.9s",
+              "38.4s",
+              "127.8s"
+            ]
+          }
         },
-        "verification": { "label": "EDGAR diff", "passed": 0, "of": 3 }
+        "verification": {
+          "label": "Verbatim quotes",
+          "passed": 1,
+          "of": 3
+        }
       }
     ]
   }

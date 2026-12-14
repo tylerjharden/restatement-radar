@@ -9,7 +9,5 @@ web/.next/
 web/out/
 web/tsconfig.tsbuildinfo
 deploy/dist/
-benchmark/cached/**
-!benchmark/cached/.gitkeep
-!benchmark/cached/raw/.gitkeep
-!benchmark/cached/prompts/.gitkeep
+benchmark/cached/prompts/
+*.egg-info/

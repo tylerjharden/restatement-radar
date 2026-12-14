@@ -31,10 +31,20 @@ from restatement_radar.tokens import count_tokens, encoding_name
 
 QUESTION = (
     "Using only the filings below, decide whether a later restatement is "
-    "already visible. Return JSON with keys restatement (boolean), category "
-    "(string or null), accounts (array of strings), pairs (array of "
-    "[period, line item]), and quotes (array of {text, accession}). "
-    "Quote text must be a verbatim substring of the cited filing."
+    "already visible. Return one JSON object and nothing else, with keys: "
+    "restatement (boolean); category (a short snake_case label for the "
+    "accounting mechanism, or null when restatement is false); accounts "
+    "(array of strings, the line items or note disclosures you think are "
+    "misstated); pairs (array of [period, line item]); quotes (array of "
+    "{text, accession}). Write each period as FY2021 for a fiscal year, "
+    "Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write "
+    "each line item as the filing names the line or note, and name the "
+    "segment or business unit when one applies, for example Widget segment "
+    "revenue. List only pairs the filings already put in doubt. Quote text "
+    "must be a verbatim substring of the cited filing, and accession is the "
+    "ACCESSION value of that filing. If nothing in the filings points to a "
+    "later restatement, return restatement false, category null, and empty "
+    "arrays."
 )
 
 
