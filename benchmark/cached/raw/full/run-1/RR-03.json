@@ -1,0 +1,63 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-03",
+  "cik": "0001093691",
+  "latency_s": 83.87,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Services performed on fuel cell systems and related infrastructure",
+      "Cost of revenue \u2013 Power Purchase Agreements"
+    ],
+    "category": "gross_up_of_service_revenue_and_cost",
+    "pairs": [
+      [
+        "FY2017",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "FY2017",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ],
+      [
+        "FY2016",
+        "Services performed on fuel cell systems and related infrastructure"
+      ],
+      [
+        "FY2016",
+        "Cost of revenue \u2013 Power Purchase Agreements"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001558370-18-009196",
+        "text": "In the third quarter of 2018, it was determined that the presentation in the consolidated statements of operations of certain service arrangements and the amortization of the associated finance obligations had not been appropriately accounted for resulting in an overstatement of our revenue and cost of revenue."
+      },
+      {
+        "accession": "0001558370-19-001929",
+        "text": "The Company corrected the 2017 and 2016 annual financial statements to be consistent with the current period presentation and will correct comparable financial information in future filings."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "4caed6c3361f3d07958df50bc3a20e10086a094ac080a47da98856af6308031f",
+  "prompt_tokens": 1051031,
+  "raw": "{\n  \"restatement\": true,\n  \"category\": \"gross_up_of_service_revenue_and_cost\",\n  \"accounts\": [\n    \"Services performed on fuel cell systems and related infrastructure\",\n    \"Cost of revenue \u2013 Power Purchase Agreements\"\n  ],\n  \"pairs\": [\n    [\"FY2017\", \"Services performed on fuel cell systems and related infrastructure\"],\n    [\"FY2017\", \"Cost of revenue \u2013 Power Purchase Agreements\"],\n    [\"FY2016\", \"Services performed on fuel cell systems and related infrastructure\"],\n    [\"FY2016\", \"Cost of revenue \u2013 Power Purchase Agreements\"]\n  ],\n  \"quotes\": [\n    {\n      \"text\": \"In the third quarter of 2018, it was determined that the presentation in the consolidated statements of operations of certain service arrangements and the amortization of the associated finance obligations had not been appropriately accounted for resulting in an overstatement of our revenue and cost of revenue.\",\n      \"accession\": \"0001558370-18-009196\"\n    },\n    {\n      \"text\": \"The Company corrected the 2017 and 2016 annual financial statements to be consistent with the current period presentation and will correct comparable financial information in future filings.\",\n      \"accession\": \"0001558370-19-001929\"\n    }\n  ]\n}",
+  "run": 1,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 7484,
+    "completion_tokens_details": {
+      "reasoning_tokens": 7214
+    },
+    "prompt_tokens": 1046055,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1053539
+  }
+}

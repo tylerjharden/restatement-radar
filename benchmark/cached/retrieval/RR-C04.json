@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0000002488-20-000008",
+      "bm25": 137.12980386754643,
+      "end": 202071,
+      "heading": "ITEM 7.",
+      "rerank": -1.4636996984481812,
+      "start": 174709,
+      "text_sha256": "449ec7a9f79eeab3c606cabc47d9174cbafb807020ad3dfcb83b31e5a3d1f186"
+    },
+    {
+      "accession": "0000002488-22-000016",
+      "bm25": 144.37406797016715,
+      "end": 241148,
+      "heading": "NOTE 2 \u2013 Summary of Significant Accounting Policies",
+      "rerank": -1.555405855178833,
+      "start": 220904,
+      "text_sha256": "4b7e4aac6ab0f858de09d73b9311af2dea628e0b98a16735b30526e5206379a9"
+    },
+    {
+      "accession": "0000002488-19-000011",
+      "bm25": 148.09449339072106,
+      "end": 230770,
+      "heading": "ITEM 7.",
+      "rerank": -1.5822696685791016,
+      "start": 186635,
+      "text_sha256": "7680f8b1f34d8fd7c13d2c0f06d1e5e81755004ca5b1e290577f37222524332d"
+    },
+    {
+      "accession": "0000002488-20-000008",
+      "bm25": 148.11789823840704,
+      "end": 240046,
+      "heading": "NOTE 2: Summary of Significant Accounting Policies",
+      "rerank": -1.6501564979553223,
+      "start": 216662,
+      "text_sha256": "96e07163157ecfaa368b3b0d7ea6990241e403eb492772b4351b2e2412a5559b"
+    },
+    {
+      "accession": "0001628280-21-001185",
+      "bm25": 146.8235789249589,
+      "end": 255067,
+      "heading": "NOTE 2 \u2013 Summary of Significant Accounting Policies",
+      "rerank": -1.6852723360061646,
+      "start": 232997,
+      "text_sha256": "578894a6727bd6b7d6336cfb81aa31f98983945c45914bca3474b21ccf471989"
+    },
+    {
+      "accession": "0000002488-19-000011",
+      "bm25": 138.68813069102018,
+      "end": 283495,
+      "heading": "NOTE 2: Summary of Significant Accounting Policies",
+      "rerank": -1.6964598894119263,
+      "start": 246983,
+      "text_sha256": "921c7a091102f9d79a686cf8170f3924de50ee721efe2689b18db2860b7d0568"
+    },
+    {
+      "accession": "0000002488-23-000047",
+      "bm25": 143.36867915099015,
+      "end": 267012,
+      "heading": "NOTE 2 \u2013 Basis of Presentation and Significant Accounting Policies",
+      "rerank": -1.8167989253997803,
+      "start": 238596,
+      "text_sha256": "5cd6dd161e468c7334947c3973a0e21f167109087e28442869afc4c2e050cf44"
+    },
+    {
+      "accession": "0001193125-19-082205",
+      "bm25": 145.8410267331053,
+      "end": 272850,
+      "heading": "ITEM 3\u2014Approval of the",
+      "rerank": -2.087491512298584,
+      "start": 268391,
+      "text_sha256": "c18638a7d17d6db7764b30115f327a60f081d5f695287053c87da84e8be3dfef"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0001558370-19-001929",
+      "bm25": 200.53346880526647,
+      "end": 191894,
+      "heading": "Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations",
+      "rerank": -1.8829739093780518,
+      "start": 88368,
+      "text_sha256": "7d08c1c6fad38da33ed410895ba315a584b5294b0fc00a4d0ea728b9b5428548"
+    },
+    {
+      "accession": "0001558370-20-002267",
+      "bm25": 199.6867954979151,
+      "end": 214975,
+      "heading": "Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations",
+      "rerank": -1.911660075187683,
+      "start": 115184,
+      "text_sha256": "f716f2d788fd4bc8512937875a88af5f11b948db7696255e95c50dfafc4d951a"
+    },
+    {
+      "accession": "0001558370-20-010213",
+      "bm25": 199.69305753253732,
+      "end": 142612,
+      "heading": "Item 1 \u2014 Interim Financial Statements (Unaudited)",
+      "rerank": -1.9872366189956665,
+      "start": 3668,
+      "text_sha256": "8c3dfafb645bb2f3a395bc8e634cc52812bc477ae79367e5b296694f2a4e2310"
+    },
+    {
+      "accession": "0001558370-20-005975",
+      "bm25": 201.35956771449455,
+      "end": 114263,
+      "heading": "Item 1 \u2014 Interim Financial Statements (Unaudited)",
+      "rerank": -2.001568555831909,
+      "start": 3720,
+      "text_sha256": "3b5f4782c6b325c370891b2dce0fa8a8a1ab7e816aa0cee014d4edca89227fb2"
+    },
+    {
+      "accession": "0001047469-20-002700",
+      "bm25": 222.7061645796437,
+      "end": 185799,
+      "heading": "note 15 of the Company's consolidated financial statements in the Form 10-K for the year ended December 31, 2019, as filed with the SEC. These amounts reflect the Company's",
+      "rerank": -2.0450596809387207,
+      "start": 138447,
+      "text_sha256": "c9636257781ff607e231b0207212c40854d1c2731990186b1328855d26642732"
+    },
+    {
+      "accession": "0001558370-20-013381",
+      "bm25": 200.00485195916787,
+      "end": 141127,
+      "heading": "Item 1 \u2014 Interim Financial Statements (Unaudited)",
+      "rerank": -2.050462007522583,
+      "start": 3674,
+      "text_sha256": "923cc9971387224b1a2068828969c4e4fbf7b58c83aabf3ebb957c7bae242ab2"
+    },
+    {
+      "accession": "0001047469-19-001996",
+      "bm25": 208.54886044315742,
+      "end": 158421,
+      "heading": "note 15 of the Company's consolidated financial statements in the Form 10-K for the year ended December 31, 2018, as filed with the SEC. These amounts reflect the Company's",
+      "rerank": -2.1280033588409424,
+      "start": 107234,
+      "text_sha256": "f2fba3afa8b48de3d9fcd87a315f74f5624be859cc92a542c2cbf6251719c57e"
+    },
+    {
+      "accession": "0001047469-19-001996",
+      "bm25": 228.36789853183416,
+      "end": 240575,
+      "heading": "Item 402 of Regulation S-K, in the Compensation Discussion and Analysis section, compensation tables and narrative discussion set forth in the Proxy Statement for this Annual Meeting.\"",
+      "rerank": -2.133434295654297,
+      "start": 158421,
+      "text_sha256": "0e372d519027ffa442a48f8a147e94b7393565b6c3ec26517ddde61192a90bb8"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

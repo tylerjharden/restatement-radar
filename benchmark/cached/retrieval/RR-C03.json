@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0001564590-18-000401",
+      "bm25": 138.5808833729165,
+      "end": 366580,
+      "heading": "Note 1. Nature of Business, Basis of Prese ntation and Sign ificant Accounting Policies",
+      "rerank": -1.768157720565796,
+      "start": 331956,
+      "text_sha256": "f0ee5803805b092db2d77311ab091513b881a98cf5da3eb18e6e57202a3ed062"
+    },
+    {
+      "accession": "0001564590-21-001679",
+      "bm25": 135.31000932685146,
+      "end": 412645,
+      "heading": "Note 1. Nature of Business, Basis of Presentation and Significant Accounting Policies",
+      "rerank": -1.776587963104248,
+      "start": 370252,
+      "text_sha256": "5cb5f3c6d2051deb02551dc3b229518c75de9e2f45ba776fb0cd9687ba27f6ab"
+    },
+    {
+      "accession": "0001564590-20-043042",
+      "bm25": 130.48234538687382,
+      "end": 422887,
+      "heading": "Item 1A.",
+      "rerank": -1.8156647682189941,
+      "start": 316679,
+      "text_sha256": "e8fcc9b8fc165d09fcc566d86f080606222ceb3e971d8f19eafa8cf7eb7aa8c7"
+    },
+    {
+      "accession": "0001564590-19-000521",
+      "bm25": 133.7153470086255,
+      "end": 405587,
+      "heading": "Note 1. Nature of Business, Basis of Prese ntation and Significant Accounting Policies",
+      "rerank": -1.8899352550506592,
+      "start": 371073,
+      "text_sha256": "74fa386c938f8d072936e51f5f10709dbf6778ae128d56a5811b7b75f28daa5d"
+    },
+    {
+      "accession": "0001564590-20-001558",
+      "bm25": 139.8979940975238,
+      "end": 441629,
+      "heading": "Note 1. Nature of Business, Basis of Prese ntation and Significant Accounting Policies",
+      "rerank": -1.998457431793213,
+      "start": 401596,
+      "text_sha256": "b69ac0ac5c897eb1970bac8da9fdfbd8759dbb2f2424f85f731e2698c3988d8c"
+    },
+    {
+      "accession": "0001564590-20-001558",
+      "bm25": 139.34776208940514,
+      "end": 384118,
+      "heading": "Item 7.",
+      "rerank": -2.0693390369415283,
+      "start": 222988,
+      "text_sha256": "95a7f664bd3fa0a69c3b30dceffdacec26e4424fe5e4a244bed27358841418a7"
+    },
+    {
+      "accession": "0000886128-17-000007",
+      "bm25": 134.91233528940396,
+      "end": 345953,
+      "heading": "Note 1. Nature of Business, Basis of Presentation and Significant Accounting Policies",
+      "rerank": -2.082265615463257,
+      "start": 312075,
+      "text_sha256": "282b6658aba29b1e72aa45e07ba77ec9ad0f562c29bc0be791ffadd363bf9aa1"
+    },
+    {
+      "accession": "0001564590-20-001558",
+      "bm25": 137.24306603046787,
+      "end": 460065,
+      "heading": "Note 2. Revenue Recognition",
+      "rerank": -2.089158773422241,
+      "start": 441629,
+      "text_sha256": "a19de7fb963019135a8ab3896a6bcdb069b964d7c7fe63893207f71b5eacf36e"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

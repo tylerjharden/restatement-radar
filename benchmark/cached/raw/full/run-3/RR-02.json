@@ -1,0 +1,84 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-02",
+  "cik": "0001637459",
+  "latency_s": 24.6,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "condensed consolidated statements of cash flows",
+      "net cash provided by/(used for) operating activities",
+      "net cash provided by/(used for) investing activities",
+      "cash receipts on sold receivables",
+      "sold receivables",
+      "trade receivables",
+      "beneficial interest obtained in exchange for securitized trade receivables"
+    ],
+    "category": "cash_flow_classification",
+    "pairs": [
+      [
+        "Q1 2017",
+        "condensed consolidated statements of cash flows"
+      ],
+      [
+        "Q1 2017",
+        "sold receivables"
+      ],
+      [
+        "Q1-Q2 2017",
+        "condensed consolidated statements of cash flows"
+      ],
+      [
+        "Q1 2016",
+        "condensed consolidated statements of cash flows"
+      ],
+      [
+        "Q1-Q2 2016",
+        "condensed consolidated statements of cash flows"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001637459-17-000116",
+        "text": "We have restated our unaudited condensed consolidated financial statements to correct a misclassification within our condensed consolidated statements of cash flows."
+      },
+      {
+        "accession": "0001637459-17-000116",
+        "text": "we incorrectly continued to classify cash receipts on sold receivables within operating activities instead of investing activities"
+      },
+      {
+        "accession": "0001637459-17-000117",
+        "text": "This restatement resulted in the identification of a material weakness in internal control over financial reporting related to our adoption and disclosure of new accounting standards."
+      },
+      {
+        "accession": "0001637459-18-000124",
+        "text": "We now classify consideration received for beneficial interest obtained for transferring trade receivables in securitization transactions as investing activities instead of operating activities."
+      },
+      {
+        "accession": "0001637459-18-000015",
+        "text": "the Company changed the manner in which it presents cash receipts relating to beneficial interests obtained in securitized trade receivables in 2017"
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "2a793f378d9a00b202b8eccbcd3b2da746bae2c56d84e15439d258f15a4fddfb",
+  "prompt_tokens": 950724,
+  "raw": "{\"restatement\": true, \"category\": \"cash_flow_classification\", \"accounts\": [\"condensed consolidated statements of cash flows\", \"net cash provided by/(used for) operating activities\", \"net cash provided by/(used for) investing activities\", \"cash receipts on sold receivables\", \"sold receivables\", \"trade receivables\", \"beneficial interest obtained in exchange for securitized trade receivables\"], \"pairs\": [[\"Q1 2017\", \"condensed consolidated statements of cash flows\"], [\"Q1 2017\", \"sold receivables\"], [\"Q1-Q2 2017\", \"condensed consolidated statements of cash flows\"], [\"Q1 2016\", \"condensed consolidated statements of cash flows\"], [\"Q1-Q2 2016\", \"condensed consolidated statements of cash flows\"]], \"quotes\": [{\"text\": \"We have restated our unaudited condensed consolidated financial statements to correct a misclassification within our condensed consolidated statements of cash flows.\", \"accession\": \"0001637459-17-000116\"}, {\"text\": \"we incorrectly continued to classify cash receipts on sold receivables within operating activities instead of investing activities\", \"accession\": \"0001637459-17-000116\"}, {\"text\": \"This restatement resulted in the identification of a material weakness in internal control over financial reporting related to our adoption and disclosure of new accounting standards.\", \"accession\": \"0001637459-17-000117\"}, {\"text\": \"We now classify consideration received for beneficial interest obtained for transferring trade receivables in securitization transactions as investing activities instead of operating activities.\", \"accession\": \"0001637459-18-000124\"}, {\"text\": \"the Company changed the manner in which it presents cash receipts relating to beneficial interests obtained in securitized trade receivables in 2017\", \"accession\": \"0001637459-18-000015\"}]}",
+  "run": 3,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 2515,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2106
+    },
+    "prompt_tokens": 933252,
+    "prompt_tokens_details": {
+      "cached_tokens": 933248
+    },
+    "total_tokens": 935767
+  }
+}

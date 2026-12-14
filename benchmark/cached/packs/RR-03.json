@@ -1,0 +1,251 @@
+{
+  "cik": "0001093691",
+  "company_id": "RR-03",
+  "cutoff": "2021-03-01",
+  "excluded": [],
+  "filings": [
+    {
+      "accession": "0001558370-17-001631",
+      "filed": "2017-03-10",
+      "form": "10-K",
+      "period": "2016-12-31",
+      "sha256": "41c2bd4faec676983874cf5b542f05d0bb96bae813ee56067653b07a6dd557a4",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 60999,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017001631/plug-20161231x10k.htm"
+    },
+    {
+      "accession": "0001104659-17-028318",
+      "filed": "2017-05-01",
+      "form": "10-K/A",
+      "period": "2016-12-31",
+      "sha256": "8fb3ab2d35625213e838d1992415601b1249cafef3f278a7787e00663e80ba6d",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 19734,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465917028318/a17-12107_110ka.htm"
+    },
+    {
+      "accession": "0001558370-17-004026",
+      "filed": "2017-05-09",
+      "form": "10-Q",
+      "period": "2017-03-31",
+      "sha256": "d4fb91ad818511ce3924fa855ab5c5eb3ef19dd9846462f5cba14e25789ef19b",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 25029,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017004026/plug-20170331x10q.htm"
+    },
+    {
+      "accession": "0001047469-17-003579",
+      "filed": "2017-05-23",
+      "form": "DEF 14A",
+      "period": "2017-06-28",
+      "sha256": "355fe474149b262be1aaa6f060cc79a2a6dea8aa97c479dcf45c8ebb58cbf821",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 57176,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746917003579/a2232258zdef14a.htm"
+    },
+    {
+      "accession": "0001558370-17-006291",
+      "filed": "2017-08-08",
+      "form": "10-Q",
+      "period": "2017-06-30",
+      "sha256": "8e2ba03875d63235fe7095966f0f476322a30c9e14f4dce0d5a06346d2d069e4",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 32120,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017006291/plug-20170630x10q.htm"
+    },
+    {
+      "accession": "0001047469-17-005923",
+      "filed": "2017-09-18",
+      "form": "DEF 14A",
+      "period": "2017-10-23",
+      "sha256": "2cf9abcb1b4a71e25ea3f14a1d6affae78786ea7e61b498f4d3b56e81932aa90",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 31991,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746917005923/a2233315zdef14a.htm"
+    },
+    {
+      "accession": "0001558370-17-008557",
+      "filed": "2017-11-08",
+      "form": "10-Q",
+      "period": "2017-09-30",
+      "sha256": "453ac3389adcb0b2163b6b5011a4011a454ece271fa5f13482e0dcfd48158a15",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 34170,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837017008557/plug-20170930x10q.htm"
+    },
+    {
+      "accession": "0001558370-18-001828",
+      "filed": "2018-03-12",
+      "form": "10-K",
+      "period": "2017-12-31",
+      "sha256": "6ad437fe177a8af2f084c554152916fb4d8d42d328bc154d6f04067129eeb23a",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 65864,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018001828/plug-20171231x10k.htm"
+    },
+    {
+      "accession": "0001047469-18-002388",
+      "filed": "2018-03-30",
+      "form": "DEF 14A",
+      "period": "2018-05-16",
+      "sha256": "6abdb07bec9453410d08caa22eff06e9d8bc98b1cb1aa516f39652cc1313a048",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 37397,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746918002388/a2235119zdef14a.htm"
+    },
+    {
+      "accession": "0001558370-18-004683",
+      "filed": "2018-05-10",
+      "form": "10-Q",
+      "period": "2018-03-31",
+      "sha256": "2498c4aa9cd98aff8923300fa48d82f3141ae456f22212532f59bde34e120aa8",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 34762,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018004683/plug-20180331x10q.htm"
+    },
+    {
+      "accession": "0001558370-18-006886",
+      "filed": "2018-08-09",
+      "form": "10-Q",
+      "period": "2018-06-30",
+      "sha256": "035551e51efe136be6cf848dad7adae6feabcb05d0434adcf3d17dc1a4e610d1",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 40340,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018006886/plug-20180630x10q.htm"
+    },
+    {
+      "accession": "0001558370-18-009196",
+      "filed": "2018-11-09",
+      "form": "10-Q",
+      "period": "2018-09-30",
+      "sha256": "1881ffec2d527b3677fb68074a40afa07f5918ddf684dc88332a55385cb5b12c",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 44937,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837018009196/plug-20180930x10q.htm"
+    },
+    {
+      "accession": "0001558370-19-001929",
+      "filed": "2019-03-13",
+      "form": "10-K",
+      "period": "2018-12-31",
+      "sha256": "15405f890f9a71005d6b2e1bf4db243aec18a038fcd6d6273f5b740617dc302b",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 79003,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019001929/plug-20181231x10k.htm"
+    },
+    {
+      "accession": "0001047469-19-001996",
+      "filed": "2019-04-05",
+      "form": "DEF 14A",
+      "period": "2019-05-09",
+      "sha256": "a37cf1b0815b5081c1e944554d6440b185cc7f6517aa0e69232714c9dd4d4d09",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 51409,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746919001996/a2238347zdef14a.htm"
+    },
+    {
+      "accession": "0001558370-19-004508",
+      "filed": "2019-05-08",
+      "form": "10-Q",
+      "period": "2019-03-31",
+      "sha256": "8270f7d242abb791645ebee5f2d42cdda6decf6afbd948eaf8fa1b952020bade",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 39993,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019004508/plug-20190331x10q.htm"
+    },
+    {
+      "accession": "0001558370-19-007894",
+      "filed": "2019-08-09",
+      "form": "10-Q",
+      "period": "2019-06-30",
+      "sha256": "738858099511f6a5d5342512929e7862f14ad2e4cdc68a378e21035b4136a579",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 44008,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019007894/plug-20190630x10q.htm"
+    },
+    {
+      "accession": "0001558370-19-010607",
+      "filed": "2019-11-08",
+      "form": "10-Q",
+      "period": "2019-09-30",
+      "sha256": "87f642ef13f1f300ff6444a0dc881cf6b4c3c29cd37e1cd453aefc499f0502a0",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 48508,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837019010607/plug-20190930x10q.htm"
+    },
+    {
+      "accession": "0001558370-20-002267",
+      "filed": "2020-03-10",
+      "form": "10-K",
+      "period": "2019-12-31",
+      "sha256": "11ea35f31e3647d9923c97a9b3015b6b60374a93f9aa81e7333573a7fa8d2b1a",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 85422,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020002267/plug-20191231x10k.htm"
+    },
+    {
+      "accession": "0001047469-20-002700",
+      "filed": "2020-04-29",
+      "form": "DEF 14A",
+      "period": "2020-06-05",
+      "sha256": "dfa4343cf29c4e978ee528dc0a244c0f4f362a1365730206e46f097764368b04",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 40401,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000104746920002700/a2241489zdef14a.htm"
+    },
+    {
+      "accession": "0001558370-20-005975",
+      "filed": "2020-05-08",
+      "form": "10-Q",
+      "period": "2020-03-31",
+      "sha256": "7188ece50a31a4b96098d293b731ebe033d4053461225170a91ec999e036b095",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 59594,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020005975/plug-20200331x10q.htm"
+    },
+    {
+      "accession": "0001558370-20-010213",
+      "filed": "2020-08-10",
+      "form": "10-Q",
+      "period": "2020-06-30",
+      "sha256": "a2300defe393c0b50b2fa8e2c8a0466b66c5472fe2858a19752123f53ff47699",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 59488,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020010213/plug-20200630x10q.htm"
+    },
+    {
+      "accession": "0001558370-20-013381",
+      "filed": "2020-11-09",
+      "form": "10-Q",
+      "period": "2020-09-30",
+      "sha256": "5c8d30f6b9f9a1209881e6636eb202c9277f9880105e4c57f029849bca9e4044",
+      "sha256_of": "text",
+      "token_source": "cl100k_base",
+      "tokens": 56648,
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000155837020013381/plug-20200930x10q.htm"
+    }
+  ],
+  "leakage_check": "PASS"
+}

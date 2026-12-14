@@ -1,0 +1,134 @@
+{
+  "arm": "full",
+  "attempts": 1,
+  "case_id": "RR-02",
+  "cik": "0001637459",
+  "latency_s": 106.69,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Trade receivables",
+      "Sold receivables",
+      "Net cash provided by/(used for) operating activities",
+      "Cash receipts on sold receivables",
+      "Net cash provided by/(used for) investing activities"
+    ],
+    "category": "cash_flow_classification",
+    "pairs": [
+      [
+        "Q1 2017",
+        "Trade receivables"
+      ],
+      [
+        "Q1 2017",
+        "Sold receivables"
+      ],
+      [
+        "Q1 2017",
+        "Net cash provided by/(used for) operating activities"
+      ],
+      [
+        "Q1 2017",
+        "Cash receipts on sold receivables"
+      ],
+      [
+        "Q1 2017",
+        "Net cash provided by/(used for) investing activities"
+      ],
+      [
+        "Q1 2016",
+        "Trade receivables"
+      ],
+      [
+        "Q1 2016",
+        "Sold receivables"
+      ],
+      [
+        "Q1 2016",
+        "Net cash provided by/(used for) operating activities"
+      ],
+      [
+        "Q1 2016",
+        "Cash receipts on sold receivables"
+      ],
+      [
+        "Q1 2016",
+        "Net cash provided by/(used for) investing activities"
+      ],
+      [
+        "Q1-Q2 2017",
+        "Trade receivables"
+      ],
+      [
+        "Q1-Q2 2017",
+        "Sold receivables"
+      ],
+      [
+        "Q1-Q2 2017",
+        "Net cash provided by/(used for) operating activities"
+      ],
+      [
+        "Q1-Q2 2017",
+        "Cash receipts on sold receivables"
+      ],
+      [
+        "Q1-Q2 2017",
+        "Net cash provided by/(used for) investing activities"
+      ],
+      [
+        "Q1-Q2 2016",
+        "Trade receivables"
+      ],
+      [
+        "Q1-Q2 2016",
+        "Sold receivables"
+      ],
+      [
+        "Q1-Q2 2016",
+        "Net cash provided by/(used for) operating activities"
+      ],
+      [
+        "Q1-Q2 2016",
+        "Cash receipts on sold receivables"
+      ],
+      [
+        "Q1-Q2 2016",
+        "Net cash provided by/(used for) investing activities"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001637459-17-000116",
+        "text": "We have restated our unaudited condensed consolidated financial statements to correct a misclassification within our condensed consolidated statements of cash flows."
+      },
+      {
+        "accession": "0001637459-17-000117",
+        "text": "Our financial statements have been restated to correctly classify cash receipts from the payments on sold receivables (which are cash receipts on the underlying trade receivables that have already been securitized) to cash provided by investing activities (from cash provided by operating activities) within our condensed consolidated statements of cash flows."
+      },
+      {
+        "accession": "0001637459-17-000118",
+        "text": "On November 6, 2017, we restated our consolidated financial statements for the quarters ended April 1, 2017 and July 1, 2017."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "2a793f378d9a00b202b8eccbcd3b2da746bae2c56d84e15439d258f15a4fddfb",
+  "prompt_tokens": 950724,
+  "raw": "{\n  \"restatement\": true,\n  \"category\": \"cash_flow_classification\",\n  \"accounts\": [\n    \"Trade receivables\",\n    \"Sold receivables\",\n    \"Net cash provided by/(used for) operating activities\",\n    \"Cash receipts on sold receivables\",\n    \"Net cash provided by/(used for) investing activities\"\n  ],\n  \"pairs\": [\n    [\"Q1 2017\", \"Trade receivables\"],\n    [\"Q1 2017\", \"Sold receivables\"],\n    [\"Q1 2017\", \"Net cash provided by/(used for) operating activities\"],\n    [\"Q1 2017\", \"Cash receipts on sold receivables\"],\n    [\"Q1 2017\", \"Net cash provided by/(used for) investing activities\"],\n    [\"Q1 2016\", \"Trade receivables\"],\n    [\"Q1 2016\", \"Sold receivables\"],\n    [\"Q1 2016\", \"Net cash provided by/(used for) operating activities\"],\n    [\"Q1 2016\", \"Cash receipts on sold receivables\"],\n    [\"Q1 2016\", \"Net cash provided by/(used for) investing activities\"],\n    [\"Q1-Q2 2017\", \"Trade receivables\"],\n    [\"Q1-Q2 2017\", \"Sold receivables\"],\n    [\"Q1-Q2 2017\", \"Net cash provided by/(used for) operating activities\"],\n    [\"Q1-Q2 2017\", \"Cash receipts on sold receivables\"],\n    [\"Q1-Q2 2017\", \"Net cash provided by/(used for) investing activities\"],\n    [\"Q1-Q2 2016\", \"Trade receivables\"],\n    [\"Q1-Q2 2016\", \"Sold receivables\"],\n    [\"Q1-Q2 2016\", \"Net cash provided by/(used for) operating activities\"],\n    [\"Q1-Q2 2016\", \"Cash receipts on sold receivables\"],\n    [\"Q1-Q2 2016\", \"Net cash provided by/(used for) investing activities\"]\n  ],\n  \"quotes\": [\n    {\n      \"text\": \"We have restated our unaudited condensed consolidated financial statements to correct a misclassification within our condensed consolidated statements of cash flows.\",\n      \"accession\": \"0001637459-17-000116\"\n    },\n    {\n      \"text\": \"Our financial statements have been restated to correctly classify cash receipts from the payments on sold receivables (which are cash receipts on the underlying trade receivables that have already been securitized) to cash provided by investing activities (from cash provided by operating activities) within our condensed consolidated statements of cash flows.\",\n      \"accession\": \"0001637459-17-000117\"\n    },\n    {\n      \"text\": \"On November 6, 2017, we restated our consolidated financial statements for the quarters ended April 1, 2017 and July 1, 2017.\",\n      \"accession\": \"0001637459-17-000118\"\n    }\n  ]\n}",
+  "run": 2,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 5489,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4850
+    },
+    "prompt_tokens": 933252,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 938741
+  }
+}

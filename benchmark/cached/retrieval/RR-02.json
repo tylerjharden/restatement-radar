@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0001637459-17-000117",
+      "bm25": 142.51511648791222,
+      "end": 150319,
+      "heading": "Item 4. Controls and Procedures.",
+      "rerank": -1.9213337898254395,
+      "start": 146324,
+      "text_sha256": "837a460ea4a886041fc9de96e5afb9ad5fe289ef9c63746932eb4681af7cd13a"
+    },
+    {
+      "accession": "0001637459-17-000116",
+      "bm25": 142.51511648791222,
+      "end": 124473,
+      "heading": "Item 4. Controls and Procedures.",
+      "rerank": -1.9249067306518555,
+      "start": 120478,
+      "text_sha256": "6012088bbd375cf0a049b9689c875b930b87c873097af0e5a4974ae1fb68842d"
+    },
+    {
+      "accession": "0001637459-17-000007",
+      "bm25": 157.08325329123917,
+      "end": 246150,
+      "heading": "Note 1. Background and Basis of Presentation",
+      "rerank": -2.1093595027923584,
+      "start": 215558,
+      "text_sha256": "103d668b75f5e18f4a7fe0c1812c03bb4afeda122b27db0fb53a78b5618c3162"
+    },
+    {
+      "accession": "0001637459-18-000124",
+      "bm25": 139.46850635475022,
+      "end": 2606,
+      "heading": "preamble",
+      "rerank": -2.303082227706909,
+      "start": 0,
+      "text_sha256": "51dba847aef9ef55102e34300632d70abdb69d6b99ef7003b46b8ccc14091fa3"
+    },
+    {
+      "accession": "0001637459-18-000124",
+      "bm25": 168.1672838502434,
+      "end": 41267,
+      "heading": "Note 1. Background and Basis of Presentation",
+      "rerank": -2.3758840560913086,
+      "start": 12025,
+      "text_sha256": "24f2c5b0bfb4adfd98c022d4f6b424e8d9187e16a0395690be5c9c5b96f20d07"
+    },
+    {
+      "accession": "0001637459-18-000116",
+      "bm25": 162.25053412210497,
+      "end": 28533,
+      "heading": "Note 1. Background and Basis of Presentation",
+      "rerank": -2.3758840560913086,
+      "start": 11837,
+      "text_sha256": "5ce30e7d994d27bebad57bb79694acc029df4699e07f86d8b9a4d3a7627250e6"
+    },
+    {
+      "accession": "0001637459-18-000099",
+      "bm25": 161.8351853055724,
+      "end": 27500,
+      "heading": "Note 1. Background and Basis of Presentation",
+      "rerank": -2.3758840560913086,
+      "start": 11245,
+      "text_sha256": "ece163d3294f28176de3ffd2dfe2cb8f12b81fa510874a199f097444b0c94b77"
+    },
+    {
+      "accession": "0001193125-16-491751",
+      "bm25": 154.24249424939427,
+      "end": 270884,
+      "heading": "document",
+      "rerank": -2.4006946086883545,
+      "start": 0,
+      "text_sha256": "ee630a327de2a9c6dec16e300a9fee4decd177574c2813a9fee349394886dd54"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

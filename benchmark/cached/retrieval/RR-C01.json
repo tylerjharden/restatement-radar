@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0000916540-19-000015",
+      "bm25": 152.67151448871905,
+      "end": 105264,
+      "heading": "Item 6.",
+      "rerank": -1.5407711267471313,
+      "start": 3690,
+      "text_sha256": "3dfa6c1bf20b6a654ec9e32d436fe0a78a73e313e8e69d1e416c6ad70c79949d"
+    },
+    {
+      "accession": "0000916540-20-000027",
+      "bm25": 150.69090861074608,
+      "end": 128025,
+      "heading": "Item 6.",
+      "rerank": -1.596796989440918,
+      "start": 3741,
+      "text_sha256": "536f017f663d0939002a76fb8aeca9febb5966c60e7c3ce74666150f12e92ce2"
+    },
+    {
+      "accession": "0000916540-20-000022",
+      "bm25": 149.79299835684898,
+      "end": 124902,
+      "heading": "Item 6.",
+      "rerank": -1.6089918613433838,
+      "start": 3683,
+      "text_sha256": "9c4d29eedb1f77c283328711ac75f3b2504e3484281284fe170ca270ca4c2d5b"
+    },
+    {
+      "accession": "0000916540-21-000017",
+      "bm25": 158.36182295846257,
+      "end": 91131,
+      "heading": "Item 6.",
+      "rerank": -1.7041435241699219,
+      "start": 3667,
+      "text_sha256": "afcfa50d596c3111f6bf507924e9818085ee5e4275ef87dc743b267d82663c63"
+    },
+    {
+      "accession": "0000916540-20-000016",
+      "bm25": 154.4309801924493,
+      "end": 110255,
+      "heading": "Item 6.",
+      "rerank": -1.7073049545288086,
+      "start": 3747,
+      "text_sha256": "e489e95968d38ece8e8fd2acc22075d79053f01794537c00890b1f4e6697943b"
+    },
+    {
+      "accession": "0000916540-20-000016",
+      "bm25": 150.62944832859392,
+      "end": 192707,
+      "heading": "Item 2. MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+      "rerank": -1.8855938911437988,
+      "start": 110255,
+      "text_sha256": "1b2af8d11b08a1999fa50740d190ea00868cdbefafeda2910495ba25e51cb1e7"
+    },
+    {
+      "accession": "0000916540-19-000004",
+      "bm25": 150.04177453576025,
+      "end": 312735,
+      "heading": "ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+      "rerank": -1.983266830444336,
+      "start": 209290,
+      "text_sha256": "f72c1ded2b1f36c074ba6afaccb348d2bbcd2757ba787ba1a7ea16185234f929"
+    },
+    {
+      "accession": "0000916540-20-000007",
+      "bm25": 149.77223390557745,
+      "end": 193305,
+      "heading": "ITEM 1A. RISK FACTORS",
+      "rerank": -1.9983352422714233,
+      "start": 67340,
+      "text_sha256": "d61968b5e9e951bf41d4c6ec9a3b050df77ecc25c5f3222c5fbb22a6e2aafa95"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

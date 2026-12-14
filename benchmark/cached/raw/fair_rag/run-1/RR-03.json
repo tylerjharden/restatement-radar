@@ -1,0 +1,68 @@
+{
+  "arm": "fair_rag",
+  "attempts": 1,
+  "case_id": "RR-03",
+  "cik": "0001093691",
+  "latency_s": 148.83,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Sales of fuel cell systems and related infrastructure",
+      "Power Purchase Agreements",
+      "Cost of revenue \u2013 Power Purchase Agreements",
+      "Gross profit",
+      "Leased property, net",
+      "Finance obligations",
+      "Right of use assets - operating"
+    ],
+    "category": "sale_leaseback_lease_classification",
+    "pairs": [
+      [
+        "FY2018",
+        "Gross profit"
+      ],
+      [
+        "FY2019",
+        "Gross profit"
+      ],
+      [
+        "Q1-Q3 2020",
+        "Gross profit"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001558370-20-002267",
+        "text": "The gross profit on sale/leaseback transactions for all operating leases was $26.2 million and $16.4 million for the years ended December 31, 2019 and 2018, respectively."
+      },
+      {
+        "accession": "0001558370-20-002267",
+        "text": "This adoption had a material impact on the Company\u2019s consolidated statements of operations in that it allowed the Company to recognize gross profit on sale/leaseback transactions of $16.4 million."
+      },
+      {
+        "accession": "0001558370-20-013381",
+        "text": "To recognize revenue, the Company, as lessee, is required to determine whether each sale/leaseback arrangement meets operating lease criteria."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "8aaf303c775b9fc0d9382bd91668d812f12a7d60c32e85ebf9d7c2e17847b235",
+  "prompt_tokens": 168529,
+  "raw": "{\"restatement\":true,\"category\":\"sale_leaseback_lease_classification\",\"accounts\":[\"Sales of fuel cell systems and related infrastructure\",\"Power Purchase Agreements\",\"Cost of revenue \u2013 Power Purchase Agreements\",\"Gross profit\",\"Leased property, net\",\"Finance obligations\",\"Right of use assets - operating\"],\"pairs\":[[\"FY2018\",\"Gross profit\"],[\"FY2019\",\"Gross profit\"],[\"Q1-Q3 2020\",\"Gross profit\"]],\"quotes\":[{\"text\":\"The gross profit on sale/leaseback transactions for all operating leases was $26.2 million and $16.4 million for the years ended December 31, 2019 and 2018, respectively.\",\"accession\":\"0001558370-20-002267\"},{\"text\":\"This adoption had a material impact on the Company\u2019s consolidated statements of operations in that it allowed the Company to recognize gross profit on sale/leaseback transactions of $16.4 million.\",\"accession\":\"0001558370-20-002267\"},{\"text\":\"To recognize revenue, the Company, as lessee, is required to determine whether each sale/leaseback arrangement meets operating lease criteria.\",\"accession\":\"0001558370-20-013381\"}]}",
+  "run": 1,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 11755,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11495
+    },
+    "prompt_tokens": 167798,
+    "prompt_tokens_details": {
+      "cached_tokens": 167680
+    },
+    "total_tokens": 179553
+  }
+}

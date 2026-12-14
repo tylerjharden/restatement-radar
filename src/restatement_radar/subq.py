@@ -1,4 +1,4 @@
-"""Streaming client for subq-savant-1.4.
+"""Streaming client for the SubQ Savant chat endpoint. The default model is subq-savant-1.4.
 
 The request always sends reasoning_effort high, max_tokens 64000, and a
 1800 second wall-clock deadline. HTTP 429 waits with exponential backoff.
@@ -44,6 +44,7 @@ class Completion:
     content: str
     reasoning: str
     input_tokens: int
+    usage: dict | None = None
 
 
 class TokenBudget:
@@ -100,14 +101,25 @@ def _find_sep(buffer: bytearray) -> tuple[int, int] | None:
     return lf, 2
 
 
-def apply_event(payload: str, content: list[str], reasoning: list[str]) -> bool:
-    """Apply one SSE data payload. Return True when the stream is done."""
+def apply_event(
+    payload: str,
+    content: list[str],
+    reasoning: list[str],
+    usage: list[dict] | None = None,
+) -> bool:
+    """Apply one SSE data payload. Return True when the stream is done.
+
+    A usage object, which the final event carries when the request asks for it,
+    is appended to usage when a list is given.
+    """
     if payload == "[DONE]":
         return True
     try:
         event = json.loads(payload)
     except json.JSONDecodeError as exc:
         raise SubQError("response stream contained a non-JSON event") from exc
+    if usage is not None and isinstance(event.get("usage"), dict):
+        usage.append(event["usage"])
     choices = event.get("choices") or []
     if not choices:
         return False
@@ -146,6 +158,7 @@ class SubQClient:
         budget: TokenBudget | None = None,
         transport: httpx.AsyncBaseTransport | None = None,
         deadline_s: float = DEADLINE_S,
+        model: str = MODEL,
         counter: Callable[[str], int] | None = None,
         sleep: Callable[[float], Awaitable[None]] | None = None,
         monotonic: Callable[[], float] | None = None,
@@ -158,6 +171,7 @@ class SubQClient:
         self.budget = budget or TokenBudget()
         self.transport = transport
         self.deadline_s = deadline_s
+        self.model = model
         self.counter = counter or _default_counter
         self._sleep = sleep or asyncio.sleep
         self._monotonic = monotonic or time.monotonic
@@ -167,12 +181,12 @@ class SubQClient:
         tokens = self.counter(prompt)
         await self.budget.acquire(tokens)
         try:
-            content, reasoning = await self._complete_body(prompt)
-            return Completion(content=content, reasoning=reasoning, input_tokens=tokens)
+            content, reasoning, usage = await self._complete_body(prompt)
+            return Completion(content=content, reasoning=reasoning, input_tokens=tokens, usage=usage)
         finally:
             await self.budget.release(tokens)
 
-    async def _complete_body(self, prompt: str) -> tuple[str, str]:
+    async def _complete_body(self, prompt: str) -> tuple[str, str, dict | None]:
         started = self._monotonic()
         attempt = 0
         async with httpx.AsyncClient(transport=self.transport, trust_env=False) as client:
@@ -188,11 +202,12 @@ class SubQClient:
                         "Accept": "text/event-stream",
                     },
                     json={
-                        "model": MODEL,
+                        "model": self.model,
                         "messages": [{"role": "user", "content": prompt}],
                         "max_tokens": MAX_TOKENS,
                         "reasoning_effort": REASONING_EFFORT,
                         "stream": True,
+                        "stream_options": {"include_usage": True},
                     },
                     timeout=httpx.Timeout(remaining),
                 )
@@ -224,21 +239,22 @@ class SubQClient:
         base = min(60.0, 2.0**attempt)
         return base * self._rng.random()
 
-    async def _read_stream(self, response: httpx.Response, started: float) -> tuple[str, str]:
+    async def _read_stream(self, response: httpx.Response, started: float) -> tuple[str, str, dict | None]:
         buffer = bytearray()
         content: list[str] = []
         reasoning: list[str] = []
+        usage: list[dict] = []
         async for chunk in response.aiter_bytes():
             if self._monotonic() - started > self.deadline_s:
                 raise DeadlineExceeded(f"deadline of {self.deadline_s}s elapsed while reading")
             buffer.extend(chunk)
             for payload in feed_sse(buffer):
-                if apply_event(payload, content, reasoning):
-                    return "".join(content), "".join(reasoning)
+                if apply_event(payload, content, reasoning, usage):
+                    return "".join(content), "".join(reasoning), (usage[-1] if usage else None)
         for payload in feed_sse(buffer + b"\n\n"):
-            if payload and apply_event(payload, content, reasoning):
+            if payload and apply_event(payload, content, reasoning, usage):
                 break
-        return "".join(content), "".join(reasoning)
+        return "".join(content), "".join(reasoning), (usage[-1] if usage else None)
 
 
 def _default_counter(text: str) -> int:

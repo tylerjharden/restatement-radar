@@ -1,0 +1,78 @@
+{
+  "hits": [
+    {
+      "accession": "0000007084-21-000039",
+      "bm25": 72.41902894847924,
+      "end": 31460,
+      "heading": "Note 4. Revenues (Continued)",
+      "rerank": -1.862166404724121,
+      "start": 30077,
+      "text_sha256": "88598f7dc5c434a369233d9037dee212a17e3ab7c175712116a21c3684d0d9e9"
+    },
+    {
+      "accession": "0000007084-21-000031",
+      "bm25": 72.70221625452996,
+      "end": 31174,
+      "heading": "Note 4. Revenues (Continued)",
+      "rerank": -1.878000020980835,
+      "start": 29812,
+      "text_sha256": "6b7db5d1bc718c7c8824c7d1552ad8424321ee41c94d743e85b1d06f7999c107"
+    },
+    {
+      "accession": "0000007084-21-000018",
+      "bm25": 72.62635694255502,
+      "end": 27433,
+      "heading": "Note 4. Revenues (Continued)",
+      "rerank": -1.878000020980835,
+      "start": 26070,
+      "text_sha256": "57b26586eed4e1ab24672932c93aade817eaf4196556fda6baaafeaf6371b83b"
+    },
+    {
+      "accession": "0000007084-22-000008",
+      "bm25": 72.80748470138387,
+      "end": 6225,
+      "heading": "preamble",
+      "rerank": -2.0250720977783203,
+      "start": 0,
+      "text_sha256": "ac372f66f142189b12dfe2ff72e44edc2af2746fe32756d7b998c75dddcfa1ca"
+    },
+    {
+      "accession": "0000007084-21-000008",
+      "bm25": 70.61041883993975,
+      "end": 176367,
+      "heading": "Item 7. MANAGEMENT\u2019S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS (Continued)",
+      "rerank": -2.1024093627929688,
+      "start": 172253,
+      "text_sha256": "097b0c50919fef4df1821c9a23afb840df2598afd506ec45079dacfac60bbd73"
+    },
+    {
+      "accession": "0000007084-21-000008",
+      "bm25": 73.7587280211098,
+      "end": 6225,
+      "heading": "preamble",
+      "rerank": -2.118459939956665,
+      "start": 0,
+      "text_sha256": "a943ac6a7f76f02c3f3310067d2420186f11bbb07a86f64fc8d0617825407739"
+    },
+    {
+      "accession": "0000007084-19-000012",
+      "bm25": 71.7612506157441,
+      "end": 153467,
+      "heading": "Item 7.",
+      "rerank": -2.1532421112060547,
+      "start": 148264,
+      "text_sha256": "c8cddec1486df72c62adf9fe9646397f0954169425e04e9a090c99a583cf62d5"
+    },
+    {
+      "accession": "0000007084-23-000010",
+      "bm25": 76.29436036881387,
+      "end": 6801,
+      "heading": "preamble",
+      "rerank": -2.2036032676696777,
+      "start": 0,
+      "text_sha256": "371329f138a1092a049e24bb8a976190f8ba9a2bf42276d64b127b9525b349c4"
+    }
+  ],
+  "query": "Using only the filings below, decide whether a later restatement is already visible. Return one JSON object and nothing else, with keys: restatement (boolean); category (a short snake_case label for the accounting mechanism, or null when restatement is false); accounts (array of strings, the line items or note disclosures you think are misstated); pairs (array of [period, line item]); quotes (array of {text, accession}). Write each period as FY2021 for a fiscal year, Q3 2020 for one quarter, or Q1-Q3 2018 for a year-to-date span. Write each line item as the filing names the line or note, and name the segment or business unit when one applies, for example Widget segment revenue. List only pairs the filings already put in doubt. Quote text must be a verbatim substring of the cited filing, and accession is the ACCESSION value of that filing. If nothing in the filings points to a later restatement, return restatement false, category null, and empty arrays.",
+  "reranker": "BAAI/bge-reranker-base"
+}

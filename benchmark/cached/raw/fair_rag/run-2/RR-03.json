@@ -1,0 +1,99 @@
+{
+  "arm": "fair_rag",
+  "attempts": 1,
+  "case_id": "RR-03",
+  "cik": "0001093691",
+  "latency_s": 130.3,
+  "leakage_check": "PASS",
+  "model": "subq-savant-latest",
+  "model_invoked": true,
+  "parsed": {
+    "accounts": [
+      "Sales of fuel cell systems and related infrastructure",
+      "Power Purchase Agreements",
+      "Cost of revenue \u2013 Power Purchase Agreements",
+      "Finance obligations",
+      "Leased property, net",
+      "Gross profit on sale/leaseback transactions"
+    ],
+    "category": "sale_leaseback_revenue_recognition",
+    "pairs": [
+      [
+        "FY2018",
+        "Gross profit on sale/leaseback transactions"
+      ],
+      [
+        "FY2019",
+        "Gross profit on sale/leaseback transactions"
+      ],
+      [
+        "Q1 2020",
+        "Gross profit on sale/leaseback transactions"
+      ],
+      [
+        "Q2 2020",
+        "Gross profit on sale/leaseback transactions"
+      ],
+      [
+        "Q1-Q2 2020",
+        "Gross profit on sale/leaseback transactions"
+      ],
+      [
+        "Q3 2020",
+        "Gross profit on sale/leaseback transactions"
+      ],
+      [
+        "Q1-Q3 2020",
+        "Gross profit on sale/leaseback transactions"
+      ]
+    ],
+    "parse_ok": true,
+    "quotes": [
+      {
+        "accession": "0001558370-19-001929",
+        "text": "Transactions completed under the Wells Fargo MLA in 2018 were accounted for as operating leases and therefore recognized as revenue for the year ended December 31, 2018. Transactions completed under the Wells Fargo MLA in 2017 were accounted for as capital leases."
+      },
+      {
+        "accession": "0001558370-20-002267",
+        "text": "The gross profit on sale/leaseback transactions for all operating leases was $26.2 million and $16.4 million for the years ended December 31, 2019 and 2018, respectively."
+      },
+      {
+        "accession": "0001558370-20-002267",
+        "text": "In order for a lease to be classified as an operating lease, the lease term cannot exceed 75% (major part) of the estimated useful life of the leased asset."
+      },
+      {
+        "accession": "0001558370-20-005975",
+        "text": "The gross profit on sale/leaseback transactions for all operating leases was $5.3 million and zero for the three months ended March 31, 2020 and 2019, respectively."
+      },
+      {
+        "accession": "0001558370-20-010213",
+        "text": "The gross profit on sale/leaseback transactions for all operating leases was $ 14.4 million and $ 19.7 million for the three and six months ended June 30, 2020, respectively, and $ 16.1 million for the three and six months ended June 30, 2019."
+      },
+      {
+        "accession": "0001558370-20-013381",
+        "text": "The gross profit on sale/leaseback transactions for all operating leases was $ 24.5 million and $44.2 million for the three and nine months ended September 30, 2020, respectively, and $ 14.8 million and $ 30.9 million for the three and nine months ended September 30, 2019, respectively."
+      },
+      {
+        "accession": "0001558370-20-013381",
+        "text": "The Company has sold future services to be performed associated with certain sale/leaseback transactions and recorded the balance as a finance obligation."
+      }
+    ],
+    "restatement": true
+  },
+  "prompt_sha256": "8aaf303c775b9fc0d9382bd91668d812f12a7d60c32e85ebf9d7c2e17847b235",
+  "prompt_tokens": 168529,
+  "raw": "{\"restatement\":true,\"category\":\"sale_leaseback_revenue_recognition\",\"accounts\":[\"Sales of fuel cell systems and related infrastructure\",\"Power Purchase Agreements\",\"Cost of revenue \u2013 Power Purchase Agreements\",\"Finance obligations\",\"Leased property, net\",\"Gross profit on sale/leaseback transactions\"],\"pairs\":[[\"FY2018\",\"Gross profit on sale/leaseback transactions\"],[\"FY2019\",\"Gross profit on sale/leaseback transactions\"],[\"Q1 2020\",\"Gross profit on sale/leaseback transactions\"],[\"Q2 2020\",\"Gross profit on sale/leaseback transactions\"],[\"Q1-Q2 2020\",\"Gross profit on sale/leaseback transactions\"],[\"Q3 2020\",\"Gross profit on sale/leaseback transactions\"],[\"Q1-Q3 2020\",\"Gross profit on sale/leaseback transactions\"]],\"quotes\":[{\"text\":\"Transactions completed under the Wells Fargo MLA in 2018 were accounted for as operating leases and therefore recognized as revenue for the year ended December 31, 2018. Transactions completed under the Wells Fargo MLA in 2017 were accounted for as capital leases.\",\"accession\":\"0001558370-19-001929\"},{\"text\":\"The gross profit on sale/leaseback transactions for all operating leases was $26.2 million and $16.4 million for the years ended December 31, 2019 and 2018, respectively.\",\"accession\":\"0001558370-20-002267\"},{\"text\":\"In order for a lease to be classified as an operating lease, the lease term cannot exceed 75% (major part) of the estimated useful life of the leased asset.\",\"accession\":\"0001558370-20-002267\"},{\"text\":\"The gross profit on sale/leaseback transactions for all operating leases was $5.3 million and zero for the three months ended March 31, 2020 and 2019, respectively.\",\"accession\":\"0001558370-20-005975\"},{\"text\":\"The gross profit on sale/leaseback transactions for all operating leases was $ 14.4 million and $ 19.7 million for the three and six months ended June 30, 2020, respectively, and $ 16.1 million for the three and six months ended June 30, 2019.\",\"accession\":\"0001558370-20-010213\"},{\"text\":\"The gross profit on sale/leaseback transactions for all operating leases was $ 24.5 million and $44.2 million for the three and nine months ended September 30, 2020, respectively, and $ 14.8 million and $ 30.9 million for the three and nine months ended September 30, 2019, respectively.\",\"accession\":\"0001558370-20-013381\"},{\"text\":\"The Company has sold future services to be performed associated with certain sale/leaseback transactions and recorded the balance as a finance obligation.\",\"accession\":\"0001558370-20-013381\"}]}",
+  "run": 2,
+  "tokenizer": "cl100k_base",
+  "usage": {
+    "completion_tokens": 11731,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11092
+    },
+    "prompt_tokens": 167798,
+    "prompt_tokens_details": {
+      "cached_tokens": 167680
+    },
+    "total_tokens": 179529
+  }
+}
